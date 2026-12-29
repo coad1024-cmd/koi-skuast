@@ -1,0 +1,660 @@
+[
+  {
+    "name": "Central University of Kashmir",
+    "type": "university",
+    "relationship": "Signed multilateral MoU",
+    "description": "Named with SKUAST-K on the regional higher education cooperation agreement executed in Tulmulla. Shared agreement; no separate bilateral instrument implied.",
+    "url": "https://dcs.uol.ac.in/Uploads/MoU/pdf_20251029172944.pdf#page=3",
+    "locator": "Preamble and execution; pp. 1, 3",
+    "date": "2025-08-02"
+  },
+  {
+    "name": "National Institute of Technology Srinagar",
+    "type": "university",
+    "relationship": "Signed multilateral MoU",
+    "description": "Named with SKUAST-K on the regional higher education cooperation agreement executed in Tulmulla. Shared agreement; no separate bilateral instrument implied.",
+    "url": "https://dcs.uol.ac.in/Uploads/MoU/pdf_20251029172944.pdf#page=3",
+    "locator": "Preamble and execution; pp. 1, 3",
+    "date": "2025-08-02"
+  },
+  {
+    "name": "University of Kashmir",
+    "type": "university",
+    "relationship": "Signed multilateral MoU",
+    "description": "Named with SKUAST-K on the regional higher education cooperation agreement executed in Tulmulla. Shared agreement; no separate bilateral instrument implied.",
+    "url": "https://dcs.uol.ac.in/Uploads/MoU/pdf_20251029172944.pdf#page=3",
+    "locator": "Preamble and execution; pp. 1, 3",
+    "date": "2025-08-02"
+  },
+  {
+    "name": "Cluster University Srinagar",
+    "type": "university",
+    "relationship": "Signed multilateral MoU",
+    "description": "Named with SKUAST-K on the regional higher education cooperation agreement executed in Tulmulla. Shared agreement; no separate bilateral instrument implied.",
+    "url": "https://dcs.uol.ac.in/Uploads/MoU/pdf_20251029172944.pdf#page=3",
+    "locator": "Preamble and execution; pp. 1, 3",
+    "date": "2025-08-02"
+  },
+  {
+    "name": "Islamic University of Science and Technology",
+    "type": "university",
+    "relationship": "Signed multilateral MoU",
+    "description": "Named with SKUAST-K on the regional higher education cooperation agreement executed in Tulmulla. Shared agreement; no separate bilateral instrument implied.",
+    "url": "https://dcs.uol.ac.in/Uploads/MoU/pdf_20251029172944.pdf#page=3",
+    "locator": "Preamble and execution; pp. 1, 3",
+    "date": "2025-08-02"
+  },
+  {
+    "name": "University of Ladakh",
+    "type": "university",
+    "relationship": "Signed multilateral MoU",
+    "description": "Named with SKUAST-K on the regional higher education cooperation agreement executed in Tulmulla. Shared agreement; no separate bilateral instrument implied.",
+    "url": "https://dcs.uol.ac.in/Uploads/MoU/pdf_20251029172944.pdf#page=3",
+    "locator": "Preamble and execution; pp. 1, 3",
+    "date": "2025-08-02"
+  },
+  {
+    "name": "University of Bremen",
+    "type": "university",
+    "relationship": "Consortium co-member",
+    "description": "Official roster names this organization and SKUAST-K (P14) in the Erasmus+ URGENT project on urban resilience and green infrastructure.",
+    "url": "https://urgent-project.net/en/php/page.php?p=102",
+    "locator": "Partners, P1 and P14",
+    "date": null
+  },
+  {
+    "name": "University of Catania",
+    "type": "university",
+    "relationship": "Consortium co-member",
+    "description": "Official roster names this organization and SKUAST-K (P14) in the Erasmus+ URGENT project on urban resilience and green infrastructure.",
+    "url": "https://urgent-project.net/en/php/page.php?p=102",
+    "locator": "Partners, P2 and P14",
+    "date": null
+  },
+  {
+    "name": "Estonian University of Life Sciences",
+    "type": "university",
+    "relationship": "Consortium co-member",
+    "description": "Official roster names this organization and SKUAST-K (P14) in the Erasmus+ URGENT project on urban resilience and green infrastructure.",
+    "url": "https://urgent-project.net/en/php/page.php?p=102",
+    "locator": "Partners, P3 and P14",
+    "date": null
+  },
+  {
+    "name": "Martin Luther University Halle-Wittenberg",
+    "type": "university",
+    "relationship": "Consortium co-member",
+    "description": "Official roster names this organization and SKUAST-K (P14) in the Erasmus+ URGENT project on urban resilience and green infrastructure.",
+    "url": "https://urgent-project.net/en/php/page.php?p=102",
+    "locator": "Partners, P4 and P14",
+    "date": null
+  },
+  {
+    "name": "National University of Mongolia",
+    "type": "university",
+    "relationship": "Consortium co-member",
+    "description": "Official roster names this organization and SKUAST-K (P14) in the Erasmus+ URGENT project on urban resilience and green infrastructure.",
+    "url": "https://urgent-project.net/en/php/page.php?p=102",
+    "locator": "Partners, P5 and P14",
+    "date": null
+  },
+  {
+    "name": "Khovd University",
+    "type": "university",
+    "relationship": "Consortium co-member",
+    "description": "Official roster names this organization and SKUAST-K (P14) in the Erasmus+ URGENT project on urban resilience and green infrastructure.",
+    "url": "https://urgent-project.net/en/php/page.php?p=102",
+    "locator": "Partners, P6 and P14",
+    "date": null
+  },
+  {
+    "name": "Mongolian University of Life Sciences",
+    "type": "university",
+    "relationship": "Consortium co-member",
+    "description": "Official roster names this organization and SKUAST-K (P14) in the Erasmus+ URGENT project on urban resilience and green infrastructure.",
+    "url": "https://urgent-project.net/en/php/page.php?p=102",
+    "locator": "Partners, P7 and P14",
+    "date": null
+  },
+  {
+    "name": "Urban Planning and Research Institute, Ulaanbaatar",
+    "type": "research institute",
+    "relationship": "Consortium co-member",
+    "description": "Official roster names this organization and SKUAST-K (P14) in the Erasmus+ URGENT project on urban resilience and green infrastructure.",
+    "url": "https://urgent-project.net/en/php/page.php?p=102",
+    "locator": "Partners, P9 and P14",
+    "date": null
+  },
+  {
+    "name": "National Garden Park of Ulaanbaatar",
+    "type": "other",
+    "relationship": "Consortium co-member",
+    "description": "Official roster names this organization and SKUAST-K (P14) in the Erasmus+ URGENT project on urban resilience and green infrastructure.",
+    "url": "https://urgent-project.net/en/php/page.php?p=102",
+    "locator": "Partners, P10 and P14",
+    "date": null
+  },
+  {
+    "name": "Jawaharlal Nehru University",
+    "type": "university",
+    "relationship": "Consortium co-member",
+    "description": "Official roster names this organization and SKUAST-K (P14) in the Erasmus+ URGENT project on urban resilience and green infrastructure.",
+    "url": "https://urgent-project.net/en/php/page.php?p=102",
+    "locator": "Partners, P11 and P14",
+    "date": null
+  },
+  {
+    "name": "Nirma University",
+    "type": "university",
+    "relationship": "Consortium co-member",
+    "description": "Official roster names this organization and SKUAST-K (P14) in the Erasmus+ URGENT project on urban resilience and green infrastructure.",
+    "url": "https://urgent-project.net/en/php/page.php?p=102",
+    "locator": "Partners, P12 and P14",
+    "date": null
+  },
+  {
+    "name": "Pondicherry University",
+    "type": "university",
+    "relationship": "Consortium co-member",
+    "description": "Official roster names this organization and SKUAST-K (P14) in the Erasmus+ URGENT project on urban resilience and green infrastructure.",
+    "url": "https://urgent-project.net/en/php/page.php?p=102",
+    "locator": "Partners, P13 and P14",
+    "date": null
+  },
+  {
+    "name": "National Institute of Urban Affairs",
+    "type": "research institute",
+    "relationship": "Consortium co-member",
+    "description": "Official roster names this organization and SKUAST-K (P14) in the Erasmus+ URGENT project on urban resilience and green infrastructure.",
+    "url": "https://urgent-project.net/en/php/page.php?p=102",
+    "locator": "Partners, P15 and P14",
+    "date": null
+  },
+  {
+    "name": "Gujarat International Finance Tec-City Company Limited",
+    "type": "company",
+    "relationship": "Consortium co-member",
+    "description": "Official roster names this organization and SKUAST-K (P14) in the Erasmus+ URGENT project on urban resilience and green infrastructure.",
+    "url": "https://urgent-project.net/en/php/page.php?p=102",
+    "locator": "Partners, P16 and P14",
+    "date": null
+  },
+  {
+    "name": "University of Bremen",
+    "type": "university",
+    "relationship": "Consortium co-member",
+    "description": "Project coordinator lists this organization alongside SKUAST-K in the funded ENTER environmental open data and education consortium (duration listed as November 2025 through October 2028).",
+    "url": "https://www.uni-bremen.de/zmml/projekte/enter",
+    "locator": "Project Information and Partners",
+    "date": null
+  },
+  {
+    "name": "Estonian University of Life Sciences",
+    "type": "university",
+    "relationship": "Consortium co-member",
+    "description": "Project coordinator lists this organization alongside SKUAST-K in the funded ENTER environmental open data and education consortium (duration listed as November 2025 through October 2028).",
+    "url": "https://www.uni-bremen.de/zmml/projekte/enter",
+    "locator": "Project Information and Partners",
+    "date": null
+  },
+  {
+    "name": "National Research Council of Italy (CNR)",
+    "type": "research institute",
+    "relationship": "Consortium co-member",
+    "description": "Project coordinator lists this organization alongside SKUAST-K in the funded ENTER environmental open data and education consortium (duration listed as November 2025 through October 2028).",
+    "url": "https://www.uni-bremen.de/zmml/projekte/enter",
+    "locator": "Project Information and Partners",
+    "date": null
+  },
+  {
+    "name": "Center for Systems Innovation, Hungary",
+    "type": "other",
+    "relationship": "Consortium co-member",
+    "description": "Project coordinator lists this organization alongside SKUAST-K in the funded ENTER environmental open data and education consortium (duration listed as November 2025 through October 2028).",
+    "url": "https://www.uni-bremen.de/zmml/projekte/enter",
+    "locator": "Project Information and Partners",
+    "date": null
+  },
+  {
+    "name": "Jawaharlal Nehru University",
+    "type": "university",
+    "relationship": "Consortium co-member",
+    "description": "Project coordinator lists this organization alongside SKUAST-K in the funded ENTER environmental open data and education consortium (duration listed as November 2025 through October 2028).",
+    "url": "https://www.uni-bremen.de/zmml/projekte/enter",
+    "locator": "Project Information and Partners",
+    "date": null
+  },
+  {
+    "name": "Pondicherry University",
+    "type": "university",
+    "relationship": "Consortium co-member",
+    "description": "Project coordinator lists this organization alongside SKUAST-K in the funded ENTER environmental open data and education consortium (duration listed as November 2025 through October 2028).",
+    "url": "https://www.uni-bremen.de/zmml/projekte/enter",
+    "locator": "Project Information and Partners",
+    "date": null
+  },
+  {
+    "name": "North East Society for Agroecology Support",
+    "type": "nonprofit",
+    "relationship": "Consortium co-member",
+    "description": "Project coordinator lists this organization alongside SKUAST-K in the funded ENTER environmental open data and education consortium (duration listed as November 2025 through October 2028).",
+    "url": "https://www.uni-bremen.de/zmml/projekte/enter",
+    "locator": "Project Information and Partners",
+    "date": null
+  },
+  {
+    "name": "Universiti Malaysia Terengganu",
+    "type": "university",
+    "relationship": "Consortium co-member",
+    "description": "Project coordinator lists this organization alongside SKUAST-K in the funded ENTER environmental open data and education consortium (duration listed as November 2025 through October 2028).",
+    "url": "https://www.uni-bremen.de/zmml/projekte/enter",
+    "locator": "Project Information and Partners",
+    "date": null
+  },
+  {
+    "name": "Universiti Malaysia Sarawak",
+    "type": "university",
+    "relationship": "Consortium co-member",
+    "description": "Project coordinator lists this organization alongside SKUAST-K in the funded ENTER environmental open data and education consortium (duration listed as November 2025 through October 2028).",
+    "url": "https://www.uni-bremen.de/zmml/projekte/enter",
+    "locator": "Project Information and Partners",
+    "date": null
+  },
+  {
+    "name": "Terengganu Strategic & Integrity Institute",
+    "type": "research institute",
+    "relationship": "Consortium co-member",
+    "description": "Project coordinator lists this organization alongside SKUAST-K in the funded ENTER environmental open data and education consortium (duration listed as November 2025 through October 2028).",
+    "url": "https://www.uni-bremen.de/zmml/projekte/enter",
+    "locator": "Project Information and Partners",
+    "date": null
+  },
+  {
+    "name": "Estonian University of Life Sciences",
+    "type": "university",
+    "relationship": "Hosted academic exchange",
+    "description": "SKUAST-K reports hosting expert talks by these URGENT partners as part of the academic exchange.",
+    "url": "https://urgent-project.net/uploads/page/files/IN_SKUAST_sustainability_URGENT%20%28SKUAST-K%29%20GENERAL%20IMPACT%20AND%20SUSTAINABILITY.pdf#page=1",
+    "locator": "SKUAST-K Sustainability, p. 1",
+    "date": null
+  },
+  {
+    "name": "Martin Luther University Halle-Wittenberg",
+    "type": "university",
+    "relationship": "Hosted academic exchange",
+    "description": "SKUAST-K reports hosting expert talks by these URGENT partners as part of the academic exchange.",
+    "url": "https://urgent-project.net/uploads/page/files/IN_SKUAST_sustainability_URGENT%20%28SKUAST-K%29%20GENERAL%20IMPACT%20AND%20SUSTAINABILITY.pdf#page=1",
+    "locator": "SKUAST-K Sustainability, p. 1",
+    "date": null
+  },
+  {
+    "name": "National University of Mongolia",
+    "type": "university",
+    "relationship": "Hosted academic exchange",
+    "description": "SKUAST-K reports hosting expert talks by these URGENT partners as part of the academic exchange.",
+    "url": "https://urgent-project.net/uploads/page/files/IN_SKUAST_sustainability_URGENT%20%28SKUAST-K%29%20GENERAL%20IMPACT%20AND%20SUSTAINABILITY.pdf#page=1",
+    "locator": "SKUAST-K Sustainability, p. 1",
+    "date": null
+  },
+  {
+    "name": "Mongolian University of Life Sciences",
+    "type": "university",
+    "relationship": "Hosted academic exchange",
+    "description": "SKUAST-K reports hosting expert talks by these URGENT partners as part of the academic exchange.",
+    "url": "https://urgent-project.net/uploads/page/files/IN_SKUAST_sustainability_URGENT%20%28SKUAST-K%29%20GENERAL%20IMPACT%20AND%20SUSTAINABILITY.pdf#page=1",
+    "locator": "SKUAST-K Sustainability, p. 1",
+    "date": null
+  },
+  {
+    "name": "Pondicherry University",
+    "type": "university",
+    "relationship": "Student exchange",
+    "description": "URGENT publishes an itinerary for Pondicherry University students at SKUAST-K.",
+    "url": "https://urgent-project.net/uploads/page/files/Student%20Exchange%20Programme%20at%20SKUAST-K%20%28P-14%29%20for%20PU%20Students.pdf#page=1",
+    "locator": "Cover and programme",
+    "date": null
+  },
+  {
+    "name": "Jawaharlal Nehru University",
+    "type": "university",
+    "relationship": "Laboratory visit",
+    "description": "SKUAST-K faculty met colleagues at the Spatial Informative and Analysis Laboratory, School of Environmental Sciences, in a URGENT visit.",
+    "url": "https://urgent-project.net/uploads/page/files/Report_URGENT_29032022%20.pdf#page=5",
+    "locator": "Visit report, p. 5",
+    "date": "2022-03-29"
+  },
+  {
+    "name": "The Energy and Resources Institute (TERI)",
+    "type": "research institute",
+    "relationship": "Institutional visit",
+    "description": "The URGENT delegation including SKUAST-K visited TERI and discussed green infrastructure with its Centre for Forest Management & Governance.",
+    "url": "https://urgent-project.net/uploads/page/files/Report_URGENT_29032022%20.pdf#page=7",
+    "locator": "Visit report, p. 7",
+    "date": "2022-03-29"
+  },
+  {
+    "name": "European Union",
+    "type": "international organization",
+    "relationship": "Funding",
+    "description": "Erasmus+ provided funding for URGENT; SKUAST-K reports implementation at the university as a project partner.",
+    "url": "https://urgent-project.net/uploads/page/files/IN_SKUAST_sustainability_URGENT%20%28SKUAST-K%29%20GENERAL%20IMPACT%20AND%20SUSTAINABILITY.pdf#page=1",
+    "locator": "SKUAST-K Sustainability, p. 1",
+    "date": null
+  },
+  {
+    "name": "European Union",
+    "type": "international organization",
+    "relationship": "Funding",
+    "description": "The University of Bremen identifies Erasmus+ as the source of support for ENTER and lists SKUAST-K as a partner.",
+    "url": "https://www.uni-bremen.de/zmml/projekte/enter",
+    "locator": "Funding and Partners",
+    "date": null
+  },
+  {
+    "name": "German Academic Exchange Service (DAAD)",
+    "type": "nonprofit",
+    "relationship": "Hosted workshop",
+    "description": "DAAD reports holding a two-day higher education internationalisation workshop at SKUAST-K on 10–11 April.",
+    "url": "https://www.daad.in/en/2025/04/25/daad-ihed-workshop-2025-in-jammu-kashmir/",
+    "locator": "DAAD workshop account",
+    "date": "2025-04-10"
+  },
+  {
+    "name": "Indian Institute of Management Jammu",
+    "type": "university",
+    "relationship": "Signed MoU",
+    "description": "Partner's archive reports signed agreement for academic, research, innovation, and regional development collaboration.",
+    "url": "https://www.iimj.ac.in/sites/default/files/upload/mdeiaroom/IIM_Jammu_Inks_MoU_with_Sheri-e-Kashmir_University-compressed.pdf#page=21",
+    "locator": "Partner media archive, p. 21",
+    "date": "2024-03-21"
+  },
+  {
+    "name": "International Crops Research Institute for the Semi-Arid Tropics (ICRISAT)",
+    "type": "research institute",
+    "relationship": "Signed MoU",
+    "description": "ICRISAT’s press room republishes a report of an executed research and academic collaboration memorandum focused on climate-resilient agriculture.",
+    "url": "https://pressroom.icrisat.org/skuast-k-icrisat-sign-mou-to-boost-climate-resilient-agriculture-in-jk",
+    "locator": "Partner press room",
+    "date": "2025-07-08"
+  },
+  {
+    "name": "National Institute of Technology Srinagar",
+    "type": "university",
+    "relationship": "Signed MoU",
+    "description": "SKUAST-K's incubation centre describes a separate NIT Srinagar instrument on innovation, incubation, facilities and intellectual property guidance.",
+    "url": "https://www.skiie.in/DownloadPdf/MoUNIT.pdf#page=1",
+    "locator": "Incubation-centre MoU summary",
+    "date": null
+  },
+  {
+    "name": "Sant Longowal Institute of Engineering and Technology (SLIET)",
+    "type": "university",
+    "relationship": "Signed MoU",
+    "description": "The partner posts the executed institutional cooperation agreement.",
+    "url": "https://fet.sliet.ac.in/files/2022/12/MOU-WITH-SHER-E-KASHMIR-UNIVERSITY-OF-AGRICULTURAL-SCIENCES-AND-TECHNOLOGY-KASHMIR.pdf#page=5",
+    "locator": "Signed instrument, Article X, pp. 5–6",
+    "date": "2022-11-24"
+  },
+  {
+    "name": "Tamil Nadu Agricultural University",
+    "type": "university",
+    "relationship": "Signed MoU",
+    "description": "TNAU's press note records an agreement for postgraduate sandwich and twinning research programmes.",
+    "url": "https://agritech.tnau.ac.in/tnaupressnotes/pdf/2023/TNAU%20inks%20MoU%20with%20SKUAST%20-%20Eng.pdf#page=1",
+    "locator": "Partner press note, p. 1",
+    "date": "2023-05-15"
+  },
+  {
+    "name": "National Institute of Electronics and Information Technology, Jammu and Kashmir",
+    "type": "government",
+    "relationship": "Signed MoU",
+    "description": "NIELIT describes a signed MoU with SKUAST-K for skilling and research during its Srinagar inauguration report. Event date identifies the announcement; execution date is unspecified.",
+    "url": "https://www.nielit.gov.in/srinagar/styleswitcher/switch/berry/custom/theme2?destination=nielit-news-gallery%3Fgallery%3D21737",
+    "locator": "Partner event report",
+    "date": null
+  },
+  {
+    "name": "Murdoch University",
+    "type": "university",
+    "relationship": "Reported signed MoU",
+    "description": "Public reporting identifies an academic and research agreement signed in New Delhi.",
+    "url": "https://thekashmirhorizon.com/2025/02/20/skuast-kashmir-murdoch-university-australia-ink-mou-for-academic-and-research-collaboration/",
+    "locator": "Signing report",
+    "date": "2025-02-18"
+  },
+  {
+    "name": "Western Sydney University",
+    "type": "university",
+    "relationship": "Reported signed MoU",
+    "description": "Press report citing university authorities describes a sandwich Masters programme agreement and joint supervision.",
+    "url": "https://kashmirreader.com/2022/11/24/skuast-kashmir-inks-mou-with-western-sydney-university/",
+    "locator": "Signing report published 24 Nov 2022",
+    "date": null
+  },
+  {
+    "name": "Western Sydney University",
+    "type": "university",
+    "relationship": "Training provision",
+    "description": "Reporting describes a 16-week Western Sydney University Business School programme for SKUAST-K student entrepreneurship under NAHEP.",
+    "url": "https://epaper.kashmirobserver.net/uploads/epaper/2021-05/608db0c90fc96.pdf#page=5",
+    "locator": "Published report, p. 5",
+    "date": null
+  },
+  {
+    "name": "Kansas State University",
+    "type": "university",
+    "relationship": "Training provision",
+    "description": "A K-State faculty CV records a grant for capacity building of SKUAST-Kashmir students at K-State.",
+    "url": "https://www.agronomy.k-state.edu/about/people/faculty/prasad-pv-vara/documents/Vara-Prasad-Complete-CV-October-2025.pdf#page=91",
+    "locator": "Grant list, p. 91",
+    "date": null
+  },
+  {
+    "name": "University of Padova",
+    "type": "university",
+    "relationship": "Academic exchange",
+    "description": "The partners' staff/student mobility programme is listed in SKUAST-K's Glimpses of Research Activities. A related paper acknowledges an Erasmus project linking two labs at the universities.",
+    "url": "https://www.skiie.in/DownloadPdf/GlimpsesofResearchActivities.pdf#page=37",
+    "locator": "Printed p. 31, row 133",
+    "date": null
+  },
+  {
+    "name": "Kashmir Care Foundation",
+    "type": "nonprofit",
+    "relationship": "Agreement cancelled",
+    "description": "Indian Express reproduces SKUAST-K's memorandum cancelling with immediate effect the Letter of Agreement signed on 15 April 2025. It is a historical relationship.",
+    "url": "https://indianexpress.com/article/india/3-kashmir-universities-cancel-mou-with-us-based-ngo-10633121/lite/",
+    "locator": "13 April 2026 report quoting cancellation memo",
+    "date": null
+  },
+  {
+    "name": "Government Degree College Sopore",
+    "type": "university",
+    "relationship": "Reported signed MoU",
+    "description": "The college reports a multi-institution agreement with the Higher Education Department, SKUAST-K and the University of Kashmir to introduce college-level skill development.",
+    "url": "https://gdcsopore.ac.in/achievements/mou-has-been-signed-with-hed-skuast-k-kashmir-university/",
+    "locator": "College announcements, 16 June 2021",
+    "date": null
+  },
+  {
+    "name": "Jammu and Kashmir Higher Education Department",
+    "type": "government",
+    "relationship": "Reported signed MoU",
+    "description": "Government Degree College Sopore names this department and SKUAST-K in the college-level skill development agreement.",
+    "url": "https://gdcsopore.ac.in/achievements/mou-has-been-signed-with-hed-skuast-k-kashmir-university/",
+    "locator": "College announcements, 16 June 2021",
+    "date": null
+  },
+  {
+    "name": "Integral University",
+    "type": "university",
+    "relationship": "Reported signed MoU",
+    "description": "Public signing report records an interuniversity memorandum for cooperation.",
+    "url": "https://kashmirreader.com/2021/09/16/skuast-k-integral-university-lucknow-enter-into-mou-for-mutual-cooperation/",
+    "locator": "16 September 2021 reporting",
+    "date": null
+  },
+  {
+    "name": "Central University of Kashmir",
+    "type": "university",
+    "relationship": "Reported signed MoU",
+    "description": "Signing report identifies a separate bilateral academic and research cooperation agreement concluded around the sustainable-development entrepreneurship conference.",
+    "url": "https://kashmirreader.com/2022/12/22/cuk-inks-pact-with-skuast-k-to-promote-academic-research-co-operation/",
+    "locator": "22 December 2022 reporting",
+    "date": null
+  },
+  {
+    "name": "Centre for Invention, Innovation, Incubation and Training, Government Polytechnic College Baramulla",
+    "type": "other",
+    "relationship": "Reported signed MoU",
+    "description": "Signing report names CIIIT Baramulla and Advance Tech India in an innovation and skills agreement with SKUAST-K.",
+    "url": "https://kashmirreader.com/2022/11/19/skuast-k-signs-mou-with-ciiit-baramulla-advance-tech-india-pvt-ltd-chandigarh/",
+    "locator": "19 November 2022 reporting",
+    "date": null
+  },
+  {
+    "name": "Advance Tech India Private Limited",
+    "type": "company",
+    "relationship": "Reported signed MoU",
+    "description": "Signing report names Advance Tech India and CIIIT Baramulla in an innovation and skills agreement with SKUAST-K.",
+    "url": "https://kashmirreader.com/2022/11/19/skuast-k-signs-mou-with-ciiit-baramulla-advance-tech-india-pvt-ltd-chandigarh/",
+    "locator": "19 November 2022 reporting",
+    "date": null
+  },
+  {
+    "name": "International Maize and Wheat Improvement Center (CIMMYT)",
+    "type": "research institute",
+    "relationship": "Material exchange",
+    "description": "University research report lists a collaborative maize material-exchange programme funded by AICRP Maize.",
+    "url": "https://www.skiie.in/DownloadPdf/GlimpsesofResearchActivities.pdf#page=37",
+    "locator": "Printed p. 31, row 123",
+    "date": null
+  },
+  {
+    "name": "Essentiv LLC",
+    "type": "company",
+    "relationship": "Research material support",
+    "description": "University research report names the US company (printed/transcribed as Essentive-LLC) as SKUAST-K’s partner providing material support for pre- and post-harvest 1-MCP research on Red Delicious apple shelf life. A US federal court opinion independently confirms the legal name Essentiv LLC and its work on 1-MCP. The university report does not establish uptake at a named cold store.",
+    "url": "https://www.skiie.in/DownloadPdf/GlimpsesofResearchActivities.pdf#page=37",
+    "locator": "Printed p. 31, row 124",
+    "date": null,
+    "identity_url": "https://www.govinfo.gov/content/pkg/USCOURTS-ded-1_16-cv-00662/pdf/USCOURTS-ded-1_16-cv-00662-7.pdf#page=2"
+  },
+  {
+    "name": "International Rice Research Institute (IRRI)",
+    "type": "research institute",
+    "relationship": "Project participation",
+    "description": "University research report lists rice material exchange via the International Network for Genetic Evaluation of Rice and STRASA Phase 3.",
+    "url": "https://www.skiie.in/DownloadPdf/GlimpsesofResearchActivities.pdf#page=37",
+    "locator": "Printed p. 31, rows 125–126",
+    "date": null
+  },
+  {
+    "name": "Bangor University",
+    "type": "university",
+    "relationship": "Listed research collaborator",
+    "description": "University research report names Bangor University for KASP genomics in rice.",
+    "url": "https://www.skiie.in/DownloadPdf/GlimpsesofResearchActivities.pdf#page=37",
+    "locator": "Printed p. 31, row 127",
+    "date": null
+  },
+  {
+    "name": "Verbeek",
+    "type": "company",
+    "relationship": "Listed research collaborator",
+    "description": "University research report names Verbeek as the partner in an Indo-Dutch collaborative project evaluating apple varieties on M.9-T337 rootstock. Legal name unspecified.",
+    "url": "https://www.skiie.in/DownloadPdf/GlimpsesofResearchActivities.pdf#page=37",
+    "locator": "Printed p. 31, row 131",
+    "date": null
+  },
+  {
+    "name": "International Potash Institute",
+    "type": "research institute",
+    "relationship": "Listed research collaborator",
+    "description": "University research report credits the Switzerland-based institute in the polyhalite effects project on apple growth, yield and quality in Kashmir.",
+    "url": "https://www.skiie.in/DownloadPdf/GlimpsesofResearchActivities.pdf#page=37",
+    "locator": "Printed p. 31, row 134",
+    "date": null
+  },
+  {
+    "name": "Tricho Agronica Private Limited",
+    "type": "company",
+    "relationship": "Listed research collaborator",
+    "description": "University research report names the company in an oil-based bio-formulation evaluation project involving tomato foliar diseases.",
+    "url": "https://www.skiie.in/DownloadPdf/GlimpsesofResearchActivities.pdf#page=37",
+    "locator": "Printed p. 31, row 122",
+    "date": null
+  },
+  {
+    "name": "Seven Star Fruits Private Limited",
+    "type": "company",
+    "relationship": "Listed partner",
+    "description": "SKUAST-K ranking annex names the organization in its partnership table; the row gives no execution status or collaboration scope.",
+    "url": "https://www.skuastkashmir.ac.in/frmPDF.aspx?FN=20_ranking-compressed.pdf#page=199",
+    "locator": "Annexure C7, p. 199, row 1",
+    "date": null
+  },
+  {
+    "name": "Jammu and Kashmir Fruit and Vegetable Processing and Integrated Cold Chain Association",
+    "type": "association",
+    "relationship": "Listed partner",
+    "description": "SKUAST-K ranking annex names the organization in its partnership table; the row gives no execution status or collaboration scope.",
+    "url": "https://www.skuastkashmir.ac.in/frmPDF.aspx?FN=20_ranking-compressed.pdf#page=199",
+    "locator": "Annexure C7, p. 199, row 2",
+    "date": null
+  },
+  {
+    "name": "Biotech Consortium India Limited",
+    "type": "company",
+    "relationship": "Listed partner",
+    "description": "SKUAST-K ranking annex names the organization in its partnership table; the row gives no execution status or collaboration scope.",
+    "url": "https://www.skuastkashmir.ac.in/frmPDF.aspx?FN=20_ranking-compressed.pdf#page=199",
+    "locator": "Annexure C7, p. 199, row 3",
+    "date": null
+  },
+  {
+    "name": "Western Sydney University",
+    "type": "university",
+    "relationship": "Listed partner",
+    "description": "SKUAST-K ranking annex names the organization in its partnership table; the row gives no execution status or collaboration scope.",
+    "url": "https://www.skuastkashmir.ac.in/frmPDF.aspx?FN=20_ranking-compressed.pdf#page=199",
+    "locator": "Annexure C7, p. 199, row 4",
+    "date": null
+  },
+  {
+    "name": "H N Agri Serve Private Limited",
+    "type": "company",
+    "relationship": "Listed partner",
+    "description": "SKUAST-K ranking annex names the organization in its partnership table; the row gives no execution status or collaboration scope.",
+    "url": "https://www.skuastkashmir.ac.in/frmPDF.aspx?FN=20_ranking-compressed.pdf#page=199",
+    "locator": "Annexure C7, p. 199, row 5",
+    "date": null
+  },
+  {
+    "name": "Sickle Innovations Private Limited",
+    "type": "company",
+    "relationship": "Listed partner",
+    "description": "SKUAST-K ranking annex names the organization in its partnership table; the row gives no execution status or collaboration scope.",
+    "url": "https://www.skuastkashmir.ac.in/frmPDF.aspx?FN=20_ranking-compressed.pdf#page=199",
+    "locator": "Annexure C7, p. 199, row 6",
+    "date": null
+  },
+  {
+    "name": "Cytozyme Laboratories",
+    "type": "company",
+    "relationship": "Listed partner",
+    "description": "SKUAST-K ranking annex names the organization in its partnership table; the row gives no execution status or collaboration scope.",
+    "url": "https://www.skuastkashmir.ac.in/frmPDF.aspx?FN=20_ranking-compressed.pdf#page=199",
+    "locator": "Annexure C7, p. 199, row 7",
+    "date": null
+  },
+  {
+    "name": "Ayurvet Limited",
+    "type": "company",
+    "relationship": "Listed partner",
+    "description": "SKUAST-K ranking annex names the organization in its partnership table; the row gives no execution status or collaboration scope.",
+    "url": "https://www.skuastkashmir.ac.in/frmPDF.aspx?FN=20_ranking-compressed.pdf#page=199",
+    "locator": "Annexure C7, p. 199, row 8",
+    "date": null
+  }
+]

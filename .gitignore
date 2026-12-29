@@ -1,0 +1,25 @@
+# Local environment and secrets
+koi.env
+.env
+.env.*
+*.pem
+*.key
+
+# Runtime state (DB password, sockets, PID files, vault, auth observations)
+state/
+logs/
+
+# Local virtualenvs, PostgreSQL binaries, and database cluster
+venv/
+pg/
+pgdata/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Editor / OS
+.DS_Store
+*.swp

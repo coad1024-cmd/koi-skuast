@@ -1,0 +1,243 @@
+{
+  "retrieved": "2026-12-26",
+  "found": true,
+  "pages_checked": [
+    {
+      "url": "https://skuastkashmir.ac.in/",
+      "status": "ok",
+      "note": "Homepage, 520 links enumerated. Nav item 'Publications, Patents & Startups' -> PublicationDisplay.aspx. Carousel section 'Achievers/Entrepreneurs' linking 12 per-innovator standee PDFs. No incubation/incubator link anywhere in nav."
+    },
+    {
+      "url": "https://skuastkashmir.ac.in/PublicationDisplay.aspx",
+      "status": "ok",
+      "note": "FOUND. Bootstrap tabs: Research Papers (#menu-1, default), Patents (#menu-2, 'Showing 25 results'), StartUps (#menu-3). The StartUps pane contains ONLY 21 <img> tags, no text, no table - the list is published as 21 JPEG posters."
+    },
+    {
+      "url": "https://skuastkashmir.ac.in/img/product/standee%20innovator1.jpg .. standee%20innovator21.jpg",
+      "status": "ok",
+      "note": "All 21 images fetched (HTTP 200) and read. standee innovator22.jpg and 23.jpg return 404, confirming the list is exactly 21 posters. Images 1-19 are 1080x2160; 20-21 are 1800x4200 and carry 2023 G20/International Education Fair branding (later additions)."
+    },
+    {
+      "url": "https://skuastkashmir.ac.in/DisplayDivisions.aspx?id=307",
+      "status": "ok",
+      "note": "NAHEP, IDP SKUAST-K. Mentions 'Enable Discovery-cum-incubation Centre for translational research' as a GOAL and an 'Entrepreneurs For The Future' value. All 5 tabs (Overview/Vision-Goals/Mission-Mandates/Achievements/Staff) inspected: no startups list, no named incubation centre."
+    },
+    {
+      "url": "https://skuastkashmir.ac.in/DisplayDivisions.aspx?id=302",
+      "status": "ok",
+      "note": "Research division landing page. No startup/incubation content (1436 chars, 0 keyword hits)."
+    },
+    {
+      "url": "https://skuastkashmir.ac.in/DisplayDivisions.aspx?id=303",
+      "status": "ok",
+      "note": "Extension division landing page. 0 keyword hits for startup/incubat/entrepren/agri-business."
+    },
+    {
+      "url": "https://skuastkashmir.ac.in/DisplayDivisionPageInformation.aspx?id=504",
+      "status": "ok",
+      "note": "'Research Centres'. 955 chars, 0 keyword hits - no incubation centre listed."
+    },
+    {
+      "url": "https://skuastkashmir.ac.in/DisplayInformation.aspx?id=218",
+      "status": "ok",
+      "note": "'Technologies Developed' landing page. 1067 chars, 0 keyword hits."
+    },
+    {
+      "url": "https://skuastkashmir.ac.in/frmDownloadPdf.aspx?FN=standee%20innovator%20for%20web_NN.pdf (NN=01..22)",
+      "status": "mixed",
+      "note": "Probed 22 values. HTTP 200 for 01,04,05,07,11,12,13,14,15,16,17,18 (12 PDFs = the 12 names in the homepage carousel). HTTP 500 for 02,03,06,08,09,10,19,20,21,22. These PDFs duplicate a subset of the 21 posters; the posters are the complete source."
+    },
+    {
+      "url": "https://skuastkashmir.ac.in/frmDownloadPdf.aspx?FN=NahepIIC.pdf",
+      "status": "not fetched",
+      "note": "Linked from the NAHEP page as 'IIC'. Not opened (outside the crawl cap); contents unverified."
+    },
+    {
+      "url": "https://sites.google.com/view/atalranking-idp-nahep-skuast-k/home",
+      "status": "not fetched",
+      "note": "Off-domain Google Sites microsite linked as 'Atal Ranking'. Not crawled."
+    },
+    {
+      "url": "https://skuastkashmir.ac.in/Publications.aspx",
+      "status": "404",
+      "note": "Dead page (known from prior work; not re-requested this run)."
+    },
+    {
+      "url": "https://skuastkashmir.ac.in/Technologies.aspx",
+      "status": "404",
+      "note": "Dead page (known from prior work; not re-requested this run)."
+    }
+  ],
+  "startups": [
+    {
+      "name": "Anticancer Futuristic Functional Food",
+      "founder": "Dr. Khalid Zaffar Masoodi, Assistant Professor (Division of Plant Biotechnology)",
+      "sector": "Functional food / nutraceuticals",
+      "detail": "Poster headline 'MAGIC FOOD'. Labelled 'NAME OF THE STARTUP'. About the innovation: magic food designed from underutilized plant TaxO; anticancer potential against prostate cancer proven in vitro and in vivo and lung cancer (in vivo).",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator1.jpg (shown in the 'StartUps' tab of https://skuastkashmir.ac.in/PublicationDisplay.aspx)"
+    },
+    {
+      "name": "Ready market for organic food",
+      "founder": "Fazil Fayaz Wani, Student",
+      "sector": "Agri e-commerce / organic marketing",
+      "detail": "Poster headline 'PERMAVEGKART'. Labelled 'NAME OF THE STARTUP'. Smartphone app 'PermaVegKart' letting certified organic vegetable farmers sell online and consumers get doorstep delivery. Achievement listed: selected for Agripreneurship Orientation Program (AOP) by Agri-Food Business and Incubation Centre (AFBIC), IIT Kharagpur under RKVY-RAFTAR, completed 21 March 2021.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator2.jpg (shown in the 'StartUps' tab of https://skuastkashmir.ac.in/PublicationDisplay.aspx)"
+    },
+    {
+      "name": "Low cost Trichoderma formulations as a bio-input under Natural Farming",
+      "founder": "Dr. F. A. Mohiddin, Associate Professor/Senior Scientist (AICRP, Rice) MRCFC, Khudwani, Anantnag",
+      "sector": "Biocontrol / bio-inputs",
+      "detail": "Poster headline 'TRICHODERMA'. Labelled 'NAME OF THE STARTUP'. Bio-formulations for disease management; patents cited US 7,815,903 B2 (19-10-2010) and India No. 23609 (26-10-2010).",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator3.jpg (shown in the 'StartUps' tab of https://skuastkashmir.ac.in/PublicationDisplay.aspx)"
+    },
+    {
+      "name": "ColdFlora Solutions",
+      "founder": "Wardah Shah, Student",
+      "sector": "Cold chain / post-harvest logistics",
+      "detail": "Poster headline 'COLD FLORA SOLUTIONS'. Labelled 'NAME OF THE STARTUP'. Portable, renewable-energy, wheel-mountable modified-atmosphere smart micro cold storages for flowers. Achievements include Best Business Idea at ICAR-CTCRI Agri Business Incubator; 4th in National Business Plan Competition (Nagpur); finalist Aakaar/Smart Pitch IIT Bombay; finalist DS Social Tech Innovation Challenge (DERBI Foundation); 3rd in AGRI-HACKATHON 2021 (Bihar Agricultural University).",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator4.jpg (shown in the 'StartUps' tab of https://skuastkashmir.ac.in/PublicationDisplay.aspx)"
+    },
+    {
+      "name": "Kashmir Pyrolytic Technologies",
+      "founder": "Owais Ali Wani, Student",
+      "sector": "Agri-waste to biochar / soil amendments",
+      "detail": "Poster headline 'PYROLYTIC TECHNOLOGIES'. Labelled 'NAME OF THE STARTUP'. Multipurpose pyrolysers converting agri-horti-forestry residues into soil amendments. Achievements: patent published at Indian Patent Office New Delhi; VC felicitation award; shortlisted for NIDHI PRAYAS NAARM; validated prototype.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator5.jpg (shown in the 'StartUps' tab of https://skuastkashmir.ac.in/PublicationDisplay.aspx)"
+    },
+    {
+      "name": "Ai-Driven Decision Support System For Precision Apple Farming",
+      "founder": "Dr. Basharat Ahmad Bhat, Director",
+      "sector": "AI / crop advisory app",
+      "detail": "Poster headline 'APPLEDOC'. Labelled 'NAME OF THE STARTUP'. AI mobile crop advisory app for apple orchardists; diagnoses pest damage, diseases, nutrient deficiencies; weather and orchard-specific advisories; expert chat/video. Achievements include BIRAC BIG Award 50 lacs, international postdoctoral fellowship $500K, Oracle Award.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator6.jpg (shown in the 'StartUps' tab of https://skuastkashmir.ac.in/PublicationDisplay.aspx)"
+    },
+    {
+      "name": "BB&GG (Be Blessed & Go Green)",
+      "founder": "Ahmer Bashir, Student",
+      "sector": "Organic fertilizer from waste",
+      "detail": "Poster headline 'BB&GG'. Labelled 'NAME OF THE STARTUP'. Converts human hair and poultry feathers into liquid organic fertilizer in ~50 minutes; mentored by Professor Imtiyaz Murtaza, Division of Basic Sciences & Humanities. Achievements: incubation and grant support from Ministry of Agricultural Production and Farmers Welfare, GOI under RKVY RAFTAR; winners of SOLVED CHALLENGE 2021 (UNDP/UNV); winners of I2EDC 'Million Dollar Ideas' pitch deck challenge 2022, IIT Jammu.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator7.jpg (shown in the 'StartUps' tab of https://skuastkashmir.ac.in/PublicationDisplay.aspx)"
+    },
+    {
+      "name": "Daskdan Innovations",
+      "founder": "Naveed A. Chikan, CSO",
+      "sector": "AI phytotherapy / animal health",
+      "detail": "Poster headline 'DASKDAN INNOVATIONS'. Labelled 'NAME OF THE STARTUP'. Computer-Aided Phytotherapy (CAP), an AI-driven response to antimicrobial resistance from the animal industry using Himalayan herbs. States more than 7 million INR raised for R&D. Achievements list Academia-Industry Training Fellow (DST-ZHAW), Entrepreneur In Residence at SINE IIT-Bombay, Biotechnology Ignition Grant innovator, 100000 USD raised in grants.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator8.jpg (shown in the 'StartUps' tab of https://skuastkashmir.ac.in/PublicationDisplay.aspx)"
+    },
+    {
+      "name": "Tech Chillies Sumbal, Kashmir",
+      "founder": "Masrat Mohi ud din, Student",
+      "sector": "Farm machinery / post-harvest",
+      "detail": "Poster headline 'TECH CHILLIES'. Labelled 'NAME OF THE STARTUP'. Low-cost manual chilli seed extraction technology. Achievements: selected for COHORT-4 ANUKURAN Program under RKVY-RAFTAAR, Agri Business Incubator, IIT (BHU) Varanasi; second best innovative idea (hardware) at Incubation Hub centre ICSC-IIC, Islamia College of Science & Commerce, Srinagar.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator9.jpg (shown in the 'StartUps' tab of https://skuastkashmir.ac.in/PublicationDisplay.aspx)"
+    },
+    {
+      "name": "Value addition to Seri-wastes",
+      "founder": "Dr. Aabid Khaliq Tantray, Assistant Professor (College of Temperate Sericulture, Mirgund)",
+      "sector": "Sericulture by-product value addition",
+      "detail": "Poster headline 'SERI-WASTES'. Labelled 'NAME OF THE STARTUP'. Value-added use of silkworm droppings; high-value extract containing DNJ, GABA via supercritical fluid extraction. Patent filed, Application No. 201941021007.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator10.jpg (shown in the 'StartUps' tab of https://skuastkashmir.ac.in/PublicationDisplay.aspx)"
+    },
+    {
+      "name": "Bursal Disease Vaccine",
+      "founder": "Nadeem Shabir, Assistant Professor / Junior Scientist",
+      "sector": "Veterinary vaccines",
+      "detail": "Poster headline 'IBD VACCINE'. NOTE: this poster is labelled 'NAME OF THE INNOVATION', not 'NAME OF THE STARTUP'. Safe vaccine candidate against Infectious Bursal Disease virus with high-fidelity RNA-dependent RNA polymerase; attenuation via mutagen-derived codon de-optimization.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator11.jpg (shown in the 'StartUps' tab of https://skuastkashmir.ac.in/PublicationDisplay.aspx)"
+    },
+    {
+      "name": "Development of Recombinant Lactic acid bacteria based vaccine for Salmonellosis in poultry",
+      "founder": "Dr. Syed Mudasir Andrabi, Associate Professor",
+      "sector": "Veterinary vaccines",
+      "detail": "Poster headline 'LABB VACCINE'. NOTE: labelled 'NAME OF THE INNOVATION', not 'NAME OF THE STARTUP'. Non-pathogenic lactic acid bacteria displaying FimH antigen of Salmonella typhimurium.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator12.jpg (shown in the 'StartUps' tab of https://skuastkashmir.ac.in/PublicationDisplay.aspx)"
+    },
+    {
+      "name": "Pheromone Technology",
+      "founder": "Dr. Barkat Hussain, Associate Professor cum Senior Scientist",
+      "sector": "Pest management / semiochemicals",
+      "detail": "Poster headline 'PHEROMONE'. Labelled 'NAME OF THE STARTUP'. Waterless technology for detection, delimiting, monitoring, mass trapping and mating disruption of insect pests. Achievements: technology won the BIG (Big Innovation Award) through BIRAC, GOI; revenue generated to University; Pheromone Technology Laboratory established in SKUAST-K.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator13.jpg (shown in the 'StartUps' tab of https://skuastkashmir.ac.in/PublicationDisplay.aspx)"
+    },
+    {
+      "name": "Liquid Biofertilizers Technology Colder regions",
+      "founder": "Dr. Zahoor Baba, Associate Professor cum Senior Scientist",
+      "sector": "Biofertilizers",
+      "detail": "Poster headline 'LIQUID BIOFERTILIZERS'. NOTE: labelled 'NAME OF THE INNOVATION', not 'NAME OF THE STARTUP'. Liquid carrier for bioinoculant production; 12-month shelf life vs 5-6 months for solid formulations; reduces chemical fertilizer dependence by 25-30%.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator14.jpg (shown in the 'StartUps' tab of https://skuastkashmir.ac.in/PublicationDisplay.aspx)"
+    },
+    {
+      "name": "Mistletoe Eradicator in walnut",
+      "founder": "Dr. Khurshid Ahmad Bhat, Assistant Professor cum Senior Scientist",
+      "sector": "Agri implements / plant protection",
+      "detail": "Poster headline 'MISTLETOE ERADICATOR'. Labelled 'NAME OF THE STARTUP'. Manipulating pole with terminal pruning saw and a container of growth regulator dripping onto the blade; combines mechanical and chemical mistletoe control. Achievements: developed/registered 12 IPRs for the University; best teacher award in University.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator15.jpg (shown in the 'StartUps' tab of https://skuastkashmir.ac.in/PublicationDisplay.aspx)"
+    },
+    {
+      "name": "Waste Wood Management",
+      "founder": "Tanzeel Khan, Student",
+      "sector": "Wood waste / epoxy furniture",
+      "detail": "Poster headline 'WASTE WOOD MANAGEMENT'. NOTE: labelled 'NAME OF THE INNOVATION', not 'NAME OF THE STARTUP'. Premium furniture and wood products from scrap wood using epoxy resin; described as first of its kind in Srinagar.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator16.jpg (shown in the 'StartUps' tab of https://skuastkashmir.ac.in/PublicationDisplay.aspx)"
+    },
+    {
+      "name": "AI Driven IoT System for Farm-Automation & Decision Support",
+      "founder": "Dr Ambreen Hamadani, Student",
+      "sector": "AI / IoT livestock farm automation",
+      "detail": "Poster headline 'SMART SHEEP BREEDER'. Labelled 'NAME OF THE STARTUP'. IoT and AI based decision support system (web application and Android app) plus IoT equipment for farm automation, data gathering, e-commerce, animal health monitoring, real-time veterinary support. Achievements include winner India Innovation Growth Program 2019 and N.S.R. Sastry Young Scientist Award 2020.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator17.jpg (shown in the 'StartUps' tab of https://skuastkashmir.ac.in/PublicationDisplay.aspx)"
+    },
+    {
+      "name": "Smart Irrigation Model for High Density Apple Variety Using Internet of Things (IoT)",
+      "founder": "Riyaz Ashraf, Student",
+      "sector": "IoT irrigation",
+      "detail": "Poster headline 'SMART IRRIGATION'. NOTE: labelled 'NAME OF THE INNOVATION', not 'NAME OF THE STARTUP'. Low-cost real-time indigenous sensor based, solar operated, data on mobile phone. Achievement: 'Recognised as Innovator by IDP-NAHEP-SKUAST-Kashmir'.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator18.jpg (shown in the 'StartUps' tab of https://skuastkashmir.ac.in/PublicationDisplay.aspx)"
+    },
+    {
+      "name": "Willow Wicker Peeling Machine",
+      "founder": "Masroor Ahmad Malik, Student",
+      "sector": "Agri implements / handicraft processing",
+      "detail": "Poster headline 'PEELING MACHINE'. Labelled 'NAME OF THE STARTUP'. Portable willow wicker peeling machine for wicker handicraft. Achievements: among top 10 innovations, Innopreneurs Startup Contest by Lemon Ideas at global level; top 10 at SPARK 2021-22 national social Pitchfest; top 3 at Ideathon 2021-22 conducted by NAHEP.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator19.jpg (shown in the 'StartUps' tab of https://skuastkashmir.ac.in/PublicationDisplay.aspx)"
+    },
+    {
+      "name": "Kashmeer OrganoGreens Private Limited",
+      "founder": "Miss Sameena Lone, Research Scholar, & Dr. Khursheed Hussain, Assistant Professor (Division of Vegetable Science)",
+      "sector": "Plant tissue culture media",
+      "detail": "Poster headline “COON'S TAIL MEDIA”. Labelled 'NAME OF THE STARTUP'. New economical tissue culture media for potato sprouts based on the aquatic Dal weed Ceratophyllum demersum from Dal Lake. Achievements: first prize Inter-School/Inter-College Innovative Idea Competition (Indore); grant-in-aid under RKVY-RAFTAAR at MANAGE, Hyderabad. Poster carries 2023 International Education Fair / G20 / NAHEP branding.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator20.jpg (shown in the 'StartUps' tab of https://skuastkashmir.ac.in/PublicationDisplay.aspx)"
+    },
+    {
+      "name": "Techno Orchard LLP (Farming Intelligently)",
+      "founder": "Rafiya Mushtaq, Director Techno Orchard; Researcher SKUAST-K",
+      "sector": "AI agri-robotics / orchard tools",
+      "detail": "Poster headline 'TECHNO ORCHARD LLP'. Labelled 'NAME OF THE STARTUP'. Product 'Robo Prune'; AI-based modified pruning tools for orchard cultural operations. Achievements: startup grant of 8 Lakh under NIDHI PRAYAS (DST) for 'Development of Automated Robotic Pruner and Pruning Model for High Density Apple Plantation using Sensor based Artificial Intelligence'; AI-Hackathon award IIT Kanpur and NAHEP-SKUAST-K; Best Innovation Idea at All India Agri Startup Convention by IDP-NAHEP, UHS Bagalkot; Top Innovator, Western Sydney University & NAHEP SKUAST-K; patent filed.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator21.jpg (shown in the 'StartUps' tab of https://skuastkashmir.ac.in/PublicationDisplay.aspx)"
+    }
+  ],
+  "incubation": [
+    {
+      "name": "NAHEP / IDP SKUAST-K (National Agricultural Higher Education Project, Institutional Development Plan)",
+      "detail": "The only entrepreneurship/incubation-adjacent unit with its own page. Stated IDP value 'Entrepreneurs For The Future: Provide aspiring student entrepreneurs a platform to pursue their startup dreams, and generate employment opportunities for the educated youth.' Stated IDP goal: 'Enable Discovery-cum-incubation Centre for translational research.' The page is read as an aspiration/goal statement - it does NOT name an established incubation centre, give it an address, staff, or a cohort list. Page has tabs Overview / Vision-Goals / Mission-Mandates / Achievements / Staff; none of them list startups or an incubator.",
+      "source": "https://skuastkashmir.ac.in/DisplayDivisions.aspx?id=307"
+    },
+    {
+      "name": "NAHEP IIC document (Institution's Innovation Council)",
+      "detail": "A PDF link labelled 'IIC' is listed among the NAHEP page's downloads. Linked but not opened in this crawl; the label is the only evidence of its content.",
+      "source": "https://skuastkashmir.ac.in/frmDownloadPdf.aspx?FN=NahepIIC.pdf (linked from https://skuastkashmir.ac.in/DisplayDivisions.aspx?id=307)"
+    },
+    {
+      "name": "Atal Ranking (ARIIA) microsite - IDP NAHEP SKUAST-K",
+      "detail": "External Google Sites microsite linked from the NAHEP page and from PublicationDisplay.aspx, labelled 'Atal Ranking'. Off-domain; not crawled.",
+      "source": "https://sites.google.com/view/atalranking-idp-nahep-skuast-k/home (linked from https://skuastkashmir.ac.in/DisplayDivisions.aspx?id=307)"
+    }
+  ],
+  "notes": [
+    "The startups list IS published, but only as images: the 'StartUps' tab (#menu-3) of https://skuastkashmir.ac.in/PublicationDisplay.aspx contains 21 <img> elements and zero text. Every field below was read visually off those posters; nothing was inferred from press releases or outside knowledge.",
+    "The posters are not uniformly labelled. 15 of 21 say 'NAME OF THE STARTUP'; 6 of 21 (posters 11, 12, 14, 16, 18 and - by the same template - the IBD/LABB vaccine pair) say 'NAME OF THE INNOVATION'. Entries using the innovation label are flagged in their 'detail' field; they may be technologies/innovators rather than incorporated startups.",
+    "Only two entries carry a legal entity suffix: 'Kashmeer OrganoGreens Private Limited' (poster 20) and 'Techno Orchard LLP' (poster 21). The rest are named as projects, products or ventures.",
+    "No agri-business incubator / incubation centre page exists on skuastkashmir.ac.in as of this crawl. The closest is the NAHEP/IDP page, which states a Discovery-cum-incubation Centre as a goal. Several posters cite incubators, but they are EXTERNAL to SKUAST-K: AFBIC IIT Kharagpur, Agri Business Incubator IIT (BHU) Varanasi, ICAR-CTCRI Agri Business Incubator, SINE IIT-Bombay, ICSC-IIC Islamia College Srinagar, and RKVY-RAFTAAR / NIDHI PRAYAS government schemes."
+  ]
+}

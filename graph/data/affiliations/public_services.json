@@ -1,0 +1,1395 @@
+[
+  {
+    "name": "INFLIBNET Centre",
+    "type": "government",
+    "relationship": "Signed MoU",
+    "description": "The SKUAST-K Central Library circular records an MoU with the INFLIBNET Centre for depositing the university's doctoral theses in Shodhganga.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=circular+for+uploading+thesis+26032025.pdf#page=1",
+    "locator": "Central Library circular AU/CL/MoU/INFL/1861",
+    "date": "2025-03-26",
+    "status": "Documented",
+    "category": "public_services",
+    "country": "IN",
+    "sub_units": [
+      {
+        "name": "Central Library (Sheikh ul Aalam Library), Shalimar",
+        "kind": "library",
+        "district": "srinagar"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "MoU",
+        "title": "MoU between SKUAST-K and UGC-INFLIBNET Centre under Shodhganga Project",
+        "reference": "AU/CL/MoU/INFL/1861",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=circular+for+uploading+thesis+26032025.pdf#page=1"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2025-03-26",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "CABI",
+    "type": "international organization",
+    "relationship": "Library resource provider",
+    "description": "The university library lists CABI as a host for ebooks available to registered users under perpetual access.",
+    "url": "https://skuastkashmir.ac.in/library/pages/information-base-annual-progress-reports.html",
+    "locator": "Electronic Sources of Information, ebook table",
+    "date": null,
+    "status": "Documented",
+    "category": "publisher_library",
+    "sub_units": [
+      {
+        "name": "Sheikh ul Aalam Library System",
+        "kind": "library",
+        "district": "srinagar"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "license",
+        "title": "CABI Perpetual e-Books Access (560+ titles)",
+        "reference": "SKUAST-K Library Annual Progress Report 2024-25, Section 2.2",
+        "url": "https://skuastkashmir.ac.in/library/pages/information-base-annual-progress-reports.html"
+      }
+    ],
+    "lifecycle": {
+      "start_date": null,
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "EBSCO Information Services",
+    "type": "company",
+    "relationship": "Library resource provider",
+    "description": "The university library lists EBSCOhost as a provider of ebooks available to registered users.",
+    "url": "https://skuastkashmir.ac.in/library/pages/information-base-annual-progress-reports.html",
+    "locator": "Electronic Sources of Information, ebook table",
+    "date": null,
+    "status": "Documented",
+    "category": "publisher_library",
+    "sub_units": [
+      {
+        "name": "Sheikh ul Aalam Library System",
+        "kind": "library",
+        "district": "srinagar"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "license",
+        "title": "EBSCOhost Perpetual e-Books Access (160+ titles)",
+        "reference": "SKUAST-K Library Annual Progress Report 2024-25, Section 2.2",
+        "url": "https://skuastkashmir.ac.in/library/pages/information-base-annual-progress-reports.html"
+      }
+    ],
+    "lifecycle": {
+      "start_date": null,
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Datanet India Limited",
+    "type": "company",
+    "relationship": "Library resource via consortium",
+    "description": "The university library records access to a Datanet India database through ICAR's CeRA subscription.",
+    "url": "https://skuastkashmir.ac.in/library/pages/collection-e-repository.html",
+    "locator": "E-repository, consortium access",
+    "date": "2023–24",
+    "status": "Documented",
+    "category": "publisher_library",
+    "country": "IN",
+    "sub_units": [
+      {
+        "name": "Sheikh ul Aalam Library System",
+        "kind": "library",
+        "district": "srinagar"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "license",
+        "title": "India Agri-Stat Database Access via ICAR CeRA Platform",
+        "reference": "Section 1.2.3 E-repository (2023-24)",
+        "url": "https://skuastkashmir.ac.in/library/pages/collection-e-repository.html"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2023",
+      "end_date": "2024",
+      "status": "historical"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "National Agricultural Education Accreditation Board (NAEAB)",
+    "type": "government",
+    "relationship": "Historical accreditation",
+    "description": "The ICAR board’s certificate in the university ranking submission records accreditation of SKUAST-K and listed constituent faculties through 27 March 2021.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=20_ranking-compressed.pdf#page=65",
+    "locator": "ICAR accreditation certificate, PDF p. 65",
+    "date": "Valid through 2021-03-27",
+    "status": "Documented",
+    "category": "regulatory_accreditation",
+    "country": "IN",
+    "sub_units": [
+      {
+        "name": "Faculty of Agriculture, Wadura / Shalimar / Mirgund",
+        "kind": "faculty",
+        "district": "baramulla"
+      },
+      {
+        "name": "Faculty of Horticulture, Shalimar / Wadura",
+        "kind": "faculty",
+        "district": "srinagar"
+      },
+      {
+        "name": "Faculty of Veterinary Sciences & Animal Husbandry, Shuhama",
+        "kind": "faculty",
+        "district": "ganderbal"
+      },
+      {
+        "name": "Faculty of Fisheries, Rangil",
+        "kind": "faculty",
+        "district": "ganderbal"
+      },
+      {
+        "name": "Faculty of Forestry, Benhama",
+        "kind": "faculty",
+        "district": "ganderbal"
+      }
+    ],
+    "people": [
+      {
+        "name": "Narendra Singh Rathore",
+        "role": "Deputy Director General (Agril. Edn.), ICAR & Vice-Chairman, NAEAB",
+        "affiliation": "partner"
+      },
+      {
+        "name": "Trilochan Mohapatra",
+        "role": "Secretary, DARE & Director General, ICAR & Chairman, NAEAB",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "certificate",
+        "title": "ICAR-NAEAB Certificate of Accreditation (valid through 27 March 2021)",
+        "reference": "Annexure A19, PDF p. 65",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=20_ranking-compressed.pdf#page=65"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2017-03",
+      "end_date": "2021-03-27",
+      "status": "expired"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar",
+        "ganderbal"
+      ]
+    }
+  },
+  {
+    "name": "Centre of Excellence for Dairy Skills in India (CEDSI)",
+    "type": "association",
+    "relationship": "Joint training",
+    "description": "Named as a collaborator on the month-long dairy-farming certificate programme hosted by SKUAST-K’s Division of Animal Nutrition under NAHEP.",
+    "url": "https://epaper.kashmirobserver.net/uploads/epaper/2021-12/61ca18efc746d.pdf#page=3",
+    "locator": "Dairy-farming certificate programme report, p. 3",
+    "date": "2021-12-27",
+    "status": "Documented",
+    "category": "public_services",
+    "country": "IN",
+    "sub_units": [
+      {
+        "name": "Division of Animal Nutrition",
+        "kind": "division",
+        "district": null
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. Nazir Ahmad Ganai",
+        "role": "Vice-Chancellor (Chief Guest)",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. A. M. Ganai",
+        "role": "Head, Division of Animal Nutrition & Course Director",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "programme",
+        "title": "Month-long Dairy-Farming Certificate Programme under NAHEP",
+        "reference": "Kashmir Observer, 2021-12-27, p. 3",
+        "url": "https://epaper.kashmirobserver.net/uploads/epaper/2021-12/61ca18efc746d.pdf#page=3"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2021-12",
+      "end_date": "2021-12-27",
+      "status": "historical"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "livestock-fibre"
+      ],
+      "works": [],
+      "districts": []
+    }
+  },
+  {
+    "name": "Agriculture Skill Council of India (ASCI)",
+    "type": "association",
+    "relationship": "Joint training",
+    "description": "Named as a collaborator on the month-long dairy-farming certificate programme hosted by SKUAST-K’s Division of Animal Nutrition under NAHEP.",
+    "url": "https://epaper.kashmirobserver.net/uploads/epaper/2021-12/61ca18efc746d.pdf#page=3",
+    "locator": "Dairy-farming certificate programme report, p. 3",
+    "date": "2021-12-27",
+    "status": "Documented",
+    "category": "public_services",
+    "country": "IN",
+    "sub_units": [
+      {
+        "name": "Division of Animal Nutrition",
+        "kind": "division",
+        "district": null
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. Nazir Ahmad Ganai",
+        "role": "Vice-Chancellor (Chief Guest)",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. A. M. Ganai",
+        "role": "Head, Division of Animal Nutrition & Course Director",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "programme",
+        "title": "Month-long Dairy-Farming Certificate Programme under NAHEP",
+        "reference": "Kashmir Observer, 2021-12-27, p. 3",
+        "url": "https://epaper.kashmirobserver.net/uploads/epaper/2021-12/61ca18efc746d.pdf#page=3"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2021-12",
+      "end_date": "2021-12-27",
+      "status": "historical"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "livestock-fibre"
+      ],
+      "works": [],
+      "districts": []
+    }
+  },
+  {
+    "name": "All India Radio",
+    "aliases": [
+      "Akashvani",
+      "Akashvani Srinagar",
+      "AIR",
+      "AIR Srinagar",
+      "CBS Akashvani Srinagar"
+    ],
+    "type": "public body",
+    "country": "IN",
+    "relationship": "Agricultural extension broadcast",
+    "description": "Akashvani Srinagar (Commercial Broadcasting Service, All India Radio) produced and broadcast 'Farm 2 City – Urban Agriculture', sponsored by the Ministry of Agriculture & Farmers Welfare, GoI, featuring Prof. Ashfaq Abidi (Head, Dept. of Vegetable Sciences, SKUAST-Kashmir) on urban rooftop and vertical farming, hydroponics, aeroponics, aquaponics, and SKUAST-K agri-startup incubation.",
+    "url": "https://www.youtube.com/watch?v=igQQxYFLj5E",
+    "locator": "Official Akashvani Srinagar broadcast record, '#FARM2CITY || A Production of CBS Srinagar || 09 December 2026'",
+    "date": "2026-12-09",
+    "status": "Documented",
+    "category": "broadcaster_extension",
+    "sub_units": [
+      {
+        "name": "Division of Vegetable Science",
+        "kind": "division",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. Ashfaq Abidi",
+        "role": "Head, Dept. of Vegetable Sciences",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "programme",
+        "title": "Farm 2 City – Urban Agriculture (CBS Srinagar / Akashvani Srinagar)",
+        "reference": "Broadcast 09 December 2026",
+        "url": "https://www.youtube.com/watch?v=igQQxYFLj5E"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-09",
+      "status": "historical"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Doordarshan",
+    "aliases": [
+      "DD Kashir",
+      "DD Kashmir",
+      "Doordarshan Kendra Srinagar",
+      "Doordarshan Srinagar",
+      "Krishi Darshan"
+    ],
+    "type": "public body",
+    "country": "IN",
+    "relationship": "Extension television telecast governance",
+    "description": "SKUAST-Kashmir University Order No. 583 (Est.) of 2025 constitutes an Editorial-cum-Censor Board to edit, censor, and authorize the SKUAST-K Video Magazine, awareness and technology documentaries, and digital content for telecast through Doordarshan and other media platforms.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Constitution%20of%20Editorial-cum-Censor%20Board%20for%20Editing%20%20Authorization%20of%20Digital%20Media%20Content.pdf#page=1",
+    "locator": "University Order No: 583 (Est.) of 2025 (No: AU/Adm/Mas/DR-17/22/10676-99), p. 1",
+    "date": "2025-11-17",
+    "status": "Documented",
+    "category": "broadcaster_extension",
+    "sub_units": [
+      {
+        "name": "Media Cell",
+        "kind": "cell",
+        "district": "srinagar"
+      },
+      {
+        "name": "Directorate of Research",
+        "kind": "directorate",
+        "district": "srinagar"
+      },
+      {
+        "name": "Directorate of Extension",
+        "kind": "directorate",
+        "district": "srinagar"
+      },
+      {
+        "name": "Division of Fruit Science, Faculty of Horticulture",
+        "kind": "division",
+        "district": "srinagar"
+      },
+      {
+        "name": "Division of Veterinary & AH Extension, Shuhama",
+        "kind": "division",
+        "district": "ganderbal"
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. Nazir Ahmad Ganai",
+        "role": "Vice-Chancellor (Patron)",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Haroon R. Naik",
+        "role": "Director Research (Co-Patron)",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Raihana Habib Kant",
+        "role": "Director Extension (Co-Patron)",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Azmat Alam Khan",
+        "role": "Registrar / Chairman Media Cell (Co-Patron)",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Masood Saleem Mir",
+        "role": "ADR / PI HADP-20 (Chairman/Producer)",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Nasir Ahmad Dar",
+        "role": "Co-ordinator IQAC (Chief Editor)",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Irfan A. Bisati",
+        "role": "Professor-cum-Chief Scientist (Executive Editor)",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Khalid Mushtaq",
+        "role": "Professor-cum-Chief Scientist, Fruit Science (Editor)",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Dr. Shabeer A. Hamdani",
+        "role": "Assistant Professor, Vety. & AH Extension (Editor)",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Syed Inam Ul Haq Andrabi",
+        "role": "Incubation Manager, RBIC (Editor)",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "order",
+        "title": "University Order No. 583 (Est.) of 2025: Constitution of Editorial-cum-Censor Board for Doordarshan Telecast",
+        "reference": "AU/Adm/Mas/DR-17/22/10676-99",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Constitution%20of%20Editorial-cum-Censor%20Board%20for%20Editing%20%20Authorization%20of%20Digital%20Media%20Content.pdf#page=1"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2025-11-17",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar",
+        "ganderbal"
+      ]
+    }
+  },
+  {
+    "name": "Doordarshan",
+    "aliases": [
+      "DD Kashir",
+      "DD Kashmir",
+      "Doordarshan Kendra Srinagar",
+      "Doordarshan Srinagar",
+      "Krishi Darshan"
+    ],
+    "type": "public body",
+    "country": "IN",
+    "relationship": "Weekly agricultural television programme",
+    "description": "SKUAST-Kashmir Memo Au/Adm/PS-02/26/19134-150 officially brand-names the university's weekly Sunday agricultural television magazine broadcast on Doordarshan (telecast on DD Kashmir) as 'SABZAR - SKUAST-K Weekly Magazine'.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=MEMO%2030012026.pdf#page=1",
+    "locator": "SKUAST-K Memo No: Au/Adm/PS-02/26/19134-150, p. 1",
+    "date": "2026-01-30",
+    "status": "Documented",
+    "category": "broadcaster_extension",
+    "sub_units": [
+      {
+        "name": "Media Cell",
+        "kind": "cell",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. Azmat Alam Khan",
+        "role": "Registrar / Chairman Media Cell",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "circular",
+        "title": "SABZAR - SKUAST-K Weekly Magazine Official Naming Memo (weekly Sunday Doordarshan feature)",
+        "reference": "Au/Adm/PS-02/26/19134-150",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=MEMO%2030012026.pdf#page=1"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-30",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Doordarshan",
+    "aliases": [
+      "DD Kashir",
+      "DD Kashmir",
+      "Doordarshan Kendra Srinagar",
+      "Doordarshan Srinagar",
+      "Krishi Darshan"
+    ],
+    "type": "public body",
+    "country": "IN",
+    "relationship": "Agricultural extension telecast",
+    "description": "Doordarshan's Krishi Darshan aired a thematic agricultural extension programme on 'Insect Pest Management in Orchards' featuring Dr. Sajad Mohi-ud-din Mir (Assistant Professor, Division of Entomology, SKUAST-Kashmir).",
+    "url": "https://www.youtube.com/watch?v=oZ8aDZJhVYs",
+    "locator": "Krishi Darshan broadcast record, 18-07-2019, episode title and metadata",
+    "date": "2019-07-18",
+    "status": "Documented",
+    "category": "broadcaster_extension",
+    "sub_units": [
+      {
+        "name": "Division of Entomology",
+        "kind": "division",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Dr. Sajad Mohi-ud-din Mir",
+        "role": "Assistant Professor, Division of Entomology",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "programme",
+        "title": "Krishi Darshan: Insect Pest Management in Orchards",
+        "reference": "Broadcast 18-07-2019",
+        "url": "https://www.youtube.com/watch?v=oZ8aDZJhVYs"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2019-07-18",
+      "end_date": "2019-07-18",
+      "status": "historical"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "orchard-health"
+      ],
+      "works": [
+        "pest-scouting",
+        "spray-contracting"
+      ],
+      "districts": []
+    }
+  },
+  {
+    "name": "Doordarshan",
+    "aliases": [
+      "DD Kashir",
+      "DD Kashmir",
+      "Doordarshan Kendra Srinagar",
+      "Doordarshan Srinagar",
+      "Krishi Darshan"
+    ],
+    "type": "public body",
+    "country": "IN",
+    "relationship": "KVK farmer extension telecast",
+    "description": "KVK Budgam Annual Progress Report 2025–26 records a visit by a Doordarshan team for field coverage and scientist interactions at KVK Budgam, subsequently broadcast on Doordarshan Srinagar.",
+    "url": "https://kvkbudgam.in/files/APR%202025-206KVK%20BUDGAM.pdf#page=117",
+    "locator": "KVK Budgam Annual Progress Report 2025–26, PDF p. 117 (report p. 116)",
+    "date": "2025–26",
+    "status": "Documented",
+    "category": "broadcaster_extension",
+    "sub_units": [
+      {
+        "name": "KVK Budgam",
+        "kind": "kvk",
+        "district": "budgam"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "programme",
+        "title": "Doordarshan Srinagar scientist interaction broadcast at KVK Budgam",
+        "reference": "KVK Budgam APR 2025-26, p. 116",
+        "url": "https://kvkbudgam.in/files/APR%202025-206KVK%20BUDGAM.pdf#page=117"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2025",
+      "end_date": "2026",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "budgam"
+      ]
+    }
+  },
+  {
+    "name": "Elsevier",
+    "aliases": [
+      "ScienceDirect",
+      "Elsevier B.V."
+    ],
+    "type": "company",
+    "relationship": "Library resource via consortium",
+    "description": "The SKUAST-K Sheikh ul Aalam Library System provides scientists and students across all constituent faculties with online access to 1,174 Elsevier e-books and 17 e-book series through ScienceDirect in collaboration with ICAR-DKMA's Consortium for e-Resources in Agriculture (CeRA).",
+    "url": "https://skuastkashmir.ac.in/library/pages/collection-e-resources.html",
+    "locator": "Electronic Information Resources, 'e-Book Series of Elsevier'",
+    "date": null,
+    "status": "Documented",
+    "category": "publisher_library",
+    "sub_units": [
+      {
+        "name": "Sheikh ul Aalam Library System",
+        "kind": "library",
+        "district": "srinagar"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "license",
+        "title": "ScienceDirect Elsevier e-Book Series (1,174 e-books / 17 series) via CeRA",
+        "reference": "SKUAST-K Library Electronic Information Resources",
+        "url": "https://skuastkashmir.ac.in/library/pages/collection-e-resources.html"
+      }
+    ],
+    "lifecycle": {
+      "start_date": null,
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Elsevier",
+    "aliases": [
+      "ScienceDirect",
+      "Elsevier B.V."
+    ],
+    "type": "company",
+    "relationship": "Library e-journal access via national consortium",
+    "description": "Through the Government of India's One Nation One Subscription (ONOS) initiative scaled from CeRA in January 2025, SKUAST-K Library System provides access to 2,389 Elsevier ScienceDirect journals alongside earlier subscribed Elsevier print/electronic titles listed on the library portal.",
+    "url": "https://skuastkashmir.ac.in/library/pages/collection-e-repository.html",
+    "locator": "Section 1.2.3 E-repository, 'CeRA (consortium) Now ONOS'",
+    "date": "2025-01",
+    "status": "Documented",
+    "category": "publisher_library",
+    "sub_units": [
+      {
+        "name": "Sheikh ul Aalam Library System",
+        "kind": "library",
+        "district": "srinagar"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "scheme",
+        "title": "ONOS National Scholarly Journal Subscription (Elsevier ScienceDirect)",
+        "reference": "ONOS Phase I (from January 2025)",
+        "url": "https://www.onos.gov.in/publishers"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2025-01",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "United Nations Development Programme (UNDP)",
+    "aliases": [
+      "UNDP",
+      "UNDP/UNV",
+      "United Nations Volunteers (UNV)"
+    ],
+    "type": "international organization",
+    "relationship": "Co-organized innovation challenge award",
+    "description": "SKUAST-Kashmir student startup BB&GG (Be Blessed & Go Green), founded by Ahmer Bashir and mentored by Prof. Imtiyaz Murtaza (Division of Basic Sciences & Humanities), won the SOLVED Challenge 2021 organized by UNDP/UNV (UNO) with the Union Ministry of Sports and Youth Welfare, Government of India.",
+    "url": "https://skuastkashmir.ac.in/frmDownloadPdf.aspx?FN=standee%20innovator%20for%20web_07.pdf#page=1",
+    "locator": "SKUAST-K Student's Startup Standee (BB&GG), 'ACHIEVEMENTS' bullet 2, p. 1",
+    "date": "2021",
+    "status": "Documented",
+    "category": "international_body",
+    "sub_units": [
+      {
+        "name": "Division of Basic Sciences & Humanities",
+        "kind": "division",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Ahmer Bashir",
+        "role": "Student / Founder, BB&GG",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Imtiyaz Murtaza",
+        "role": "Mentor, Division of Basic Sciences & Humanities",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "award",
+        "title": "SOLVED Challenge 2021 (UNDP/UNV & Ministry of Sports and Youth Welfare, GoI)",
+        "reference": "SOLVED Challenge 2021",
+        "url": "https://skuastkashmir.ac.in/frmDownloadPdf.aspx?FN=standee%20innovator%20for%20web_07.pdf#page=1"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2021",
+      "end_date": "2021",
+      "status": "historical"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "United Nations Development Programme (UNDP)",
+    "aliases": [
+      "UNDP",
+      "UNDP/UNV",
+      "United Nations Volunteers (UNV)"
+    ],
+    "type": "international organization",
+    "relationship": "Student exposure visit to UNDP-named processing unit",
+    "description": "SKUAST-K's Division of Livestock Products Technology (Faculty of Veterinary Sciences & Animal Husbandry) held an industrial exposure tour for third-year BVSc students covering wool and Pashmina processing operations at 'UNDP Nowshara, Srinagar' alongside M/s Royal Kashmir; direct current UNDP operational management versus Department of Handloom and Handicrafts stewardship of a legacy UNDP facility requires confirmation.",
+    "url": "https://www.greaterkashmir.com/education/skuast-k-holds-industry-exposure-visit-for-bvsc-students/",
+    "locator": "Greater Kashmir report (10 Oct 2023), paragraphs 2–4",
+    "date": "2023-10-10",
+    "status": "Lead",
+    "category": "international_body",
+    "sub_units": [
+      {
+        "name": "Faculty of Veterinary Sciences & Animal Husbandry, Shuhama",
+        "kind": "faculty",
+        "district": "ganderbal"
+      },
+      {
+        "name": "Division of Livestock Products Technology",
+        "kind": "division",
+        "district": "ganderbal"
+      }
+    ],
+    "people": [
+      {
+        "name": "Asif Hassan Sofi",
+        "role": "Head, Division of Livestock Products Technology",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Heena Jalal",
+        "role": "Faculty accompanying students",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Sadiya Sajad",
+        "role": "Faculty accompanying students",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2023-10-10",
+      "end_date": "2023-10-10",
+      "status": "lead"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "livestock-fibre"
+      ],
+      "works": [
+        "wool-grading"
+      ],
+      "districts": [
+        "srinagar",
+        "ganderbal"
+      ]
+    }
+  },
+  {
+    "name": "Food and Agriculture Organization of the United Nations (FAO)",
+    "aliases": [
+      "FAO",
+      "FAO Global Soil Partnership",
+      "FAO GSP"
+    ],
+    "type": "international organization",
+    "relationship": "Official Global Soil Partnership member",
+    "description": "SKUAST-Kashmir became an official partner of the FAO Global Soil Partnership (GSP) to promote sustainable soil management, soil governance, food security, and climate change mitigation; the formal application moved by Dr. Shabir Ahmad Bangroo (Division of Soil Science, Faculty of Horticulture) was screened and approved by the GSP Secretariat.",
+    "url": "https://www.greaterkashmir.com/uncategorized/skuast-k-signs-up-for-global-partnership-in-sustainable-soil-management/",
+    "locator": "Greater Kashmir report (18 Jun 2022), paragraphs 1–3",
+    "date": "2022-06-18",
+    "status": "Documented",
+    "category": "international_body",
+    "sub_units": [
+      {
+        "name": "Division of Soil Science, Faculty of Horticulture",
+        "kind": "division",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Dr. Shabir Ahmad Bangroo",
+        "role": "Assistant Professor, Division of Soil Science (SKUAST-K GSP Coordinator)",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "programme",
+        "title": "FAO Global Soil Partnership (GSP) Official Partner Membership",
+        "reference": "GSP Secretariat approval",
+        "url": "https://www.greaterkashmir.com/uncategorized/skuast-k-signs-up-for-global-partnership-in-sustainable-soil-management/"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2022-06-18",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "soil-water"
+      ],
+      "works": [
+        "soil-testing"
+      ],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Food and Agriculture Organization of the United Nations (FAO)",
+    "aliases": [
+      "FAO",
+      "FAO Global Soil Partnership",
+      "FAO GSP"
+    ],
+    "type": "international organization",
+    "relationship": "Technical Cooperation Programme implementing partner",
+    "description": "FAO Technical Cooperation Programme terminal report TCP/IRA/3902 ('Control of Food Authenticity and Management of Food Supply Chain for Successful Achievement of Sustainable Development Goals') records a five-day technical study tour and training programme (21–25 December 2025) in Jammu and Kashmir on saffron cultivation, mechanization, post-harvest management, grading, GI systems, traceability, and authenticity coordinated by ICRISAT and implemented with SKUAST-Kashmir.",
+    "url": "https://openknowledge.fao.org/server/api/core/bitstreams/ae3373a5-e2b7-4b99-8822-5ea8848b2880/content#page=9",
+    "locator": "FAO TCP/IRA/3902 Terminal Report, PDF p. 9 ('Study tour for three government officials')",
+    "date": "2025-12",
+    "status": "Documented",
+    "category": "international_body",
+    "instruments": [
+      {
+        "kind": "programme",
+        "title": "FAO TCP/IRA/3902 Saffron Authenticity & Traceability Study Tour and Training",
+        "reference": "TCP/IRA/3902",
+        "url": "https://openknowledge.fao.org/server/api/core/bitstreams/ae3373a5-e2b7-4b99-8822-5ea8848b2880/content#page=9"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2025-12-21",
+      "end_date": "2025-12-25",
+      "status": "historical"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "postharvest",
+        "market-compliance"
+      ],
+      "works": [
+        "saffron-processing",
+        "gi-certification"
+      ],
+      "districts": []
+    }
+  },
+  {
+    "name": "Food and Agriculture Organization of the United Nations (FAO)",
+    "aliases": [
+      "FAO",
+      "FAO Global Soil Partnership",
+      "FAO GSP"
+    ],
+    "type": "international organization",
+    "relationship": "World Soil Day partner event",
+    "description": "SKUAST-K's Directorate of Extension and Krishi Vigyan Kendras commemorated FAO-designated World Soil Day ('Soil and Water, a resource of life'), pinning the SKUAST-K event on FAO's World Soil Day interactive map and reading the message of FAO Director-General Dr. QU Dongyu.",
+    "url": "https://www.greaterkashmir.com/business/world-soil-day-skuast-k-holds-awareness-on-conservation-sustainable-use-of-soil-water-resources/",
+    "locator": "Greater Kashmir report (06 Dec 2023), paragraphs 1–4",
+    "date": "2023-12-05",
+    "status": "Documented",
+    "category": "international_body",
+    "sub_units": [
+      {
+        "name": "Directorate of Extension",
+        "kind": "directorate",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Dr. QU Dongyu",
+        "role": "Director-General, FAO",
+        "affiliation": "partner"
+      },
+      {
+        "name": "Dr. Mohammad Iqbal Bhat",
+        "role": "Assistant Professor, Soil Science",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Dil Mohammad Makhdoomi",
+        "role": "Director Extension",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "programme",
+        "title": "FAO World Soil Day 2023 Global Interactive Map Event",
+        "reference": "World Soil Day 2023",
+        "url": "https://www.greaterkashmir.com/business/world-soil-day-skuast-k-holds-awareness-on-conservation-sustainable-use-of-soil-water-resources/"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2023-12-05",
+      "end_date": "2023-12-05",
+      "status": "historical"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "soil-water"
+      ],
+      "works": [
+        "soil-testing"
+      ],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Consortium for e-Resources in Agriculture (CeRA)",
+    "aliases": [
+      "CeRA",
+      "CeRA (ICAR-DKMA)"
+    ],
+    "type": "government",
+    "country": "IN",
+    "relationship": "Library consortium service",
+    "description": "ICAR-DKMA's Consortium for e-Resources in Agriculture (CeRA) provided SKUAST-Kashmir scientists and students across constituent campuses with access to over 3,500 full-text agricultural e-journals, 1,180+ perpetual e-books, Elsevier ScienceDirect e-book series, and India Agri-Stat.",
+    "url": "https://skuastkashmir.ac.in/library/pages/collection-e-resources.html",
+    "locator": "Electronic Information Resources, 'CeRA (consortium) Now ONOS' and 'e-Book Series of Elsevier'",
+    "date": null,
+    "status": "Documented",
+    "category": "publisher_library",
+    "sub_units": [
+      {
+        "name": "Sheikh ul Aalam Library System",
+        "kind": "library",
+        "district": "srinagar"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "scheme",
+        "title": "ICAR-DKMA Consortium for e-Resources in Agriculture (CeRA)",
+        "reference": "SKUAST-K Library E-resources",
+        "url": "https://skuastkashmir.ac.in/library/pages/collection-e-resources.html"
+      }
+    ],
+    "lifecycle": {
+      "start_date": null,
+      "end_date": null,
+      "status": "historical"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "J-Gate+",
+    "aliases": [
+      "J-Gate",
+      "J-Gate Plus"
+    ],
+    "type": "company",
+    "country": "IN",
+    "relationship": "Library e-journal gateway",
+    "description": "The SKUAST-K Library System uses J-Gate+ as the electronic gateway hosting CeRA e-journal indexing/abstracts (67,487 e-journals) and 1,180+ perpetual CeRA e-books, and conducted user-training workshops on J-Gate/CeRA operation in 2024–25.",
+    "url": "https://skuastkashmir.ac.in/library/pages/collection-e-repository.html",
+    "locator": "Section 1.2.3 E-repository, 'CeRA (consortium) Now ONOS' and collection-electronic-collection.html Table 3",
+    "date": "2024–25",
+    "status": "Documented",
+    "category": "publisher_library",
+    "sub_units": [
+      {
+        "name": "Sheikh ul Aalam Library System",
+        "kind": "library",
+        "district": "srinagar"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "license",
+        "title": "J-Gate+ Gateway & CeRA e-Books Access (1,180+ titles)",
+        "reference": "SKUAST-K Library E-repository & Activities 2024-25",
+        "url": "https://skuastkashmir.ac.in/library/pages/activities-important-activities.html"
+      }
+    ],
+    "lifecycle": {
+      "start_date": null,
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "One Nation One Subscription (ONOS)",
+    "aliases": [
+      "ONOS"
+    ],
+    "type": "government",
+    "country": "IN",
+    "relationship": "National scholarly consortium",
+    "description": "Scaling up CeRA from January 2025, the Government of India's One Nation One Subscription (ONOS) initiative provides SKUAST-Kashmir researchers and students access to over 13,000 scholarly journals from 30 leading international publishers, supported by ONOS user training at the SKUAST-K Library.",
+    "url": "https://skuastkashmir.ac.in/library/pages/information-base-annual-progress-reports.html",
+    "locator": "Annual Progress Report (2024-2025), Section 2.3(i) 'CeRA (consortium) Now ONOS'",
+    "date": "2025-01",
+    "status": "Documented",
+    "category": "publisher_library",
+    "sub_units": [
+      {
+        "name": "Sheikh ul Aalam Library System",
+        "kind": "library",
+        "district": "srinagar"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "scheme",
+        "title": "One Nation One Subscription (ONOS) Phase I",
+        "reference": "Effective January 2025",
+        "url": "https://skuastkashmir.ac.in/library/pages/activities-important-activities.html"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2025-01",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "KrishiKosh",
+    "aliases": [
+      "KrishiKosh Institutional Repository"
+    ],
+    "type": "government",
+    "country": "IN",
+    "relationship": "National digital theses repository",
+    "description": "SKUAST-Kashmir continuously deposits Master's and Ph.D. theses into KrishiKosh (the national NARES e-theses repository), with 2,924 SKUAST-Kashmir theses covering 2000–2025 hosted on the portal.",
+    "url": "https://skuastkashmir.ac.in/library/pages/collection-e-repository.html",
+    "locator": "Section 1.2.4 KrishiKosh",
+    "date": "2025",
+    "status": "Documented",
+    "category": "public_services",
+    "sub_units": [
+      {
+        "name": "Sheikh ul Aalam Library System",
+        "kind": "library",
+        "district": "srinagar"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "programme",
+        "title": "NARES KrishiKosh e-Theses Repository Deposits (2,924 theses, 2000–2025)",
+        "reference": "Section 1.2.4 KrishiKosh",
+        "url": "https://skuastkashmir.ac.in/library/pages/collection-e-repository.html"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2000",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Knimbus Online Private Limited",
+    "aliases": [
+      "Knimbus",
+      "M/s. Knimbus Online Pvt. Ltd."
+    ],
+    "type": "company",
+    "country": "IN",
+    "relationship": "Library remote-access software vendor",
+    "description": "SKUAST-Kashmir Library System subscribes to cloud-based off-campus remote access facilitating software from M/s. Knimbus Online Pvt. Ltd. (skuastkashmir.knimbus.com), serving 2,033 registered scientists and PG students as of 2024–25.",
+    "url": "https://skuastkashmir.ac.in/library/pages/services-general-services.html",
+    "locator": "General Services, 'Remote Access to e-Resources'",
+    "date": "2024–25",
+    "status": "Documented",
+    "category": "publisher_library",
+    "sub_units": [
+      {
+        "name": "Sheikh ul Aalam Library System",
+        "kind": "library",
+        "district": "srinagar"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "license",
+        "title": "Knimbus Cloud Off-Campus Remote Access Subscription",
+        "reference": "SKUAST-K Library Annual Progress Report 2024-25",
+        "url": "https://skuastkashmir.knimbus.com/portal/v2/default/login"
+      }
+    ],
+    "lifecycle": {
+      "start_date": null,
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Copyleaks",
+    "type": "company",
+    "relationship": "Plagiarism detection software provider",
+    "description": "SKUAST-Kashmir Central Library's Anti-Plagiarism Cell uses Copyleaks to screen Master's theses for similarity and source tracking, facilitating over 450 PDS users across the library system in 2024–25.",
+    "url": "https://skuastkashmir.ac.in/library/pages/services-plagiarism.html",
+    "locator": "Plagiarism, 'Facilitation of Plagiarism Detection Software (PDS)'",
+    "date": "2024–25",
+    "status": "Documented",
+    "category": "publisher_library",
+    "sub_units": [
+      {
+        "name": "Anti-Plagiarism Cell, Central Library (Sheikh ul Aalam Library)",
+        "kind": "cell",
+        "district": "srinagar"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "license",
+        "title": "Copyleaks Plagiarism Detection Software for Master's Theses",
+        "reference": "SKUAST-K Library Services: Plagiarism",
+        "url": "https://skuastkashmir.ac.in/library/pages/services-plagiarism.html"
+      }
+    ],
+    "lifecycle": {
+      "start_date": null,
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "DrillBit",
+    "aliases": [
+      "Drillbit Extreme"
+    ],
+    "type": "company",
+    "country": "IN",
+    "relationship": "Plagiarism detection software provider",
+    "description": "SKUAST-Kashmir Central Library's Anti-Plagiarism Cell uses Drillbit Extreme for screening Ph.D. doctoral research content across constituent faculties.",
+    "url": "https://skuastkashmir.ac.in/library/pages/services-plagiarism.html",
+    "locator": "Plagiarism, 'Facilitation of Plagiarism Detection Software (PDS)'",
+    "date": "2024–25",
+    "status": "Documented",
+    "category": "publisher_library",
+    "sub_units": [
+      {
+        "name": "Anti-Plagiarism Cell, Central Library (Sheikh ul Aalam Library)",
+        "kind": "cell",
+        "district": "srinagar"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "license",
+        "title": "Drillbit Extreme Plagiarism Detection Software for Ph.D. Research",
+        "reference": "SKUAST-K Library Services: Plagiarism",
+        "url": "https://skuastkashmir.ac.in/library/pages/services-plagiarism.html"
+      }
+    ],
+    "lifecycle": {
+      "start_date": null,
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "New India Publishing Agency (NIPA)",
+    "aliases": [
+      "NIPA",
+      "NIPA ERS",
+      "M/s. New India Pvt. Ltd. (NIPA)"
+    ],
+    "type": "company",
+    "country": "IN",
+    "relationship": "Library resource provider",
+    "description": "SKUAST-Kashmir Library System subscribes with perpetual access to 50+ (53) Indian e-books in agriculture and allied sciences hosted on NIPA ERS.",
+    "url": "https://skuastkashmir.ac.in/library/pages/collection-electronic-collection.html",
+    "locator": "Section 1.2.2 Books in Electronic Form (e-Books), Table 3 row 5 (NIPA ERS)",
+    "date": null,
+    "status": "Documented",
+    "category": "publisher_library",
+    "sub_units": [
+      {
+        "name": "Sheikh ul Aalam Library System",
+        "kind": "library",
+        "district": "srinagar"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "license",
+        "title": "NIPA ERS Perpetual Agricultural e-Books Access (50+ titles)",
+        "reference": "Table 3 row 5, Electronic Collection",
+        "url": "https://skuastkashmir.ac.in/library/pages/collection-electronic-collection.html"
+      }
+    ],
+    "lifecycle": {
+      "start_date": null,
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "ASAP Globe",
+    "aliases": [
+      "ASAP GLOBE"
+    ],
+    "type": "company",
+    "country": "IN",
+    "relationship": "Library resource provider",
+    "description": "SKUAST-Kashmir Library System provides perpetual access to 40+ Indian e-books hosted on ASAP Globe for registered campus and off-campus users.",
+    "url": "https://skuastkashmir.ac.in/library/pages/collection-electronic-collection.html",
+    "locator": "Section 1.2.2 Books in Electronic Form (e-Books), Table 3 row 4 (ASAP GLOBE)",
+    "date": null,
+    "status": "Documented",
+    "category": "publisher_library",
+    "sub_units": [
+      {
+        "name": "Sheikh ul Aalam Library System",
+        "kind": "library",
+        "district": "srinagar"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "license",
+        "title": "ASAP Globe Perpetual e-Books Access (40+ titles)",
+        "reference": "Table 3 row 4, Electronic Collection",
+        "url": "https://skuastkashmir.ac.in/library/pages/collection-electronic-collection.html"
+      }
+    ],
+    "lifecycle": {
+      "start_date": null,
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  }
+]

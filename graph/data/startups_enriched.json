@@ -1,0 +1,903 @@
+{
+  "retrieved": "2026-12-26",
+  "source_page": "https://skuastkashmir.ac.in/PublicationDisplay.aspx — 'StartUps' tab (#menu-3), which contains 21 JPEG posters and no text",
+  "method": "Each poster was re-read visually at higher zoom: a tight crop of the NAME/FOUNDER block (x from 38% of width, y 43-82% of height, upscaled to 1300px wide) and a crop of the embedded figure (x from 42%, y 14-44%, upscaled to 1600px wide). Poster 11's figure was additionally upscaled 5x to read its credit lines. Nothing here is inferred from outside the posters.",
+  "startups": [
+    {
+      "poster": 1,
+      "name": "Anticancer Futuristic Functional Food",
+      "label_used": "STARTUP",
+      "poster_headline": "MAGIC FOOD",
+      "founders": [
+        {
+          "name": "Dr. Khalid Zaffar Masoodi",
+          "designation": "Assistant professor",
+          "division": "Division of Plant Biotechnology",
+          "faculty": null
+        }
+      ],
+      "co_innovators": [],
+      "funding": [
+        {
+          "funder": "Society of Endocrinology, Glasgow, United Kingdom",
+          "award": "Journal Award",
+          "amount": null,
+          "year": "2018",
+          "verbatim": "Conferred with Journal Award, Society of Endocrinology, Glasgow, United Kingdom 2018."
+        },
+        {
+          "funder": "SBUR , USA",
+          "award": "Travel Award",
+          "amount": null,
+          "year": "2012",
+          "verbatim": "Conferred with Travel Award by the SBUR , USA 2012"
+        },
+        {
+          "funder": "IIT- Jammu",
+          "award": "Best Local Resource Relevant Project for designing anticancer Magic food",
+          "amount": null,
+          "year": null,
+          "verbatim": "Best Local Resource Relevant Project for designing anticancer Magic food  By IIT- Jammu."
+        },
+        {
+          "funder": "HYPDGE and iCan foundation",
+          "award": "National Education Brilliance Award for Excellence in Research",
+          "amount": null,
+          "year": "2021",
+          "verbatim": "National Education Brilliance Award for Excellence in Research by HYPDGE and iCan foundation 2021"
+        },
+        {
+          "funder": "DST-SERB, Govt of India",
+          "award": "Early Career Research Award",
+          "amount": "50 Lacs",
+          "year": "2016-2020",
+          "verbatim": "Early Career Research Award, DST-SERB, Govt of India- 50 Lacs 2016-2020"
+        }
+      ],
+      "external_incubator": [],
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator1.jpg"
+    },
+    {
+      "poster": 2,
+      "name": "Ready market for organic food",
+      "label_used": "STARTUP",
+      "poster_headline": "PERMAVEGKART",
+      "founders": [
+        {
+          "name": "Fazil Fayaz Wani",
+          "designation": "Student",
+          "division": null,
+          "faculty": null
+        }
+      ],
+      "co_innovators": [],
+      "funding": [
+        {
+          "funder": "Ministry of Agriculture and Farmers Welfare, GoI (RKVY-RAFTAR scheme)",
+          "award": "Agripreunersip Orientation Program (AOP)",
+          "amount": null,
+          "year": "2021",
+          "verbatim": "Selected for Agripreunersip Orientation Program (AOP) organized by Agri-Food Bussiness and Incubation Centre (AFBIC), IIT Kharagpur under RKVY-RAFTAR scheme of Ministry of Agriculture and Farmers Welfare, GoI at IIT, Kharagpur that I successfully completed on 21st March, 2021"
+        }
+      ],
+      "external_incubator": [
+        "Agri-Food Bussiness and Incubation Centre (AFBIC), IIT Kharagpur"
+      ],
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator2.jpg"
+    },
+    {
+      "poster": 3,
+      "name": "Low cost Trichoderma formulations as a bio-input under Natural Farming",
+      "label_used": "STARTUP",
+      "poster_headline": "TRICHODERMA",
+      "founders": [
+        {
+          "name": "Dr. F. A. Mohiddin",
+          "designation": "Associate Professor/Senior Scientist",
+          "division": null,
+          "faculty": "(AICRP, Rice) MRCFC, Khudwani, Anantnag"
+        }
+      ],
+      "co_innovators": [],
+      "funding": [],
+      "external_incubator": [],
+      "notes": "Achievements block lists patents and biocontrol work only; no funder, grant or monetary amount is printed. Patents cited in the About block: 'the patent has been accorded in USA (No. US 7,815,903 B2 dated 19-10-2010) and India (No. 23609; dated 26-10-2010)'. Affiliation printed is a research centre/project (MRCFC Khudwani, AICRP Rice), not a 'Division of ...', so division is null.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator3.jpg"
+    },
+    {
+      "poster": 4,
+      "name": "ColdFlora Solutions",
+      "label_used": "STARTUP",
+      "poster_headline": "COLD FLORA SOLUTIONS",
+      "founders": [
+        {
+          "name": "Wardah Shah",
+          "designation": "Student",
+          "division": null,
+          "faculty": null
+        }
+      ],
+      "co_innovators": [],
+      "funding": [
+        {
+          "funder": "ICAR- CTCRI Agri Business Incubator",
+          "award": "Best Business Idea",
+          "amount": null,
+          "year": null,
+          "verbatim": "Awarded Best Business Idea at ICAR- CTCRI Agri Business Incubator."
+        },
+        {
+          "funder": "Dr. Panjab Rao Deshmukh Institute of Management technology & Research, Nagpur",
+          "award": "National Business Plan Competition (4th Position)",
+          "amount": null,
+          "year": null,
+          "verbatim": "4th Position in “National Business Plan Competition” organized by Dr. Panjab Rao Deshmukh Institute of Management technology & Research, Nagpur."
+        },
+        {
+          "funder": "IIT Bombay",
+          "award": "Aakaar / Smart Pitch (Finalist)",
+          "amount": null,
+          "year": null,
+          "verbatim": "Finalist in Aakaar (IIT Bombay), Smart Pitch organized by IIT Bombay."
+        },
+        {
+          "funder": "DERBI Foundation",
+          "award": "DS Social Tech Innovation Challenge (Finalist)",
+          "amount": null,
+          "year": null,
+          "verbatim": "Finalist in DS Social Tech Innovation Challenge, organized by DERBI Foundation."
+        },
+        {
+          "funder": "Bihar Agricultural University, Bhagalpur, Sabour, Bihar",
+          "award": "AGRI-HACKATHON 2021 (3rd Position)",
+          "amount": null,
+          "year": "2021",
+          "verbatim": "3rd Position in AGRI-HACKATHON 2021, organized by Bihar Agricultural University, Bhagalpur, Sabour, Bihar."
+        }
+      ],
+      "external_incubator": [
+        "ICAR-CTCRI Agri Business Incubator"
+      ],
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator4.jpg"
+    },
+    {
+      "poster": 5,
+      "name": "Kashmir Pyrolytic Technologies",
+      "label_used": "STARTUP",
+      "poster_headline": "PYROLYTIC TECHNOLOGIES",
+      "founders": [
+        {
+          "name": "Owais Ali Wani",
+          "designation": "Student",
+          "division": null,
+          "faculty": null
+        }
+      ],
+      "co_innovators": [],
+      "funding": [
+        {
+          "funder": "Vice Chancellor (institution not further specified on the poster)",
+          "award": "VC felicitation award",
+          "amount": null,
+          "year": null,
+          "verbatim": "Got VC felicitation award for developing Innovative solution."
+        },
+        {
+          "funder": "NIDHI PRAHAS NAARM (printed exactly so; NIDHI PRAYAS at NAARM is the likely intent but the poster prints PRAHAS)",
+          "award": "NIDHI PRAHAS (shortlisted)",
+          "amount": null,
+          "year": null,
+          "verbatim": "Shortlisted for NIDHI PRAHAS NAARM."
+        }
+      ],
+      "external_incubator": [],
+      "notes": "Also printed, not funding: 'PATENT published at Indian Patent office New Delhi.' and 'Successfully validated and tested prototype.'",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator5.jpg"
+    },
+    {
+      "poster": 6,
+      "name": "Ai-Driven Decision Support System For Precision Apple Farming",
+      "label_used": "STARTUP",
+      "poster_headline": "APPLEDOC",
+      "founders": [
+        {
+          "name": "Dr. Basharat  Ahmad Bhat",
+          "designation": "Director",
+          "division": null,
+          "faculty": null
+        }
+      ],
+      "co_innovators": [],
+      "funding": [
+        {
+          "funder": "BIRAC",
+          "award": "BIRAC Big Award",
+          "amount": "50lacs",
+          "year": null,
+          "verbatim": "BIRAC Big Award 50lacs"
+        },
+        {
+          "funder": "not named on the poster",
+          "award": "International Post Doctoral fellowship",
+          "amount": "$500K",
+          "year": null,
+          "verbatim": "International Post Doctoral fellowship: $500K"
+        },
+        {
+          "funder": "Oracle",
+          "award": "Oracle Award",
+          "amount": null,
+          "year": null,
+          "verbatim": "Oracle Award"
+        },
+        {
+          "funder": "Ministry of Science and Technology New Zealand",
+          "award": "international travel grants (five)",
+          "amount": null,
+          "year": null,
+          "verbatim": "Five international travel grants from the Ministry of Science and Technology New Zealand"
+        },
+        {
+          "funder": "Department of Science and Technology India",
+          "award": "international travel grants (two)",
+          "amount": null,
+          "year": null,
+          "verbatim": "Two international travel grants from the Department of Science and Technology India"
+        },
+        {
+          "funder": "Genome Aotearoa New Zealand",
+          "award": "Human Epigenome Award",
+          "amount": null,
+          "year": null,
+          "verbatim": "Human Epigenome Award from Genome Aotearoa New Zealand"
+        },
+        {
+          "funder": "SNU-UP",
+          "award": "award for Pashmina genome and Transcriptome Map Publications",
+          "amount": null,
+          "year": "2021",
+          "verbatim": "2021 Pashmina genome and Transcriptome Map Publications. Awarded by SNU-UP"
+        }
+      ],
+      "external_incubator": [],
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator6.jpg"
+    },
+    {
+      "poster": 7,
+      "name": "BB&GG (Be Blessed & Go Green)",
+      "label_used": "STARTUP",
+      "poster_headline": "BB&GG",
+      "founders": [
+        {
+          "name": "Ahmer Bashir",
+          "designation": "Student",
+          "division": null,
+          "faculty": null
+        }
+      ],
+      "co_innovators": [
+        "Professor Imtiyaz Murtaza, Division of Basic Sciences & Humanities — named in the About block as mentor ('mentored and directed Ahmer'), NOT listed in the FOUNDER block"
+      ],
+      "funding": [
+        {
+          "funder": "Ministry of Agricultural Production and Farmers welfare, GOI (RKVY RAFTAR Scheme)",
+          "award": "incubation and grant support",
+          "amount": null,
+          "year": null,
+          "verbatim": "Received incubation and grant support from Ministry of Agricultural Production and Farmers welfare, GOI, under RKVY RAFTAR Scheme."
+        },
+        {
+          "funder": "UNDP/UNV (UNO) with Union Ministry of Sports and Youth welfare, GOI",
+          "award": "SOLVED CHALLENGE 2021 (Winners)",
+          "amount": null,
+          "year": "2021",
+          "verbatim": "Winners of SOLVED CHALLENGE 2021 organised by UNDP/UNV (UNO) with Union Ministry of Sports and Youth welfare, GOI."
+        },
+        {
+          "funder": "IIT Jammu in collaboration with Higher Education Dept J&K",
+          "award": "I2EDC “Million Dollar Ideas” Pitch deck challenge 2022 (Winners)",
+          "amount": null,
+          "year": "2022",
+          "verbatim": "Winners of I2EDC “Million Dollar Ideas” Pitch deck challenge 2022 organised by IIT Jammu in collab Higher Education Dept J&K."
+        }
+      ],
+      "external_incubator": [],
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator7.jpg"
+    },
+    {
+      "poster": 8,
+      "name": "Daskdan Innovations",
+      "label_used": "STARTUP",
+      "poster_headline": "DASKDAN INNOVATIONS",
+      "founders": [
+        {
+          "name": "Naveed A. Chikan",
+          "designation": "CSO",
+          "division": null,
+          "faculty": null
+        }
+      ],
+      "co_innovators": [],
+      "funding": [
+        {
+          "funder": "not named on the poster",
+          "award": "research and development funding (aggregate, stated in the About block)",
+          "amount": "more than 7 million INR",
+          "year": null,
+          "verbatim": "In our journey to intercept the antimicrobial resistance evolution in livestock, we have raised more than 7 million INR for our research and development."
+        },
+        {
+          "funder": "DST-ZHAW",
+          "award": "Academia-Industry Traning Fellow",
+          "amount": null,
+          "year": null,
+          "verbatim": "2. Academia-Industry Traning Fellow ( DST-ZHAW)"
+        },
+        {
+          "funder": "Biotechnology Ignition Grant (granting body not spelled out on the poster)",
+          "award": "Biotechnology Ignition Grant Innovator",
+          "amount": null,
+          "year": null,
+          "verbatim": "4. Biotechnology Ignition Grant Innovator"
+        },
+        {
+          "funder": "not named on the poster",
+          "award": "grants (aggregate)",
+          "amount": "100000 USD",
+          "year": null,
+          "verbatim": "6. Raised 100000 USD in grants for Daskdan Innovations"
+        }
+      ],
+      "external_incubator": [
+        "SINE IIT-Bombay (poster states 'Entrepreneur In Residence at SINE IIT-Bombay')"
+      ],
+      "notes": "The printed achievements list is numbered 1, 2, 3, 4, 6 — item 5 is absent from the poster as published.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator8.jpg"
+    },
+    {
+      "poster": 9,
+      "name": "Tech Chillies Sumbal, Kashmir",
+      "label_used": "STARTUP",
+      "poster_headline": "TECH CHILLIES",
+      "founders": [
+        {
+          "name": "Masrat Mohi ud din",
+          "designation": "Student",
+          "division": null,
+          "faculty": null
+        }
+      ],
+      "co_innovators": [],
+      "funding": [
+        {
+          "funder": "RKVYRAFTAAR Scheme (via Agri Business Incubator, IIT (BHU) Varanasi)",
+          "award": "COHORT-4 ANUKURAN Program",
+          "amount": null,
+          "year": null,
+          "verbatim": "Selected  for COHORT- 4 ANUKURAN Program under RKVYRAFTAAR Scheme, Agri Business Incubator,IIT (BHU) Varanasi"
+        },
+        {
+          "funder": "Incubation Hub centre ICSC-IIC, Islamia College of Science & Commerce, Srinagar, Jammu and Kashmir",
+          "award": "Innovative Ideas Contest, hardware category (Second best)",
+          "amount": null,
+          "year": null,
+          "verbatim": "Second best Innovative idea on “Development and Evaluation of Low Cost Chilli Seed Extractor” under the hardware category in the innovative Ideas Contest at Incubation Hub centre ICSC-IIC, Islamia College of Science & Commerce, Srinagar, Jammu and Kashmir."
+        }
+      ],
+      "external_incubator": [
+        "Agri Business Incubator, IIT (BHU) Varanasi",
+        "Incubation Hub centre ICSC-IIC, Islamia College of Science & Commerce, Srinagar"
+      ],
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator9.jpg"
+    },
+    {
+      "poster": 10,
+      "name": "Value addition to Seri-wastes",
+      "label_used": "STARTUP",
+      "poster_headline": "SERI-WASTES",
+      "founders": [
+        {
+          "name": "Dr. Aabid Khaliq Tantray",
+          "designation": "Assistant professor",
+          "division": null,
+          "faculty": "College of Temperate Sericulture, Mirgund"
+        }
+      ],
+      "co_innovators": [],
+      "funding": [
+        {
+          "funder": "BIRAC",
+          "award": "BIRAC grants (no amount printed)",
+          "amount": null,
+          "year": null,
+          "verbatim": "Received letters of appreciation from two Hon’ble Vice Chancellors of SKUAST-Kashmir for innovative research and acquiring BIRAC grants."
+        }
+      ],
+      "external_incubator": [],
+      "notes": "Also printed, not funding: 'Patent filed on “A novel avian feed supplement comprising concentrated 1-DNJ (iminosugar) from silkworm droppings for improved growth”. Patent Application No: 201941021007' and an appointment as visiting scientist at RI Instruments and Innovation, RINZTECH NZ LTD, New Zealand. Affiliation printed is a College, not a 'Division of ...', so division is null.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator10.jpg"
+    },
+    {
+      "poster": 11,
+      "name": "Bursal Disease Vaccine",
+      "label_used": "INNOVATION",
+      "poster_headline": "IBD VACCINE",
+      "founders": [
+        {
+          "name": "Nadeem Shabir",
+          "designation": "Assistant Professor / Junior Scientist",
+          "division": null,
+          "faculty": null
+        }
+      ],
+      "co_innovators": [
+        "Dr. Nadeem Shabir (read from the embedded poster figure, 'Innovators:' line)",
+        "Prof. Riaz A Shah (read from the embedded poster figure, 'Innovators:' line)",
+        "Dr. Towseef Akram (read from the embedded poster figure, 'Innovators:' line)"
+      ],
+      "funding": [
+        {
+          "funder": "Wellcome-Trust/India Alliance",
+          "award": "Early Career Fellow; project to develop a mutation- and recombination-resistant avian coronavirus vaccine",
+          "amount": "158 Lacs",
+          "year": "2019",
+          "verbatim": "Selected as Wellcome-Trust/India Alliance Early Career Fellow in 2019 and granted a project of 158 Lacs to develop a mutation- and recombination-resistant avian coronavirus vaccine."
+        },
+        {
+          "funder": "SERB-DST",
+          "award": "Early Career Research Award",
+          "amount": "45 Lacs",
+          "year": "2016",
+          "verbatim": "Received Early Career Research Award to the tune of 45 Lacs from SERB-DST to develop a mutation-resistant safe Infectious Bursal Disease Vaccine in 2016."
+        },
+        {
+          "funder": "SERB-DST, Govt. of India",
+          "award": "ECR award",
+          "amount": null,
+          "year": null,
+          "verbatim": "Funding: SERB-DST, Govt. of India under ECR award  [read from the embedded poster figure, not from the ACHIEVEMENTS block]"
+        },
+        {
+          "funder": "United Kingdom-International Coronavirus Network (UK-ICN)",
+          "award": "management board membership (not a grant)",
+          "amount": null,
+          "year": "2021",
+          "verbatim": "Nominated as the member of management board of the United Kingdom-International Coronavirus Network (UK-ICN) from to represent Indian subcontinent in 2021."
+        }
+      ],
+      "external_incubator": [],
+      "notes": "Labelled 'NAME OF THE INNOVATION', not 'NAME OF THE STARTUP'. The embedded figure carries its own innovator credit line and funding line, which differ in scope from the FOUNDER block (the FOUNDER block names only Nadeem Shabir). The UK-ICN entry is a board nomination, retained here for completeness but it is not a grant.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator11.jpg"
+    },
+    {
+      "poster": 12,
+      "name": "Development of Recombinant Lactic acid bacteria based vaccine for Salmonellosis in poultry",
+      "label_used": "INNOVATION",
+      "poster_headline": "LABB VACCINE",
+      "founders": [
+        {
+          "name": "Dr. Syed Mudasir Andrabi",
+          "designation": "Associate Professor",
+          "division": null,
+          "faculty": null
+        }
+      ],
+      "co_innovators": [],
+      "funding": [
+        {
+          "funder": "not named on the poster",
+          "award": "Young Scientist Award",
+          "amount": null,
+          "year": null,
+          "verbatim": "Young Scientist Award"
+        },
+        {
+          "funder": "not named on the poster",
+          "award": "Mid Carrier Award",
+          "amount": null,
+          "year": null,
+          "verbatim": "Mid Carrier Award"
+        },
+        {
+          "funder": "not named on the poster (New Zealand)",
+          "award": "Young Scientist Fellowship Award",
+          "amount": null,
+          "year": null,
+          "verbatim": "Young Scientist Fellowship Award- New Zealand"
+        },
+        {
+          "funder": "DBT",
+          "award": "Crest Overseas Award",
+          "amount": null,
+          "year": null,
+          "verbatim": "DBT Crest Overseas Award- USA"
+        },
+        {
+          "funder": "Indus Foundation",
+          "award": "Research Excellence Award",
+          "amount": null,
+          "year": null,
+          "verbatim": "Research Excellence Award – Indus Foundation"
+        }
+      ],
+      "external_incubator": [],
+      "notes": "Labelled 'NAME OF THE INNOVATION'. The achievements are bare award names with no granting body for the first three and no amounts anywhere.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator12.jpg"
+    },
+    {
+      "poster": 13,
+      "name": "Pheromone Technology",
+      "label_used": "STARTUP",
+      "poster_headline": "PHEROMONE",
+      "founders": [
+        {
+          "name": "Dr. Barkat Hussain",
+          "designation": "Associate Professor cum Senior Scientist",
+          "division": null,
+          "faculty": null
+        }
+      ],
+      "co_innovators": [],
+      "funding": [
+        {
+          "funder": "BIRAC, GOI",
+          "award": "BIG, Big Innovation Award",
+          "amount": null,
+          "year": null,
+          "verbatim": "Technology won the BIG, Big Innovation Award through BIRAC, GOI"
+        }
+      ],
+      "external_incubator": [],
+      "notes": "Also printed, not funding: 'Revenue generated to University' (no figure given) and 'Pheromone Technology Laboratory established in SKUAST-K'.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator13.jpg"
+    },
+    {
+      "poster": 14,
+      "name": "Liquid Biofertilizers Technology Colder regions",
+      "label_used": "INNOVATION",
+      "poster_headline": "LIQUID BIOFERTILIZERS",
+      "founders": [
+        {
+          "name": "Dr. Zahoor Baba",
+          "designation": "Associate Professor cum Senior Scientist",
+          "division": null,
+          "faculty": null
+        }
+      ],
+      "co_innovators": [],
+      "funding": [
+        {
+          "funder": "DST New Delhi",
+          "award": "DST New Delhi project (no award name or amount printed)",
+          "amount": null,
+          "year": null,
+          "verbatim": "Introduced cold tolerant vermiculture in Zanskar subdivision of Ladakh under DST New Delhi project."
+        },
+        {
+          "funder": "not named on the poster",
+          "award": "externally funded projects (unspecified)",
+          "amount": null,
+          "year": null,
+          "verbatim": "Operated many externally funded projects on various aspects of Biofertilizer technology and organic farming."
+        }
+      ],
+      "external_incubator": [],
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator14.jpg"
+    },
+    {
+      "poster": 15,
+      "name": "Mistletoe Eradicator in walnut",
+      "label_used": "STARTUP",
+      "poster_headline": "MISTLETOE ERADICATOR",
+      "founders": [
+        {
+          "name": "Dr. Khurshid Ahmad Bhat",
+          "designation": "Assistant Professor cum Senior Scientist",
+          "division": null,
+          "faculty": null
+        }
+      ],
+      "co_innovators": [],
+      "funding": [
+        {
+          "funder": "University (SKUAST-K implied by context but not spelled out in the sentence)",
+          "award": "best teacher ward [printed as 'ward', presumably 'award']",
+          "amount": null,
+          "year": null,
+          "verbatim": "2.  Obtained best teacher ward in University"
+        }
+      ],
+      "external_incubator": [],
+      "notes": "The other achievement is an IPR count, not funding: '1. Developed/registered 12 IPR’s for the University which include: high commercial importance from aquatic weeds (Dalweed). novel tool for Mistletoe Management in Walnut semi automatic low cost bioreactor for commercial mass production of microbes (fungi and Bacteria). Noval biocontrol microbes (triple action) commercial cultivation of Japanese mushroom (shiitake Mushroom) based on shells of almond, shells of walnut, and pruned apple twigs'.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator15.jpg"
+    },
+    {
+      "poster": 16,
+      "name": "Waste Wood Management",
+      "label_used": "INNOVATION",
+      "poster_headline": "WASTE WOOD MANAGEMENT",
+      "founders": [
+        {
+          "name": "Tanzeel Khan",
+          "designation": "Student",
+          "division": null,
+          "faculty": null
+        }
+      ],
+      "co_innovators": [],
+      "funding": [
+        {
+          "funder": "Tamil Nadu Agricultural University",
+          "award": "Recognition in the Innovations and Advances in Agricultural Engineering",
+          "amount": null,
+          "year": "02-04 December, 2020",
+          "verbatim": "Recognition in the Innovations and Advances in Agricultural Engineering.  02-04 December, 2020. Tamil Nadu Agricultural University."
+        },
+        {
+          "funder": "University of Kashmir",
+          "award": "Recognition in Skill and Entrepreneurship Development Opportunities for youth of J&K",
+          "amount": null,
+          "year": "15th November, 2020",
+          "verbatim": "Recognition in Skill and Entrepreneurship Development Opportunities for youth of J&K. 15th November, 2020. University of Kashmir."
+        },
+        {
+          "funder": "29th National Web Conference (organiser not named on the poster)",
+          "award": "Second position",
+          "amount": null,
+          "year": "29-30 December, 2020",
+          "verbatim": "Second position in the 29th National Web Conference on Sustainable Soil and Water Mnagement for Bio-diversity Conservation, Food Security and Climate Resilience (29-30December, 2020)"
+        }
+      ],
+      "external_incubator": [],
+      "notes": "Labelled 'NAME OF THE INNOVATION'. All three entries are recognitions/placements; no monetary amounts are printed.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator16.jpg"
+    },
+    {
+      "poster": 17,
+      "name": "AI Driven IoT System for Farm-Automation & Decision Support",
+      "label_used": "STARTUP",
+      "poster_headline": "SMART SHEEP BREEDER",
+      "founders": [
+        {
+          "name": "Dr Ambreen Hamadani",
+          "designation": "Student",
+          "division": null,
+          "faculty": null
+        }
+      ],
+      "co_innovators": [],
+      "funding": [
+        {
+          "funder": "India Innovation Growth Program",
+          "award": "Winner",
+          "amount": null,
+          "year": "2019",
+          "verbatim": "Winner of India Innovation Growth Program 2019"
+        },
+        {
+          "funder": "National Academy of Agricultural Sciences",
+          "award": "National Elocution Competition (Winner)",
+          "amount": null,
+          "year": "2021",
+          "verbatim": "Winner of National Academy of Agricultural Sciences, National Elocution Competition 2021"
+        },
+        {
+          "funder": "not named on the poster",
+          "award": "N.S.R. Sastry Young Scientist Award",
+          "amount": null,
+          "year": "2020",
+          "verbatim": "N.S.R. Sastry Young Scientist Award - 2020"
+        },
+        {
+          "funder": "not named on the poster",
+          "award": "Sri. Thirunahari Murahari Award for Young Lady Scientist",
+          "amount": null,
+          "year": "2020",
+          "verbatim": "Sri. Thirunahari Murahari Award for Young Lady Scientist- 2020"
+        },
+        {
+          "funder": "not named on the poster",
+          "award": "Dr. DK Bidarkar Award for M.Sc./M.V.Sc Research",
+          "amount": null,
+          "year": "2020",
+          "verbatim": "Dr. DK Bidarkar Award for M.Sc./M.V.Sc Research- 2020"
+        },
+        {
+          "funder": "not named on the poster",
+          "award": "Sri. Cherala Bhagya Raja Ram Award for Innovative Research",
+          "amount": null,
+          "year": "2020",
+          "verbatim": "Sri. Cherala Bhagya Raja Ram Award for Innovative Research- 2020"
+        },
+        {
+          "funder": "not named on the poster",
+          "award": "other awards, count only",
+          "amount": null,
+          "year": null,
+          "verbatim": "Other awards at national/ international level: 90"
+        }
+      ],
+      "external_incubator": [],
+      "notes": "The embedded figure carries the header 'SKUAST-Kashmir Student’s Startup' — the only poster whose figure states the startup classification. Designation printed in the FOUNDER block is 'Student' even though the name is given as 'Dr'.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator17.jpg"
+    },
+    {
+      "poster": 18,
+      "name": "Smart Irrigation Model for High Density Apple Variety Using Internet of Things (IoT)",
+      "label_used": "INNOVATION",
+      "poster_headline": "SMART IRRIGATION",
+      "founders": [
+        {
+          "name": "Riyaz Ashraf",
+          "designation": "Student",
+          "division": null,
+          "faculty": null
+        }
+      ],
+      "co_innovators": [],
+      "funding": [
+        {
+          "funder": "IDP-NAHEP-SKUAST-Kashmir",
+          "award": "Recognised as Innovator",
+          "amount": null,
+          "year": null,
+          "verbatim": "Recognised as Innovator by IDP-NAHEP-SKUAST-Kashmir"
+        }
+      ],
+      "external_incubator": [],
+      "notes": "Labelled 'NAME OF THE INNOVATION'. This is the only entry in the whole set whose achievements block has exactly one line, and it is an internal SKUAST-K recognition with no money attached.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator18.jpg"
+    },
+    {
+      "poster": 19,
+      "name": "Willow Wicker Peeling Machine",
+      "label_used": "STARTUP",
+      "poster_headline": "PEELING MACHINE",
+      "founders": [
+        {
+          "name": "Masroor Ahmad Malik",
+          "designation": "Student",
+          "division": null,
+          "faculty": null
+        }
+      ],
+      "co_innovators": [],
+      "funding": [
+        {
+          "funder": "Lemon Ideas",
+          "award": "Innopreneurs Startup Contest (Top 10 Innovations, global level)",
+          "amount": null,
+          "year": null,
+          "verbatim": "Among the Top 10 Innovations Innopreneurs Startup Contest by Lemon Ideas at  global level"
+        },
+        {
+          "funder": "MHRD-MSSW / NAHEP",
+          "award": "spark 2021-22 national level social Pitchfest (top 10); Ideathon 2021-22 (top 3)",
+          "amount": null,
+          "year": "2021-22",
+          "verbatim": "Awarded  top 10 innovations at spark 2021-22 national level social Pitchfest , MHRD-MSSW Achievement for being in the top 3 innovations at Ideathon 2021-22 conducted by NAHEP"
+        }
+      ],
+      "external_incubator": [],
+      "notes": "The second achievement is printed as one run-on bullet conflating two distinct awards (spark Pitchfest and Ideathon); it is reproduced verbatim rather than split, because the poster does not separate them.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator19.jpg"
+    },
+    {
+      "poster": 20,
+      "name": "Kashmeer OrganoGreens Private Limited",
+      "label_used": "STARTUP",
+      "poster_headline": "COON’S TAIL MEDIA",
+      "founders": [
+        {
+          "name": "Miss Sameena Lone",
+          "designation": "Research Scholar",
+          "division": null,
+          "faculty": null
+        },
+        {
+          "name": "Dr. Khursheed Hussain",
+          "designation": "Assistant professor",
+          "division": "Division of Vegetable Science",
+          "faculty": null
+        }
+      ],
+      "co_innovators": [],
+      "funding": [
+        {
+          "funder": "Department of Chemical Sciences, Maharaja Ranjit Singh College of Professional Sciences, Indore, (M.P), India",
+          "award": "Inter-School and Inter-College Innovative Idea Competition (First Prize)",
+          "amount": null,
+          "year": "36th National Science Day",
+          "verbatim": "First Prize in the Inter-School and Inter-College Innovative Idea Competition organized by Department of Chemical Sciences, Maharaja Ranjit Singh College of Professional Sciences, Indore, (M.P), India on 36th National Science Day."
+        },
+        {
+          "funder": "Ministry of Agriculture and Farmers’ Welfare, Government of India (RKVY-RAFTAAR), at MANAGE, Hyderabad",
+          "award": "Grant-in-aid under Rashtriya Krishi Vikas Yojana - Remunerative Approaches for Agriculture and Allied Sector Rejuvenation (RKVY-RAFTAAR)",
+          "amount": null,
+          "year": null,
+          "verbatim": "Conferred with Grant-in-aid in the Rashtriya Krishi Vikas Yojana - Remunerative Approaches for Agriculture and Allied Sector Rejuvenation (RKVY-RAFTAAR) program, under the Ministry of Agriculture and Farmers’ Welfare, Government of India, at MANAGE, Hyderabad."
+        },
+        {
+          "funder": "DST-SERB, Govt of India",
+          "award": "Early Career Research Award",
+          "amount": "50 Lacs",
+          "year": "2016-2020",
+          "verbatim": "Early Career Research Award, DST-SERB, Govt of India- 50 Lacs 2016-2020"
+        }
+      ],
+      "external_incubator": [
+        "MANAGE, Hyderabad (named as the host of the RKVY-RAFTAAR grant-in-aid)"
+      ],
+      "notes": "TWO founders are printed, separated by '&'. The third funding line, 'Early Career Research Award, DST-SERB, Govt of India- 50 Lacs 2016-2020', is character-for-character identical to the last achievement line on poster 1 (Dr. Khalid Zaffar Masoodi) and runs straight on from the preceding sentence without a line break. It may be a copy-paste artefact from the poster template rather than a grant held by these founders. Recorded as printed; treat the attribution as unverified.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator20.jpg"
+    },
+    {
+      "poster": 21,
+      "name": "Techno Orchard LLP Farming Intelligently",
+      "label_used": "STARTUP",
+      "poster_headline": "TECHNO ORCHARD LLP",
+      "founders": [
+        {
+          "name": "Rafiya Mushtaq",
+          "designation": "Director. Techno Orchard / Researcher SKUAST-K",
+          "division": null,
+          "faculty": null
+        }
+      ],
+      "co_innovators": [],
+      "funding": [
+        {
+          "funder": "Department of Science and Technology (NIDHI PRAYAS)",
+          "award": "Startup grant for Innovation “Development of Automated Robotic Pruner and Pruning Model for High Density Apple Plantation using Sensor based Artificial Intelligence” (Robo Prune)",
+          "amount": "8 Lakh",
+          "year": null,
+          "verbatim": "1. Awarded Startup grant of 8 Lakh for Innovation “Development of Automated Robotic Pruner and Pruning Model for High Density Apple Plantation using Sensor based Artificial Intelligence” for Robo Prune under NIDHI PRAYAS by Department of Science and Technology."
+        },
+        {
+          "funder": "IIT Kanpur and NAHEP-SKUAST-K",
+          "award": "AI-Hackathon award",
+          "amount": "cash prize of 10K",
+          "year": null,
+          "verbatim": "2. AI-Hackathon award by IIT Kanpur and NAHEP-SKUAST-K with a cash prize of 10K"
+        },
+        {
+          "funder": "IDP-NAHEP, University of horticultural Sciences, Bagalkot",
+          "award": "Best Innovation Idea at All India Agri Startup Convention",
+          "amount": "cash prize of 15K",
+          "year": null,
+          "verbatim": "3. Best Innovation Idea at All India Agri Startup Convention by IDP-NAHEP, University of horticultural Sciences, Bagalkot with a cash prize of 15K."
+        },
+        {
+          "funder": "Western Sydney University & NAHEP SKUAST-K",
+          "award": "Top Innovator in Innovation Competition",
+          "amount": null,
+          "year": null,
+          "verbatim": "4. Top Innovator in Innovation Competition Organized by Western Sydney University & NAHEP SKUAST-K."
+        },
+        {
+          "funder": "IDP-NAHEP, University of horticultural Sciences, Bagalkot",
+          "award": "Best Oral Business presentation award at All India Agri Startup Convention",
+          "amount": null,
+          "year": null,
+          "verbatim": "5. Best Oral Business presentation award at All India Agri Startup Convention by IDP-NAHEP, University of horticultural Sciences, Bagalkot."
+        },
+        {
+          "funder": "3 Days International Conference (AAVASILES-2022)",
+          "award": "Best poster presentation award in Innovation theme",
+          "amount": null,
+          "year": "2022",
+          "verbatim": "6. Best poster presentation award in Innovation theme at 3 Days International Conference (AAVASILES-2022)."
+        }
+      ],
+      "external_incubator": [],
+      "notes": "Also printed, not funding: '7. Filled patent for the Innovation'. The embedded figure lists service lines (Modified Pruning Tools for Apple Orchards, Drone based Pruning Survey, Drone based Yield Survey, Robotic Harvesting, HDP Establishment Services, Consultancy and Advisories) and 'Our Product: Robo Prune'; no funder or person credits in the figure.",
+      "source": "https://skuastkashmir.ac.in/img/product/standee%20innovator21.jpg"
+    }
+  ],
+  "field_notes": [
+    "division is set ONLY where the poster literally prints 'Division of ...'. Where the affiliation printed is a College or a research centre it is recorded under faculty and division is left null. No division was inferred from a person's name or subject.",
+    "funding includes grants, fellowships, prizes and named awards as printed in the ACHIEVEMENTS block. Entries that are patents, IPR counts, prototypes, lab establishment or board memberships are NOT recorded as funding; where they appeared they are preserved in that poster's notes instead.",
+    "Printed spellings are preserved exactly, including 'Lacs', 'Lakh', 'lacs', 'Agripreunersip', 'Bussiness', 'RKVY-RAFTAR' vs 'RKVY-RAFTAAR', 'Traning', 'Mnagement', 'ward' (for award), 'PRAHAS' (for PRAYAS) and 'Carrier' (for Career). No amount has been normalised.",
+    "Where a poster prints an award with no granting body, funder is set to the string 'not named on the poster' rather than guessed."
+  ]
+}

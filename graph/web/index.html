@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SKUAST-Kashmir research ecosystem</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">SKUAST-Kashmir research ecosystem <span class="tag">LOCAL</span></div>
+  <button id="theme" class="ghost" type="button">Dark</button>
+</header>
+
+<section class="hero">
+  <h1>Who researches what at SKUAST-Kashmir?</h1>
+  <p class="lede">Explore published patents, papers, technologies, research stations and
+  grants by topic. Ask a question to find records on the relevant research line.</p>
+  <div class="map-entries">
+    <a class="demo-entry" href="/affiliations.html">Explore institutional connections <span aria-hidden="true">→</span></a>
+    <a class="demo-entry" href="/apple-demo.html">Explore apple research and cold storage <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<section class="steps">
+  <div><span class="n">1</span><h3>Supply — what the university produces.</h3>
+    <p>86 patents with named developers, 240 publications, 19 technologies at a
+    stated TRL, 21 startups, 292 named people and the station network, read off
+    the university's own pages.</p></div>
+  <div><span class="n">2</span><h3>Demand — what the funders pay for.</h3>
+    <p>165 sanctioned projects with a principal investigator and period, from the
+    university's own AICRP, State and Government-of-India lists, plus the
+    programme-level funders.</p></div>
+  <div><span class="n">3</span><h3>Where the records run thin.</h3>
+    <p>Compare indexed research outputs and funding by topic. A missing record is a
+    place to look further.</p></div>
+</section>
+
+<main class="stage" id="graph-stage">
+  <aside class="panel left">
+    <div class="card">
+      <div class="label">Ask the graph</div>
+      <input id="question" type="text" placeholder="who works on apple scab?">
+      <button id="send" class="primary" type="button">Walk the tree</button>
+      <div class="egs">
+        <button class="eg" type="button">who works on apple scab</button>
+        <button class="eg" type="button">residue testing for export</button>
+        <button class="eg" type="button">sericulture and silk</button>
+        <button class="eg" type="button">pashmina and sheep breeding</button>
+      </div>
+      <div id="reqstatus" class="status"></div>
+      <label>Or open a research line directly
+        <select id="line"></select></label>
+      <button id="goline" class="ghost wide" type="button">Open</button>
+    </div>
+    <div class="card">
+      <div class="label">Questions asked</div>
+      <div id="loglist" class="loglist"><p class="muted">Nothing asked yet.</p></div>
+    </div>
+  </aside>
+
+  <div class="canvaswrap">
+    <div class="graph-controls" role="group" aria-label="Graph view controls">
+      <button id="zoom-out" type="button" aria-label="Zoom out" title="Zoom out">−</button>
+      <button id="zoom-reset" type="button" aria-label="Reset zoom" title="Reset zoom">100%</button>
+      <button id="zoom-in" type="button" aria-label="Zoom in" title="Zoom in">+</button>
+      <button id="fullscreen" type="button" aria-label="Enter fullscreen" aria-pressed="false">Fullscreen</button>
+    </div>
+    <canvas id="graph"></canvas>
+    <div id="tip" class="tip"></div>
+    <div id="layer-controls" class="layer-controls" role="group" aria-label="Graph layer controls">
+      <label class="lctl"><input type="checkbox" data-axis="research" checked> Research lines</label>
+      <label class="lctl"><input type="checkbox" data-axis="funding_market" checked> Funding &amp; markets</label>
+      <label class="lctl"><input type="checkbox" data-axis="institutions" checked> Institutional network</label>
+      <label class="lctl"><input id="compact-branches" type="checkbox"> Compact branches (hide individual leaves)</label>
+    </div>
+    <div id="legend" class="legend"></div>
+    <div class="hint">Drag to turn the graph; scroll over it or use the buttons to zoom. Each shape is a different kind of
+      record; hover any point to read it. Hollow shapes are branches, solid are
+      the records themselves.</div>
+  </div>
+
+  <aside class="panel right">
+    <div class="card" id="branch">
+      <div class="label">Research line</div>
+      <p class="muted">Ask a question, or click a point in the graph.</p>
+    </div>
+  </aside>
+</main>
+
+<section class="counters" id="counters"></section>
+
+<footer>
+  <h3>Sources and notes</h3>
+  <p><strong>What is real.</strong> Every patent, publication, technology and station
+  on this graph was read off a SKUAST-Kashmir page and carries that page's address.
+  Nothing is simulated and no output is invented to fill a line. Research lines are
+  assigned by matching an output's own title; where a title does not say what line it
+  belongs to, it is left <em>unclassified</em> rather than forced into a bucket.</p>
+  <p><strong>What the funding record cannot tell you.</strong> HADP publishes a count
+  — 29 projects, 171+ schemes — and its project page returned an error during the
+  original review. The <a href="https://dhpm.jk.gov.in/adminpanel/files/2026/08/128202678061138.pdf">horticulture department lists selected HADP and JKCIP components</a>,
+  though this does not establish a complete list of projects. The university's own research-project registry reports two records, both
+  test entries ("Ttesting Title" by "mmuneer"; "Cyber Extension Hub" by "Dr. Abc").
+  So "no funder on record" means the funding record is silent on that line, not that
+  the work is unfunded. The one line where the shortfall is itself documented is
+  residue and quality work.</p>
+  <p><strong>One figure is disputed.</strong> The MeitY AI centre is reported in the
+  press at ₹42 crore over four years across six institutions; CAIML's own projects
+  page, same title and same principal investigator, states a sanctioned grant of 421
+  lakhs (₹4.21 crore). Both are shown; neither is resolved.</p>
+  <p><strong>Method.</strong> The tree is a growing behaviour tree: a question
+  computes the key <code>discipline › research line › evidence kind › item</code> and
+  walks it. The form is taken from Sihan Xu's essay <em>How to Control an Agent with
+  a Growing Behavior Tree</em> (November 2026), by way of the Symbiocene provider
+  graph, which applies it to environmental services in the United States. The
+  mechanics here are a separate implementation; the idea is theirs. Entities and
+  extraction run on a local KOI node (Darren Zal and contributors, Apache-2.0).</p>
+</footer>
+
+<script type="module" src="/app.js"></script>
+</body>
+</html>

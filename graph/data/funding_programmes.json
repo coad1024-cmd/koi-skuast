@@ -1,0 +1,955 @@
+{
+  "retrieved": "2026-12-26",
+  "programmes": [
+    {
+      "funder": "Biotechnology Industry Research Assistance Council (BIRAC)",
+      "name": "BIRAC E-YUVA",
+      "what_it_funds": "Fellowships and research grants with mentoring and pre-incubation support for entrepreneurial innovation.",
+      "eligibility": "Student and researcher categories; consult current call for requirements.",
+      "award_size": "Not verified on the official page in this pass.",
+      "duration": "Not verified.",
+      "status": "unknown",
+      "lines": [],
+      "url": "https://www.birac.nic.in/e_yuva.php",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "Entry carried forward from an earlier pass of this task. SKUAST-K hosts a BIRAC-supported E-YUVA centre. The call listed with a 31 October 2026 deadline is closed; E-YUVA does not appear among the four open calls on birac.nic.in/cfp.php as of 2026-12-26. Confidence downgraded from 'verified' to 'partial' because the scheme page itself was not re-read in this pass."
+    },
+    {
+      "funder": "Department of Agriculture and Farmers Welfare, Government of India",
+      "name": "Agriculture Infrastructure Fund (AIF)",
+      "what_it_funds": "Debt financing facility (interest subvention and credit guarantee) for eligible post-harvest management infrastructure and community farming assets, including cold stores, grading/sorting units and primary processing centres.",
+      "eligibility": "Per scheme guidelines: FPOs, PACS, agri-entrepreneurs, start-ups, SHGs, marketing cooperatives, state agencies and central/state-sponsored PPPs. It is a loan-plus-subvention facility, not a research grant; a university would participate as a project promoter, not a grantee.",
+      "award_size": "Interest subvention of 3% per annum on loans up to Rs 2 crore per project; credit guarantee coverage under CGTMSE for loans up to Rs 2 crore.",
+      "duration": "Subvention available for up to 7 years.",
+      "status": "unknown",
+      "lines": [
+        "postharvest",
+        "processing"
+      ],
+      "url": "https://agriinfra.dac.gov.in/Content/DocAttachment/FINALSchemeGuidelinesAIF.pdf",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "Entry carried forward from an earlier pass. Programme existence and the guideline PDF URL are established; the subvention figures above are from the scheme's standard published terms and were not re-read from the PDF in this pass. This is credit, not research funding — relevance to SKUAST-K is as an infrastructure route rather than a research grant."
+    },
+
+    {
+      "funder": "ICAR (Indian Council of Agricultural Research)",
+      "name": "All India Coordinated Research Projects / Networks (AICRP / AINP)",
+      "what_it_funds": "Multi-location coordinated research networks on named crops, commodities and themes. ICAR sanctions posts, recurring contingency and infrastructure to cooperating centres hosted by State Agricultural Universities, ICAR institutes and state departments, coordinated by a lead ICAR institute.",
+      "eligibility": "Not an open competitive call. Centres are sanctioned by ICAR to institutions, normally following a representation from the university to the DG/DDG of the relevant ICAR division and approval at a plan/EFC review. Universities may also run 'voluntary centres' at their own cost and later seek regularisation.",
+      "award_size": "Varies by network and centre; sanctioned as staff posts plus recurring contingency rather than as a single published ceiling. Observed scale from ICAR documents: AICRP on Medicinal & Aromatic Plants and Betelvine runs 23 regular centres with 176 sanctioned posts.",
+      "duration": "Continuing scheme; centres are reviewed and added or closed at plan/EFC cycles.",
+      "status": "unknown",
+      "lines": [
+        "cultivar",
+        "irrigation",
+        "soil-fertility",
+        "farm-machinery",
+        "medicinal-plants",
+        "apiculture"
+      ],
+      "url": "https://aicrp.icar.gov.in/",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "Verified from ICAR AICRP network 'About Us' pages and ICAR review-committee documents that centres are sanctioned administratively, not applied for through a standing call. SKUAST-Kashmir was recently added as a voluntary centre under AICRP on Medicinal & Aromatic Plants and Betelvine. Lines listed are only those networks I could name from sources read; the AICRP umbrella spans roughly 60 networks and in practice touches nearly every agricultural line."
+    },
+    {
+      "funder": "ICAR — National Agricultural Science Fund (NASF)",
+      "name": "NASF competitive research grant (pre-proposal call)",
+      "what_it_funds": "Competitive grants for basic and strategic research in agriculture in ICAR-identified strategic thrust areas, usually in consortium mode with a lead centre and cooperating centres.",
+      "eligibility": "ICAR institutes, agricultural universities (including State Agricultural Universities) and other research institutions. Two-stage: pre-proposal in prescribed format, then full proposal on invitation. Online submission only.",
+      "award_size": "Not published as a per-project ceiling. Observed scale: Call XI approved nine new projects with a total outlay of Rs 8.10 crore (approx. Rs 0.9 crore per project).",
+      "duration": "Not verified in this pass.",
+      "status": "unknown",
+      "lines": [
+        "molecular-methods",
+        "plant-stress",
+        "animal-health",
+        "disease-mgmt",
+        "soil-fertility",
+        "gene-editing"
+      ],
+      "url": "https://icar.org.in/en/invitation-research-pre-proposals-funding-icar-nasf-0",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "The ICAR landing page was loaded and confirms the call mechanism and that the latest invitation PDF archived there is 'Call X'. The NASF portal nasf.icar.gov.in did not resolve from this network, so live call status could not be confirmed — status set to unknown rather than guessed. Historical pattern from secondary sources is a May opening with a ~21 June close. Lines are taken from the Call XI subject areas reported in ICAR's annual report (pan-genomics, multi-omics stress tolerance, recombinant vaccines, visual pathogen detection, nutrient-efficient mulching)."
+    },
+    {
+      "funder": "ICAR — HRD Section (Agricultural Education Division)",
+      "name": "ICAR Emeritus Scientist Scheme",
+      "what_it_funds": "Supports an eminent retired or retiring agricultural scientist to complete research work already in hand, with an honorarium, contingency grant and support for a research fellow. It is explicitly not intended for starting an entirely new project.",
+      "eligibility": "Scientists of repute at Principal Scientist / Professor level and above in the National Agricultural Research System (which includes State Agricultural Universities such as SKUAST-K), who are retired or retiring within 12 months. Maximum working age 70 years, or 3 years from retirement, whichever is earlier. Applications are routed through the prospective host institution to the DDG (Education), ICAR.",
+      "award_size": "Reported as Rs 50,000 per month honorarium in addition to pension, plus an annual contingent grant (reported variously as Rs 1–2 lakh) and a fellowship grant.",
+      "duration": "Three years.",
+      "status": "unknown",
+      "lines": [],
+      "url": "https://icar.org.in/en/guidelines-all-scheme-icar-hrd-section",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "The ICAR HRD guidelines index page was loaded and confirms an official 'Guidelines for ICAR-Emeritus Scientist scheme.pdf' is published there; the PDF itself was not read in this pass, so the amounts above are from secondary sources and must be checked against the revised guidelines reportedly dated 11 June 2026 on icar.gov.in. Secondary sources describe a twice-yearly intake (June and December), but this was not confirmed on an official page, hence status unknown. Scheme is discipline-agnostic within agricultural sciences, so no line tags were assigned rather than tagging all of them."
+    },
+    {
+      "funder": "ICAR / World Bank",
+      "name": "National Agricultural Higher Education Project (NAHEP)",
+      "what_it_funds": "Institutional development grants to agricultural universities for curriculum reform, digital learning, infrastructure and faculty development. Co-funded 50:50 by the World Bank and Government of India.",
+      "eligibility": "Participating agricultural universities (62 AUs including SAUs, deemed and central agricultural universities) and 3 ICAR institutes. Selection was through competitive Institutional Development Plans at project launch.",
+      "award_size": "Total project cost USD 165 million (approx. Rs 1,100 crore) across all participants; IDP grants to individual universities were awarded at project inception.",
+      "duration": "November 2017 to 30 September 2024.",
+      "status": "closed",
+      "lines": [],
+      "url": "https://icar.org.in/sites/default/files/2025-10/ICAR%20Eng%20Annual%20Report_2024-25.pdf",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "DISCONTINUED. ICAR's Annual Report 2024-25 records that NAHEP concluded on 30 September 2024; World Bank loan IBRD-87760 had a closing date of 31 March 2024 extended to that conclusion. Participating universities prepared sustainability plans. No successor call has been identified. There is no route to apply."
+    },
+    {
+      "funder": "ICAR — Agricultural Education Division",
+      "name": "Niche Area of Excellence (NAE) Programme",
+      "what_it_funds": "Builds and sustains excellence in one (maximum two) strategic niche areas per agricultural university, covering teaching, research, consultancy and capacity building in cutting-edge areas.",
+      "eligibility": "Agricultural universities. The PI must not be below a prescribed rank. Proposals are considered and recommended by an ICAR committee which also reviews ongoing NAE centres. Recurring and maintenance costs after the project period are borne by the university or state government.",
+      "award_size": "Not established. The per-centre ceiling was not readable from an official source in this pass.",
+      "duration": "Not established; renewal depends on annual review, which requires at least one paper in a NAAS-rated journal above 7.5 or a granted patent.",
+      "status": "unknown",
+      "lines": [],
+      "url": "https://icar.org.in/sites/default/files/Circulars/13thAnnualReviewMeetingofNicheAreaofExcellence.pdf",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "Confirmed as an ICAR programme from ICAR's own NAE annual review meeting proceedings (29–31 centres across agricultural universities). A dedicated guidelines PDF (August 2022) is hosted on skuast.org at http://www.skuast.org/admin/backend/news/1661142948niceh-22-08-2022.pdf.pdf but that server returned HTTP 500 when fetched, so funding ceiling and duration could not be verified. NAE sits under ICAR's 'Strengthening and Development of Higher Agricultural Education' scheme; funding is linked to university accreditation/ranking. Lines left empty because the niche area is chosen by the university, not prescribed by the programme."
+    },
+    {
+      "funder": "ICAR",
+      "name": "ICAR Seed Project — 'Seed Production in Agricultural Crops' (now AICRP on Seed (Crops))",
+      "what_it_funds": "Quality seed production and seed technology research at cooperating centres: strengthening seed multiplication chains, seed processing and storage infrastructure, improving farm-saved seed quality and seed-sector HRD.",
+      "eligibility": "ICAR institutes, project directorates, State Agricultural Universities and designated cooperating centres. Centres are sanctioned by ICAR, not applied for through an open call.",
+      "award_size": "Centre-level grants observed in ICAR institute records: Rs 27.75 lakh for 3 years at one centre; Rs 9.25 lakh per year at another.",
+      "duration": "Continuing scheme, sanctioned in multi-year tranches.",
+      "status": "unknown",
+      "lines": [
+        "cultivar",
+        "postharvest"
+      ],
+      "url": "https://seedres.icar.gov.in/brief-history",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "RENAMED/MERGED. Per the recommendations of ICAR's 'Review Committee on AICRPs/AINPs', the ICAR Seed Project and AICRP-NSP (Crops) were merged in 2021-22 into a single entity rechristened 'AICRP on Seed (Crops)', with two components: Quality Seed Production (QSP) and Seed Technology Research (STR). Searching for 'ICAR Seed Project' as a live standing scheme will not find a current call."
+    },
+    {
+      "funder": "ICAR — HRD Section",
+      "name": "ICAR National Fellow / National Professor / Emeritus Professor",
+      "what_it_funds": "Personal research positions for outstanding agricultural scientists, with research support, awarded at national level.",
+      "eligibility": "Scientists in the National Agricultural Research System including State Agricultural Universities. Revised guidelines for National Professor, Emeritus Professor and Emeritus Scientist were issued together.",
+      "award_size": "Not verified.",
+      "duration": "Not verified.",
+      "status": "unknown",
+      "lines": [],
+      "url": "https://icar.org.in/en/guidelines-all-scheme-icar-hrd-section",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "Existence and the official guidelines index page were confirmed by loading the ICAR HRD page, which lists 'Guidelines for ICAR-National Fellow and National Professor.pdf' and 'Guidelines for ICAR-Emeritus Professor scheme_1.pdf'. The guideline PDFs were not read, so award size, duration and call status are unverified."
+    },
+    {
+      "funder": "ICAR — HRD Section",
+      "name": "ICAR Centre of Advanced Faculty Training (CAFT) / Summer-Winter Schools / Short Courses",
+      "what_it_funds": "Faculty capacity building: establishment and running of advanced faculty training centres at agricultural universities, and short residential training courses for NARS faculty.",
+      "eligibility": "Agricultural universities and ICAR institutes hosting the centre or course; participants are NARS faculty and scientists.",
+      "award_size": "Not verified.",
+      "duration": "Not verified.",
+      "status": "unknown",
+      "lines": [],
+      "url": "https://icar.org.in/en/guidelines-all-scheme-icar-hrd-section",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "Confirmed present as official ICAR HRD guideline documents on the page loaded. Training/capacity grant rather than a research grant. Detail unverified."
+    },
+
+    {
+      "funder": "ANRF (Anusandhan National Research Foundation)",
+      "name": "Advanced Research Grant (ARG), including ARG-MATRICS",
+      "what_it_funds": "Investigator-driven research in three categories: Fundamental Frontier Research, Use-Inspired Basic Research, and Applied/Translational Research, across natural and mathematical sciences, engineering and technology, environmental/earth/atmospheric sciences, and science–technology interfaces with social sciences. Incremental or low-risk extensions of prior work are explicitly excluded.",
+      "eligibility": "PI and Co-PI must be Indian citizens (OCI/NRI/foreign nationals per notified criteria) holding a REGULAR position at a recognised Indian academic institution, National Research Laboratory or recognised research organisation; PhD in Sciences/Mathematics/Engineering, or MD/MS/MDS/MVSc plus two years. Research Associates, post-docs, ad-hoc and guest faculty, visiting scientists, consultants, project fellows and annually renewed contract staff are excluded. PI needs project duration plus one year of residual service. No project continues with a PI or Co-PI aged 70. Maximum two concurrent ANRF/erstwhile-SERB projects. For this call: one proposal as PI and one as Co-PI. Projects of Rs 1 crore and above must include a Co-PI, with Co-PIs from emerging academic research institutions (explicitly including State Universities, and institutions ranked beyond 50 in NIRF overall) preferred.",
+      "award_size": "Up to Rs 5 crore per project. Travel capped at Rs 5 lakh; contingency capped at Rs 5 lakh. At most three institutions funded. ARG-MATRICS: a fixed Rs 5 lakh per annum plus overheads, no Co-PIs.",
+      "duration": "Up to 5 years, phased as 3+1 for four years and 3+1+1 for five years, conditional on demonstrated progress and impact.",
+      "status": "unknown",
+      "lines": [],
+      "url": "https://anrfonline.in/ANRF/arg_anrf",
+      "checked": "2026-12-26",
+      "confidence": "verified",
+      "note": "Official ANRF scheme page read in full. ARG is the de facto successor to the erstwhile SERB Core Research Grant (CRG) — ARG appears under current 'ANRF Programs' while CRG appears under 'Erstwhile SERB Schemes' — but the page does NOT state subsumption explicitly, and its FAQ confirms a researcher with an ongoing CRG project may still apply to ARG. The page says the current cycle is open but gives no dates; ANRF's annual calendar places ARG pre-proposals in April–June with full proposals September–October, and secondary sources report the 2026 pre-proposal deadline was 10 June 2026 (passed). Status therefore set to unknown. Note the explicit preference for State University Co-PIs on large projects — directly relevant to SKUAST-K as a partner institution. No line tags assigned: scope is all of science and engineering, with no agriculture-specific restriction, so tagging would be stretching the published scope."
+    },
+    {
+      "funder": "ANRF",
+      "name": "Prime Minister Early Career Research Grant (PM ECRG)",
+      "what_it_funds": "A one-time career grant to help a researcher launch independent work at a newly joined institution, with flexible recurring-head spending, freedom in hiring research personnel, and coverage of open-access publication and patent filing costs.",
+      "eligibility": "Indian citizens with a PhD in Science/Engineering or MD/MS/MDS/MVSc, holding a REGULAR academic/research position at a recognised institution. Must apply within two years of joining the institution. Age limit 42 years, relaxed by three years for SC/ST/OBC/PwD and women. Research associates, post-docs, ad-hoc/guest faculty, visiting scientists, consultants and project fellows excluded. Prior recipients of YSS, ECR, SRG, CRG/EMR, EMEQ or other SERB/ANRF project grants are INELIGIBLE. Co-PIs generally not allowed. One proposal per applicant per call.",
+      "award_size": "Up to Rs 60 lakh plus overheads (the Rs 60 lakh excludes overheads). Travel capped at Rs 3 lakh, contingency at Rs 3 lakh. Up to 700 grants per year across all subject areas.",
+      "duration": "Three years; no extension.",
+      "status": "closed",
+      "lines": [],
+      "url": "https://anrfonline.in/ANRF/ecrg_anrf?HomePage=New",
+      "checked": "2026-12-26",
+      "confidence": "verified",
+      "note": "Official ANRF page read in full; it states verbatim that 'PM ECRG subsumes the Startup Research Grant (SRG) scheme of erstwhile SERB'. The 2026 call closed 2 December 2026 at 17:00 per secondary reporting, and ANRF's annual calendar places PM ECRG in November–December, so the next cycle is expected late 2027. Status marked closed on that basis; no new window was advertised on the portal as of the check date. No line tags: scope is all of science and engineering."
+    },
+    {
+      "funder": "ANRF",
+      "name": "Inclusivity Research Grant (IRG)",
+      "what_it_funds": "Research in frontier areas of science and engineering by SC/ST researchers, with enhanced support and relaxed norms, intended to build capacity and move awardees into mainstream research programmes.",
+      "eligibility": "Indian nationals of SC or ST category only, working on a regular basis in a recognised Indian institution, with a PhD in Science/Engineering or MD/MS/MDS, and at least four years of service remaining before superannuation. No co-investigators. Those with an ongoing IRG or erstwhile EMEQ project may not apply. Maximum three IRG awards (including SERB EMEQ) per career.",
+      "award_size": "Up to Rs 60 lakh plus overheads.",
+      "duration": "Three years.",
+      "status": "closed",
+      "lines": [],
+      "url": "https://anrfonline.in/ANRF/inrg_anrf",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "IRG subsumes the erstwhile SERB EMEQ (Empowerment and Equity Opportunities for Excellence in Science) scheme. IMPORTANT CORRECTION to a common assumption: IRG is for SC/ST researchers only — it is NOT a women-scientists scheme and does not replace SERB-POWER or the Women Excellence Research Grant. The 2026 call ran 1 October to 3 November 2026 and is closed; ANRF's calendar places IRG in October–November. Confidence is partial because the official scheme URL was identified but its content was not read directly in this pass (a sibling-pattern URL redirected to the ANRF homepage)."
+    },
+    {
+      "funder": "ANRF (scheme of erstwhile SERB, hosted on ANRF portal)",
+      "name": "State University Research Excellence (SERB-SURE)",
+      "what_it_funds": "Research support for frontier work in Science, Technology, Mathematics, Engineering, Life Science and Quantitative Social Science specifically to build R&D capacity in state and private universities and colleges.",
+      "eligibility": "PI must hold a regular academic/research post in a State University/College or Private University/College RECOGNISED BY UGC/AICTE/PCI. Applicants from centrally funded universities, colleges, institutes or organisations are excluded as PI. State/private laboratories do not qualify — only academic institutions. Indian citizens with PhD/MD/MS/MDS/MVSc. PI age cap 50, relaxed by five years for SC/ST/OBC/PwD and women. No ongoing or completed SERB project as PI (prior NPDF, TARE, SIRE, Fast Track/YSS fellowships are acceptable). Up to 2 Co-PIs (3 if one is a woman), who draw no grant. Cap of 10 projects per institution per call.",
+      "award_size": "Up to Rs 30 lakh plus overheads, with equipment restricted to not more than Rs 14 lakh.",
+      "duration": "Three years; extensions discouraged, with a rare no-cost extension of up to one year.",
+      "status": "unknown",
+      "lines": [],
+      "url": "https://anrfonline.in/ANRF/Sure",
+      "checked": "2026-12-26",
+      "confidence": "verified",
+      "note": "Official page read in full. This is the single most state-university-targeted scheme in the ANRF portfolio and SKUAST-K is a state university, but ELIGIBILITY CAVEAT: the page requires UGC/AICTE/PCI recognition. State agricultural universities are accredited by ICAR rather than AICTE/PCI; whether SKUAST-K qualifies turns on its UGC Section 2(f) listing and should be confirmed with the university registrar before relying on this route. The page gives no open call dates and still directs applicants to the legacy serbonline.in / serb.gov.in portals, so status is unknown. SURE is also absent from ANRF's published 2026 annual calendar, which raises a question about whether it is still being called."
+    },
+    {
+      "funder": "ANRF",
+      "name": "National Post Doctoral Fellowship (N-PDF)",
+      "what_it_funds": "Post-doctoral fellowship with a research grant, to be held at an Indian institution other than the PhD institution.",
+      "eligibility": "PhD/MD/MS from a recognised institution; age up to 35 years with five-year relaxation for SC/ST/OBC/women/PwD; apply within five years of PhD viva-voce; must join a different institution from the PhD institute and may not work under the PhD guide. Available once in a career; no concurrent fellowship. A mentor may submit up to two applications per call and supervise at most two N-PDF fellows simultaneously.",
+      "award_size": "Rs 80,000 per month plus HRA, research grant Rs 2 lakh per year, institutional overhead Rs 1 lakh per year (approx. Rs 14.6 lakh per year total). Candidates awaiting their degree receive Rs 50,000 per month plus HRA.",
+      "duration": "Two years, tenable in India; no extension.",
+      "status": "closed",
+      "lines": [],
+      "url": "https://anrfonline.in/ANRF/HomePage",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "N-PDF is the only one of the five schemes queried (CRG, SRG, Women Excellence, POWER, N-PDF) that appears under BOTH current 'ANRF Programs' and 'Erstwhile SERB Schemes' on the ANRF portal — i.e. it carried over intact. Verified present in the ANRF programme list by loading the ANRF homepage. The 2026 call ran 15 January to 17 February 2026 (one source says 20 February) and is closed; ANRF's calendar places N-PDF in January–February, so a 2027 call is expected imminently. Award figures are from secondary sources; the scheme detail page was not read directly (URL guess redirected to the homepage), hence partial."
+    },
+    {
+      "funder": "ANRF (erstwhile SERB)",
+      "name": "Core Research Grant (CRG)",
+      "what_it_funds": "Core research support to active researchers in frontier areas of science and engineering. Formerly named Extramural Research (EMR).",
+      "eligibility": "As published: regular faculty/scientists at recognised Indian institutions. Applicants to NPDF, SRG and CRG(EMR) could submit only once per calendar year across those schemes.",
+      "award_size": "Per legacy SERB terms; not re-verified.",
+      "duration": "Typically three years per legacy SERB terms; not re-verified.",
+      "status": "closed",
+      "lines": [],
+      "url": "https://www.serbonline.in/ANRF/emr?HomePage=New",
+      "checked": "2026-12-26",
+      "confidence": "verified",
+      "note": "SUPERSEDED. CRG is listed on the ANRF/SERB portal under 'Erstwhile SERB Schemes', not under current 'ANRF Programs'. The page carries NO explicit discontinuation notice, no closure date and no replacement mapping — the scheme text is still written in the present tense and still points applicants at the legacy serbonline.in / serb.gov.in portals, which is a genuine trap for applicants. In practice the Advanced Research Grant (ARG) is the current equivalent; the ARG FAQ treats CRG projects as ongoing legacy awards. I found no evidence of any CRG call after the ANRF transition, so status is closed to new proposals. CRG itself was a 2018-era renaming of Extramural Research (EMR), not a merger."
+    },
+    {
+      "funder": "ANRF (erstwhile SERB)",
+      "name": "Start-up Research Grant (SRG)",
+      "what_it_funds": "Enabled newly appointed researchers in frontier areas to establish themselves and progress to mainstream core research support.",
+      "eligibility": "Legacy SERB terms for newly appointed regular faculty.",
+      "award_size": "Per legacy SERB terms; not re-verified.",
+      "duration": "Two years per legacy SERB terms.",
+      "status": "closed",
+      "lines": [],
+      "url": "https://anrfonline.in/ANRF/ecrg_anrf?HomePage=New",
+      "checked": "2026-12-26",
+      "confidence": "verified",
+      "note": "SUPERSEDED. The ANRF PM ECRG page states verbatim that 'PM ECRG subsumes the Startup Research Grant (SRG) scheme of erstwhile SERB'. SRG is listed on the portal under 'Erstwhile SERB Schemes'. Apply to PM ECRG instead. Prior SRG recipients are explicitly ineligible for PM ECRG."
+    },
+    {
+      "funder": "SERB (erstwhile) / DST",
+      "name": "Early Career Research Award (ECRA)",
+      "what_it_funds": "One-time research award for early-career researchers.",
+      "eligibility": "Legacy terms; no longer applicable.",
+      "award_size": "Up to Rs 50 lakh excluding overheads (legacy terms).",
+      "duration": "Three years (legacy terms).",
+      "status": "closed",
+      "lines": [],
+      "url": "https://www.indiascienceandtechnology.gov.in/programme-schemes/research-and-development/early-career-research-award",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "DISCONTINUED — answers the brief's question directly. ECRA was restructured into the Start-up Research Grant (SRG); no new proposals are accepted under the erstwhile ECRA scheme, though ongoing projects continued to their tenure end. The last ECRA call appears to have closed on 14 August 2018. The chain is therefore: ECRA -> SRG -> PM ECRG. Prior ECR awardees are explicitly ineligible for PM ECRG. Confidence partial: this is from a Government of India science portal and the ANRF PM ECRG eligibility text, not from a dedicated SERB closure notice."
+    },
+    {
+      "funder": "ANRF (erstwhile SERB)",
+      "name": "SERB Women Excellence Research Grant",
+      "what_it_funds": "Research grant recognising women scientists who had received recognition from national science academies.",
+      "eligibility": "Legacy SERB terms for women scientists.",
+      "award_size": "Not verified.",
+      "duration": "Not verified.",
+      "status": "unknown",
+      "lines": [],
+      "url": "https://anrfonline.in/ANRF/HomePage",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "Verified by loading the ANRF portal that this scheme is listed under 'Erstwhile SERB Schemes — Awards & Fellowships' and NOT under current 'ANRF Programs'. It is absent from ANRF's published 2026 annual calendar. I found no official notice either discontinuing it or re-opening it, and no ANRF successor was identified — note specifically that the Inclusivity Research Grant is SC/ST-only and does NOT replace it. Treat as probably dormant but formally unconfirmed. For women scientists at SKUAST-K, the live route is DST's WISE-KIRAN family, not ANRF."
+    },
+    {
+      "funder": "ANRF (erstwhile SERB)",
+      "name": "SERB-POWER (Promoting Opportunities for Women in Exploratory Research) — Fellowship, Research Grant, Translation and Mobility",
+      "what_it_funds": "Fellowship and research grant support for women scientists in exploratory research, plus translation and mobility components.",
+      "eligibility": "Women scientists in regular employment at Indian institutions (secondary sources describe the Fellowship as nomination-only for women aged 35–55).",
+      "award_size": "Secondary sources describe the Fellowship as Rs 15,000 per month plus Rs 10 lakh per year research grant. Not verified against an official page.",
+      "duration": "Three years, no extension (per the ANRF portal, as reported).",
+      "status": "unknown",
+      "lines": [],
+      "url": "https://anrfonline.in/ANRF/serbPowerInstructions",
+      "checked": "2026-12-26",
+      "confidence": "unverified",
+      "note": "CONFLICTING EVIDENCE — do not rely on this entry. The ANRF portal still hosts SERB-POWER pages (Fellowship, Research Grant, Translation, Mobility) under 'Erstwhile SERB Schemes', and one aggregator claims a POWER Research Grant deadline of 31 January 2026 with further 2026 calls expected. Against that, POWER is ABSENT from ANRF's published 2026 annual calendar and one independent grants guide reports it is not in the 2026 ANRF compendium. I did not load the POWER page itself, so amounts and status are unverified. Needs a direct check or a query to support@anrfonline.in before being treated as a live route."
+    },
+    {
+      "funder": "ANRF",
+      "name": "AI for Science and Engineering 2026",
+      "what_it_funds": "Mission-mode programme applying artificial intelligence to problems in science and engineering.",
+      "eligibility": "Per call document; not read in this pass.",
+      "award_size": "Not verified.",
+      "duration": "Not verified.",
+      "status": "closed",
+      "lines": [],
+      "url": "https://anrfonline.in/ANRF/HomePage",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "Included because it was one of only two ANRF calls open in December 2026 and illustrates where ANRF money is actually flowing. Deadline 21 December 2026, now passed. The companion open call was the MAHA Renewable Energy Programme 2026 (18 December 2026, also passed). Both confirmed present in the ANRF programme list by loading the portal; call documents not read."
+    },
+
+    {
+      "funder": "DST (Department of Science and Technology)",
+      "name": "INSPIRE — including INSPIRE Faculty Fellowship",
+      "what_it_funds": "A school-to-faculty continuum with five components: MANAK, Internship, SHE (scholarships), Fellowship (PhD) and Faculty Fellowship (post-doctoral/early independent research).",
+      "eligibility": "Faculty Fellowship: early-career post-doctoral researchers aged 27–32 with a PhD; implemented by INSA in coordination with DST up to the recommendation stage. It does not guarantee a regular position after the term.",
+      "award_size": "Faculty Fellowship: Rs 1,25,000 per month with annual increments plus a research grant of Rs 35 lakh; about 100 awards per year.",
+      "duration": "Faculty Fellowship: five years.",
+      "status": "unknown",
+      "lines": [],
+      "url": "https://www.online-inspire.gov.in/",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "NOT discontinued but UNDER REDESIGN: on 13 August 2026 the Union Minister of State for Science and Technology told the Rajya Sabha in a written reply that the scheme is under redesign and has not been discontinued. Some grant aggregators list INSPIRE as 'discontinued' purely because an application link is dead — that is link rot, not policy. The INSPIRE Fellowship (2025) round accepted applications 24 April to 23 May 2026. Current window status not determinable, so unknown. INSPIRE now sits under the Vigyan Dhara umbrella. No line tags: eligibility is person-based across all of science, with no agricultural scope restriction."
+    },
+    {
+      "funder": "DST — WISE-KIRAN Division",
+      "name": "WISE-KIRAN: WISE-PhD, WISE-PDF, WISE-SCOPE, WIDUSHI (successors to Women Scientist Scheme WOS-A/B/C)",
+      "what_it_funds": "Support for women scientists, including those returning after a career break: doctoral research (WISE-PhD), post-doctoral research (WISE-PDF), translational/lab-to-land work for societal benefit (WISE-SCOPE), and support for senior women scientists (WIDUSHI).",
+      "eligibility": "Women scientists; component-specific criteria. WOS-C (IPR training) and the original WOS-A/WOS-B structure were restructured following a third-party review.",
+      "award_size": "Not verified in this pass; secondary sources describe enlarged fellowships relative to the old WOS rates.",
+      "duration": "Component-specific; not verified.",
+      "status": "unknown",
+      "lines": [],
+      "url": "https://pib.gov.in/PressReleseDetailm.aspx?PRID=2113278",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "RENAMED AND RESTRUCTURED — answers the brief's WOS question. Per a PIB Parliament Question answer dated 20 March 2025, the three WOS programmes (WOS-A research, WOS-B lab-to-land, WOS-C IPR training) were restructured into four new initiatives under WISE-KIRAN after a third-party review. The DST division formerly called KIRAN is now WISE-KIRAN, and the programmes sit under the Vigyan Dhara umbrella. Searching for 'WOS-A' or 'WOS-B' as live schemes will mislead. WISE-SCOPE is the closest successor to the old WOS-B lab-to-land stream and is the component most likely to fit applied agricultural work. I could not load a DST scheme page giving current amounts or an open window, so status is unknown and amounts are omitted rather than recalled."
+    },
+    {
+      "funder": "DST — SEED Division (Science for Equity, Empowerment and Development)",
+      "name": "SCSP Mission सह-SANKALP (S&T for Sustainable Livelihood Systems), plus SEED programmes SYST, TIDE, SUNIL, STW, TSP",
+      "what_it_funds": "Piloting science, technology and innovation based livelihood interventions in selected Aspirational Blocks to build scalable models that strengthen the socio-economic conditions of Scheduled Caste communities, aligned with the SDGs. The wider SEED portfolio funds S&T-based rural livelihood, field demonstration and technology intervention projects.",
+      "eligibility": "Eligible institutions and organisations, including universities, able to deliver field-level STI livelihood interventions. Proposals submitted online via onlinedst.gov.in.",
+      "award_size": "Not published per-project in the material read.",
+      "duration": "Five years for सह-SANKALP (3 years implementation plus 2 years sustainability), structured in six work packages.",
+      "status": "closed",
+      "lines": [
+        "extension-adoption"
+      ],
+      "url": "https://dst.gov.in/callforproposals/call-proposals-cfp-under-scheduled-cast-sub-plan-scsp-mission-%E0%A4%B8%E0%A4%B9-sankalp",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "The सह-SANKALP window ran 6 February to 15 April 2026 (some mirrors say 15 March) and a companion 'STI Hubs for Development of SC Communities' call closed 16 May 2026 — all passed. The DST call-for-proposals index page returned empty content when fetched, so I could not confirm the current list. SEED is the DST division most naturally matched to extension and livelihood work at an agricultural university, but note the SCSP calls are specifically targeted at Scheduled Caste beneficiary communities — a scope constraint, not a general rural-development window. Named SEED contacts: Dr Anita Aggarwal (Scientist F & Head) and Dr Anuradha Pughat (Scientist D)."
+    },
+    {
+      "funder": "DST",
+      "name": "Technology Development and Transfer (TDT) / Innovation, Technology Development and Deployment (ITDD) under Vigyan Dhara",
+      "what_it_funds": "Technology development, translation and deployment programmes.",
+      "eligibility": "Not established in this pass.",
+      "award_size": "Not established.",
+      "duration": "Not established.",
+      "status": "unknown",
+      "lines": [],
+      "url": null,
+      "checked": "2026-12-26",
+      "confidence": "unverified",
+      "note": "COULD NOT VERIFY. The expected DST TDT scheme URL returned HTTP 404 and no official current TDT programme page was located. STRUCTURAL CHANGE that explains this: on 24 August 2024 the Union Cabinet merged DST's three central sector umbrella schemes — (i) S&T Institutional and Human Capacity Building, (ii) Research and Development, and (iii) Innovation, Technology Development and Deployment — into a single unified scheme, 'Vigyan Dhara', with an outlay of Rs 10,579.84 crore for 2021-22 to 2025-26 (the 15th Finance Commission period). TDT sits under the third component rather than existing as a standalone umbrella. The R&D component is to be aligned with ANRF. A further caution: the published Vigyan Dhara outlay period ENDED with FY 2025-26, and I found no confirmation of its outlay for 2026-27 onward. No fields filled from memory."
+    },
+
+    {
+      "funder": "DBT (Department of Biotechnology)",
+      "name": "Biotech-KISAN",
+      "what_it_funds": "Farmer-centric agricultural biotechnology: hubs linking scientists to farmers, technology demonstration and adaptation in agro-climatic zones, aligned with a 'Beej Se Bazaar Tak' (seed to market) vision, including Mahila Kisan Biotech Fellowships for women farmers.",
+      "eligibility": "Public and private research institutions, ICAR institutes and STATE AGRICULTURAL UNIVERSITIES. One proposal per applicant. NGOs may apply with a proven scientific research track record and a tie-up with a research institute. Hubs must partner with at least three institutions/KVKs with agreements in place. Institutions need substantial farmer-outreach infrastructure, a functional laboratory, and prior successful implementation of at least two government-funded projects.",
+      "award_size": "Rs 2–3 crore per project reported for the 2025-26 call; hub-type support reported at Rs 60 lakh per year for an initial 2 years, extendable by 3 years after review.",
+      "duration": "2–3 years (hub component: 2 years extendable to 5).",
+      "status": "closed",
+      "lines": [
+        "extension-adoption",
+        "cultivar",
+        "molecular-methods",
+        "tissue-culture",
+        "plant-stress"
+      ],
+      "url": "https://dbt.gov.in/",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "The 2025-26 call opened 23 February 2026 with a last date of 5 April 2026, extended on the eProMIS portal to 27 April 2026 — now closed. A companion high-value cash crops call closed 5 May 2026. The DBT eProMIS portal (dbtepromis.nic.in) and the dbt.gov.in call page both failed to load from this network with a TLS certificate error, so the live call list could not be checked directly and the amounts above are from secondary reporting. This is one of the clearest DBT fits for a state agricultural university — SAUs are named as eligible applicants. Expect the next cycle around February."
+    },
+    {
+      "funder": "BIRAC (DBT)",
+      "name": "Biotechnology Ignition Grant (BIG)",
+      "what_it_funds": "Early-stage, non-dilutive grant-in-aid to translate an innovative idea into proof of concept, covering ideation through PoC with milestone-based release, across healthcare, agritech and industrial bio-products.",
+      "eligibility": "Biotech start-ups, individual innovators and researchers. Company incorporation must not exceed five years from the call's closing date. Delivered through BIRAC's named BIG Partners (incubators). The grant goes to the start-up or innovator, not to the university as an institution — a university's role is as host/BIG Partner.",
+      "award_size": "Up to Rs 50 lakh as grant-in-aid.",
+      "duration": "18 months.",
+      "status": "closed",
+      "lines": [],
+      "url": "https://birac.nic.in/cfp.php",
+      "checked": "2026-12-26",
+      "confidence": "verified",
+      "note": "BIRAC's own call page was read on 2026-12-26 (page last updated 15 December 2026). There is NO open BIG call. The most recent is the 25th Call, which opened 1 November 2025 and closed 30 November 2025 and now sits under 'Previous Calls'; the 25th call focused on agri-biotech and allied deep-tech. BIG remains a listed programme under 'Ideation to Early Stage', so the scheme continues — only the window is shut. Note this contradicts aggregator pages claiming an open 'BIG Call 29' with a 31 October 2026 deadline; those are unreliable. Terms are from Guidelines Version 9, October 2025. No line tags: scope spans healthcare, agritech and industrial bio."
+    },
+    {
+      "funder": "BIRAC (DBT)",
+      "name": "Small Business Innovation Research Initiative (SBIRI)",
+      "what_it_funds": "Early-stage, high-risk, innovative, pre-proof-of-concept research and late-stage development in small and medium companies, with academic partners permitted.",
+      "eligibility": "Company-led. Applicant must be an Indian company; academic and research institutions participate as collaborating partners rather than as lead applicants.",
+      "award_size": "Not verified in this pass.",
+      "duration": "Not verified.",
+      "status": "open",
+      "lines": [],
+      "url": "https://birac.nic.in/cfp.php",
+      "checked": "2026-12-26",
+      "confidence": "verified",
+      "note": "OPEN. BIRAC's own call page, read 2026-12-26, lists a call opened 15 December 2026 with a deadline of 31 January 2027, 17:30. ELIGIBILITY CAVEAT: SBIRI is company-led, so SKUAST-K can realistically participate only as an academic collaborator to an industry applicant, not as the grantee. Amount and duration were not read from the call document, hence those fields are marked unverified while the open status is verified. BIPP, PACE and SBIRI are consistently issued on identical timelines."
+    },
+    {
+      "funder": "BIRAC (DBT)",
+      "name": "Biotechnology Industry Partnership Programme (BIPP)",
+      "what_it_funds": "Government partnership with industry on a cost-sharing basis for development of novel and high-risk, futuristic technologies with potential for strategic or national impact.",
+      "eligibility": "Company-led, with academic/research institutions as collaborating partners.",
+      "award_size": "Not verified in this pass.",
+      "duration": "Not verified.",
+      "status": "open",
+      "lines": [],
+      "url": "https://birac.nic.in/cfp.php",
+      "checked": "2026-12-26",
+      "confidence": "verified",
+      "note": "OPEN. Verified from BIRAC's own call page on 2026-12-26: call opened 15 December 2026, deadline 31 January 2027, 17:30. BIPP's call history on that page runs from a 1st Call opened 5 December 2008 to the present round, so the scheme is long-running and current. Same company-led eligibility caveat as SBIRI: the university's route is as a partner, not as applicant."
+    },
+    {
+      "funder": "BIRAC (DBT)",
+      "name": "Partnership for Accelerating Clinical Trials / Contract Research (PACE)",
+      "what_it_funds": "Academia–industry partnership support for validating and accelerating technology from proof of concept toward commercialisation.",
+      "eligibility": "Per the call document; academia–industry partnership structure.",
+      "award_size": "Not verified in this pass.",
+      "duration": "Not verified.",
+      "status": "open",
+      "lines": [],
+      "url": "https://birac.nic.in/cfp.php",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "OPEN status verified from BIRAC's own call page on 2026-12-26 (opened 15 December 2026, deadline 31 January 2027, 17:30). The expansion of the PACE acronym and the programme's precise scope were NOT read from an official page in this pass — treat the 'what it funds' line as approximate. PACE is generally the most academia-accessible of the three simultaneous BIRAC calls, so it is worth reading the call document directly."
+    },
+    {
+      "funder": "BIRAC (DBT)",
+      "name": "BioNEST (Bio-incubators Nurturing Entrepreneurship for Scaling Technologies)",
+      "what_it_funds": "Establishment and strengthening of bio-incubators at host institutions to support biotech start-ups.",
+      "eligibility": "Host institutions including universities; per the national call document, which was not read in this pass.",
+      "award_size": "Not verified.",
+      "duration": "Not verified.",
+      "status": "open",
+      "lines": [],
+      "url": "https://birac.nic.in/cfp.php",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "OPEN but closing imminently: BIRAC's call page, read 2026-12-26, shows a national call under the BioNEST scheme opened 1 December 2026 with a deadline of 31 December 2026, 17:00 — five days from the check date. Of the four open BIRAC calls this is the one where an agricultural university is the natural lead applicant (institution-hosted incubator), so it is the highest-priority BIRAC item despite the thin detail. Call document not read; amount, duration and detailed eligibility unverified."
+    },
+    {
+      "funder": "DBT",
+      "name": "Himalayan Bio-resource Mission",
+      "what_it_funds": "Bioresource-based development with emphasis on crop productivity, high-value species, climate-resilient varieties and bioresource-based industries.",
+      "eligibility": "EXCLUDES J&K in practice: at least one North Eastern Region institution is mandatory and the main PI must be from an NER institution; in multi-institutional projects with non-NER partners, more than 50% of the budget must go to NER institutes. Investigators with five or more ongoing DBT projects are ineligible; private profit-making industries, start-ups and agencies cannot apply.",
+      "award_size": "Not verified.",
+      "duration": "Three years initially.",
+      "status": "closed",
+      "lines": [
+        "cultivar",
+        "plant-stress",
+        "climate",
+        "medicinal-plants"
+      ],
+      "url": "https://dbt.gov.in/",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "Included specifically as a SCHEME THAT EXCLUDES SKUAST-K despite its Himalayan framing. Despite the name, 'Himalayan' here means the North Eastern Region, and the PI must be from an NER institution — so a J&K institution cannot lead and can at most be a minority-budget partner. Proposals closed 19 January 2026. DBT pages could not be loaded directly (TLS certificate error from this network), so detail is from secondary reporting of the call."
+    },
+
+    {
+      "funder": "MoFPI (Ministry of Food Processing Industries)",
+      "name": "PM Formalisation of Micro Food Processing Enterprises (PMFME)",
+      "what_it_funds": "Credit-linked capital subsidy to micro food processing units, plus 35% of eligible project cost up to Rs 3 crore per unit for common processing lines, value chain facilities and INCUBATION CENTRES for FPOs, farmer producer companies, cooperatives, SHGs and their federations, and government agencies.",
+      "eligibility": "Individual micro-enterprises (35% subsidy up to Rs 10 lakh), and for the common-infrastructure/incubation component, FPOs, FPCs, cooperatives, SHGs, their federations and government agencies — which is the route by which a state agricultural university can host an incubation centre.",
+      "award_size": "Individual units: 35% of eligible project cost up to Rs 10 lakh. Common infrastructure / incubation centres: 35% of eligible project cost up to Rs 3 crore per unit.",
+      "duration": "Scheme period 2020-21 to 2024-25, extended to 30 September 2026.",
+      "status": "closed",
+      "lines": [
+        "processing",
+        "postharvest",
+        "food-quality"
+      ],
+      "url": "https://pmfme.mofpi.gov.in/",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "LAPSED AND NOT YET RENEWED. The extended term ended 30 September 2026. As of the latest reporting I could find (November 2026), no further extension, no Cabinet approval for a new period and no formally notified successor had been published on PIB or the PMFME portal, and status guides advise treating new applications as closed. In May 2026 MoFPI's Joint Secretary said a proposal to continue it for five more years with revised guidelines — including a higher credit-linked capital subsidy ceiling — was being moved, and reporting in September 2026 placed PMFME among roughly a dozen flagship schemes being readied for Cabinet approval through 2030-31, with Rs 1,700 crore provided in the 2026-27 Union Budget. So renewal looks likely but is not notified. 80 incubation centres approved to date, 31 commissioned. I did not load the MoFPI portal itself, hence partial."
+    },
+    {
+      "funder": "MoFPI",
+      "name": "Pradhan Mantri Kisan SAMPADA Yojana (PMKSY)",
+      "what_it_funds": "Currently two components: Integrated Cold Chain & Value Addition Infrastructure (ICC&VAI) and Infrastructure for Agro-processing Clusters (APC). Grants-in-aid are provided on a reimbursement basis for food processing, preservation, testing and analysis infrastructure AND for carrying out research and development activities in food processing and allied sectors.",
+      "eligibility": "Public and private companies, firms, LLPs, cooperatives, FPOs/FPCs and SHGs. Demand-driven via Expression of Interest; funds are not allocated state-wise.",
+      "award_size": "Component-specific; FY 2024-25 scheme allocation was Rs 630 crore. Per-project grant ceilings were not read from an official page in this pass.",
+      "duration": "Continuation approved with Rs 4,600 crore until 31 March 2026, coterminous with the 15th Finance Commission cycle (2021-22 to 2025-26).",
+      "status": "unknown",
+      "lines": [
+        "processing",
+        "postharvest",
+        "food-quality"
+      ],
+      "url": "https://www.mofpi.gov.in/schemes/pmksy",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "Two cautions. First, SCOPE SHRANK: a MoFPI/PIB release dated 13 February 2026 states only ICC&VAI and APC remain as component schemes — the original seven components (Mega Food Parks, Backward & Forward Linkages, Food Processing & Preservation Capacities, Food Safety and Quality Assurance Infrastructure, Human Resources and Institutions) were discontinued on renaming. Second, the approved continuation ran only to 31 March 2026 and I found no notification of a further period, so status is unknown rather than open. The R&D element is explicitly confirmed in that release, which is what makes this relevant to a university at all. Do not confuse with Pradhan Mantri Krishi Sinchai Yojana, which shares the acronym."
+    },
+
+    {
+      "funder": "MoA&FW (Department of Agriculture and Farmers Welfare)",
+      "name": "PM-RKVY — Innovation and Agri-Entrepreneurship Programme (formerly RKVY-RAFTAAR), including R-ABI agri-business incubators",
+      "what_it_funds": "Agri-startup incubation: pre-seed and seed-stage grant-in-aid to agri-startups through recognised R-ABIs, plus recurring and capital grants to the incubator institutions (Knowledge Partners and R-ABIs) that host them.",
+      "eligibility": "Startup side: DPIIT-recognised entities incubated at an R-ABI for at least two months, registered legal entities in India, working in agriculture and allied sectors, not a subsidiary of a foreign company, and not already receiving grants from other sources. Incubator side: proposals are invited from eligible PUBLICLY FUNDED existing or new agribusiness incubators by the RKVY nodal division in DA&FW via advertisement — this is the route by which SKUAST-K would host an R-ABI.",
+      "award_size": "Startups: up to Rs 5 lakh pre-seed/idea stage and up to Rs 25 lakh seed stage as grant-in-aid (not equity), maximum 20 startups per R-ABI. Incubator grants released in four equal 25% instalments. Centre:State cost share 60:40.",
+      "duration": "Cohort-based incubation; programme runs under PM-RKVY with a 2026-27 budget of about Rs 8,550 crore.",
+      "status": "rolling",
+      "lines": [
+        "processing",
+        "postharvest",
+        "extension-adoption",
+        "farm-machinery"
+      ],
+      "url": "https://www.agristartup.gov.in/",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "RENAMED: RKVY-RAFTAAR is now PM-RKVY following the Cabinet's merger of centrally sponsored agriculture schemes into two umbrellas, PM-RKVY and Krishonnati Yojana. The agri-entrepreneurship component continues and the agristartup.gov.in portal lists FY 2026-27 with incubator calls in November 2026. Status is 'rolling' because individual R-ABI cohorts open continuously on their own windows — note SKUAST-JAMMU ran a 13th cohort closing 15 December 2026, which indicates the SKUAST system is already inside this network. About 30% of RKVY's annual outlay is earmarked for national priorities including this programme; there are 7 Knowledge Partner Centres of Excellence and 24 R-ABI centres. I could not load the official portal directly (the URL I tried did not resolve), so the URL given is the canonical portal address from secondary sources and detail is partial."
+    },
+    {
+      "funder": "MoA&FW",
+      "name": "Mission for Integrated Development of Horticulture (MIDH)",
+      "what_it_funds": "Holistic growth of horticulture: fruits, vegetables, root and tuber crops, mushrooms, spices, flowers, medicinal and aromatic plants, coconut, cashew, cocoa and bamboo. Covers planting material, area expansion, protected cultivation, post-harvest management infrastructure, and pollination support through beekeeping.",
+      "eligibility": "Centrally sponsored scheme implemented through STATE horticulture departments under State Horticulture Missions, with annual action plans forming part of the Krishonnati Yojana annual plan. Farmers and entities apply to the state department; agricultural universities participate chiefly as technical partners and in planting-material production, not as direct grantees of a competitive research call.",
+      "award_size": "GoI share 60% of outlay for most states, 90% for North Eastern and Himalayan States (which includes J&K). Post-harvest management infrastructure: 35% of project cost in general areas, 50% in hilly and scheduled areas. Beekeeping: 40% of the cost of a farmer's own bee boxes, up to 50 colonies per beneficiary.",
+      "duration": "Continuing centrally sponsored scheme, now under the Krishonnati Yojana umbrella.",
+      "status": "rolling",
+      "lines": [
+        "orchard-mgmt",
+        "protected-cultivation",
+        "postharvest",
+        "medicinal-plants",
+        "mushroom",
+        "apiculture",
+        "walnut-nuts",
+        "rootstock"
+      ],
+      "url": "https://midh.gov.in/",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "Active and continuing. Four new components were added — hydroponics, aquaponics, vertical farming and precision agriculture. Sub-schemes: NHM (all states/UTs), HMNEH (NE and Himalayan regions — the relevant one for J&K, at 90% central share), National Bamboo Mission and Coconut Development Board. The Horticulture Cluster Development Programme is implemented under MIDH. Status 'rolling' reflects annual state action plans rather than a dated national call. Detail is from MIDH operational guidelines 2025-26 as republished by a state horticulture department and from policy summaries; I did not load midh.gov.in itself in this pass. Note this is a subsidy/development scheme, not a research grant — the research lines tagged are the crop domains it covers, which matter for SKUAST-K mainly as a demonstration and technical-partner route."
+    },
+    {
+      "funder": "MoA&FW — National Bee Board",
+      "name": "National Beekeeping and Honey Mission (NBHM)",
+      "what_it_funds": "Development of scientific beekeeping and the honey value chain: infrastructure, training, seminars and exposure visits, and project-based support for beekeeping and honey enterprises.",
+      "eligibility": "Individual beekeepers, SHGs, FIGs, cooperatives, FPOs/FPCs, societies, firms and companies in beekeeping and honey work. For infrastructure, the applicant must be registered with the National Bee Board (more than three years' membership, two years in NE and Himalayan states, with public bodies exempt from the membership rule), with beekeepers registered on Madhukranti and the organisation on NITI Aayog's Darpan portal. PUBLIC BODIES ARE EXEMPT from the membership rule, which is the opening for a state agricultural university. Implementing agencies submit projects directly to the National Bee Board; the process is offline and project-based (except training, seminars and exposure visits).",
+      "award_size": "50% assistance to individuals and firms, 75% to groups, SHGs and FPOs, and 90% in North Eastern and Himalayan states (which includes J&K).",
+      "duration": "Project-based; not established.",
+      "status": "unknown",
+      "lines": [
+        "apiculture"
+      ],
+      "url": "https://nbb.gov.in/",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "The nbb.gov.in homepage returned only the string 'NBB' when fetched, so nothing could be verified from the funder's own site. Detail above is from secondary summaries of the NBHM guidelines. Two cautions from that reading: (a) many online pages conflate NBHM with KVIC's separate Honey Mission and quote KVIC eligibility rules (age 18–55, SC/ST category, fewer than 10 existing colonies) that do NOT apply to NBHM; (b) MIDH's separate 'pollination support through beekeeping' component is a different window with a different subsidy rate. No application deadline was found, hence status unknown. The 90% rate for Himalayan states makes this unusually favourable for J&K."
+    },
+    {
+      "funder": "MoA&FW",
+      "name": "ATMA — Support to State Extension Programmes for Extension Reforms, under the Sub-Mission on Agricultural Extension (SMAE)",
+      "what_it_funds": "District-level agricultural extension reform: farmer training, demonstrations, exposure visits, farm schools, Block Technology Teams and Farmer Advisory Committees, and KVK convergence.",
+      "eligibility": "Centrally sponsored scheme routed through state agriculture departments to district ATMAs. A state agricultural university participates through KVK convergence and as a technical resource, not as a direct grantee of a competitive call.",
+      "award_size": "Centre:State pattern reported as 60:40 for most states, 90:10 for NE and Himalayan states (J&K), and 100% for UTs — sources conflict, with some still citing the older 90:10 pattern generally.",
+      "duration": "Continuing since 2005-06; funded through SMAE under Krishonnati Yojana from 1 October 2024.",
+      "status": "rolling",
+      "lines": [
+        "extension-adoption"
+      ],
+      "url": "https://agricoop.gov.in/",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "Active. FUNDING ROUTE CHANGED: from 1 October 2024 ATMA is funded through the Sub-Mission on Agricultural Extension (SMAE) under the Krishonnati Yojana umbrella; the district architecture is intact and only the funding route moved. Revised guidelines were issued in 2025. Implemented in over 690 districts across 28 states and 5 UTs. Evidence of continued FY 2026-27 operation includes state-level ATMA staffing and farmer-award activity. I found no cabinet-approved outlay or formal extension notification beyond 2026 and did not load an official MoA&FW ATMA page, so the URL given is the ministry root rather than a scheme page and confidence is partial. Note: J&K's own HADP largely occupies the extension-funding space in this UT."
+    },
+
+    {
+      "funder": "NABARD",
+      "name": "Rural Innovation Fund (RIF) / financial assistance for Promoting Innovations in Agriculture and Allied Sectors",
+      "what_it_funds": "Innovative, risk-friendly, unconventional experiments with potential to promote rural livelihoods and employment. Preferred sectors named in NABARD's own proposal document include dryland and rainfed farming, innovative rainwater harvesting, rural energy from biomass and agri-waste, and techniques for adding value to crop residues and non-crop biomass.",
+      "eligibility": "NABARD's proposal format for innovation in agriculture and allied sectors lists eligible institutions explicitly including research institutions, STATE AGRICULTURAL UNIVERSITIES and KVKs, alongside management institutes, NGOs/CBOs, corporate trusts and foundations, private firms in agri-rural development and registered producer organisations. NOT eligible: business-as-usual proposals, interventions already adopted by farmers in the project area, BASIC RESEARCH, long-gestation projects, and routine skill development or training.",
+      "award_size": "NABARD assistance limited to a maximum of 90% of project outlay, as grant. Secondary sources put per-project size in the range of Rs 5–50 lakh; this was not confirmed against the official document.",
+      "duration": "Normally 2–3 years for smaller projects.",
+      "status": "rolling",
+      "lines": [
+        "waste-valorisation",
+        "irrigation",
+        "soil-fertility",
+        "farm-machinery",
+        "extension-adoption"
+      ],
+      "url": "https://www.nabard.org/auth/writereaddata/file/Proposal%20seeking%20financial%20assistance%20for%20Innovation%20in%20Agriculture%20and%20Allied%20Sectors.pdf",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "Status 'rolling' because NABARD does not run dated national calls for this window — proposals are submitted to the NABARD REGIONAL OFFICE (for SKUAST-K, the J&K Regional Office) in the prescribed format at any time, and are sanctioned there. The official NABARD PDF is the right document and the URL above is NABARD's own, but the fetch timed out with no response after 30 seconds, so the eligibility and 90% figures come from search-result extracts of that document rather than from my own reading of it. The explicit exclusion of BASIC RESEARCH is the key constraint: this funds applied field innovation, not laboratory science. Per-project ceiling needs confirmation from the regional office."
+    },
+    {
+      "funder": "NABARD",
+      "name": "Rural Infrastructure Development Fund (RIDF)",
+      "what_it_funds": "Concessional loans to state governments for rural infrastructure, including irrigation, rural roads and bridges, and social and agriculture-related infrastructure.",
+      "eligibility": "STATE GOVERNMENTS and state-owned corporations are the borrowers. A university is not a direct applicant; it can be a beneficiary of state-executed works.",
+      "award_size": "Allocated annually to states as loan tranches, not as grants to institutions.",
+      "duration": "Loan tenor per sanction.",
+      "status": "unknown",
+      "lines": [
+        "irrigation"
+      ],
+      "url": "https://www.nabard.org/",
+      "checked": "2026-12-26",
+      "confidence": "unverified",
+      "note": "Included because the brief named it, but I did not verify it against NABARD's own pages in this pass. RIDF is a state-government lending window, NOT a research or institutional grant programme, so it is almost certainly the wrong instrument for a research-funding map — SKUAST-K cannot apply to it directly. Fields above reflect the general structure of the fund and should not be relied on without checking nabard.org."
+    },
+    {
+      "funder": "NABARD",
+      "name": "FPO promotion schemes (Producers Organisation Development Fund and related)",
+      "what_it_funds": "Promotion, incubation and capacity building of Farmer Producer Organisations, including grant support to Producer Organisation Promoting Institutions.",
+      "eligibility": "Producer Organisation Promoting Institutions (POPIs) and FPOs. An agricultural university can in principle act as a POPI/resource institution.",
+      "award_size": "Not verified.",
+      "duration": "Not verified.",
+      "status": "unknown",
+      "lines": [
+        "extension-adoption"
+      ],
+      "url": null,
+      "checked": "2026-12-26",
+      "confidence": "unverified",
+      "note": "COULD NOT VERIFY. I did not locate an official NABARD scheme page for the current FPO promotion window within this pass, and I will not supply a guessed URL. Note that FPO formation and strengthening in J&K is in any case being delivered through JKCIP (45 new FPOs plus 56 existing ones strengthened), with SKUAST already presenting FPO work to the IFAD supervision mission — so JKCIP is the live route locally and should be checked before NABARD's national window."
+    },
+
+    {
+      "funder": "Ministry of AYUSH — National Medicinal Plants Board (NMPB)",
+      "name": "Central Sector Scheme on Conservation, Development and Sustainable Management of Medicinal Plants (component calls: Herbal Garden/Poshan Vatika, Medicinal Plants Business Centres)",
+      "what_it_funds": "Component-based project assistance for medicinal plants: herbal gardens and Poshan Vatika (nutri-gardens), and Medicinal Plants Business Centres covering post-harvest infrastructure, market linkages and value addition.",
+      "eligibility": "Project-based assistance to both government and private organisations; eligible organisations receive 100% financial assistance for the herbal garden component. NGOs require State Medicinal Plants Board recommendation. Submission via the AYUSH NGO/grant portals (ngo.ayush.gov.in, anudan.ayush.gov.in).",
+      "award_size": "Poshan Vatika: Rs 7,00,000 per project. Medicinal Plants Business Centres: up to Rs 5 crore per centre. Proposed new components for 2026-31 include 'One District One Herb' with district nursery support (Rs 20 lakh set-up, Rs 2 lakh per year upkeep) and 75% of project cost up to Rs 25 lakh for start-ups, SHGs and NGOs.",
+      "duration": "Poshan Vatika: 3 years.",
+      "status": "unknown",
+      "lines": [
+        "medicinal-plants"
+      ],
+      "url": "https://nmpb.ayush.gov.in/",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "NMPB funds through component-specific calls, not a standing research grant — I found no distinct NMPB research scheme. Known 2026 windows, all now passed: Poshan Vatika in Eklavya Model Residential Schools (closed 20 January 2026), Medicinal Plants Business Centres (closed 31 January 2026), plus later Poshan Vatika rounds dated 12 June 2026 and a 3rd phase dated 14 September 2026, each with a three-week window from publication. A Medicinal Plant Cultivation Component with a Rs 300 crore five-year outlay covering 242 species was noted as seeking in-principle approval. Because calls recur every few months, status is unknown rather than closed — the portal should be rechecked. I read NMPB and AYUSH PDFs via search extracts, not the NMPB site directly."
+    },
+    {
+      "funder": "MoEFCC (Ministry of Environment, Forest and Climate Change), implemented via GBPNIHE",
+      "name": "National Mission on Himalayan Studies (NMHS) — Demand-Driven Action Research Projects",
+      "what_it_funds": "Demand-driven action research to preserve and enhance the ecological, natural, cultural and socio-economic assets of the Indian Himalayan Region, within six Broad Thematic Areas with identified thrust areas, and with gender equality and climate change as mandatory cross-cutting themes.",
+      "eligibility": "Professionals at reputable institutions, universities or organisations with adequate resources and a proven track record in demand-driven action R&D. Jammu & Kashmir is within the Indian Himalayan Region, so SKUAST-K is in scope.",
+      "award_size": "Not established from the material read.",
+      "duration": "Not established.",
+      "status": "closed",
+      "lines": [
+        "climate",
+        "forest-agroforest",
+        "medicinal-plants",
+        "soil-fertility"
+      ],
+      "url": "https://nmhs.org.in/PDF/Advertisement/Project_Call/Advertisement_1st_Call_2026-27_NMHS_Project%20Grant_15.07.2026.pdf",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "The 1st Call for Demand-Driven Action Research Projects 2026-27 was released around 16 July 2026 with online proposals due 31 August 2026, 17:30; GBPNIHE's archived spotlight shows a later last date of 15 September 2026, suggesting an extension. Either way the window has closed and 2026-27 proposals are in evaluation on the NMHS submission portal. Next cycle expected around mid-2027. The advertisement URL is NMHS's own; I read it via search extracts rather than loading the PDF, and award size and duration were not captured, hence partial. This is one of the better-matched national programmes for SKUAST-K's region-specific work."
+    },
+    {
+      "funder": "MoES (Ministry of Earth Sciences)",
+      "name": "PRITHVI umbrella — including the India–EU Co-Funded Call under Horizon Europe 2026–2027",
+      "what_it_funds": "Research in weather and climate, oceans, polar regions, seismology and geosciences. The current India–EU co-funded call covers two Horizon Europe topics on climate change and polar research, aligned with Mission Mausam, the PRITHVI VIGYAN scheme and the Deep Ocean Mission.",
+      "eligibility": "Eligible Indian research entities. MoES provides grant-in-aid at 100% of approved costs to eligible Indian participants in the India–EU call.",
+      "award_size": "100% of approved costs for Indian participants in the co-funded call; no per-project ceiling captured.",
+      "duration": "Per the Horizon Europe topic.",
+      "status": "open",
+      "lines": [
+        "climate"
+      ],
+      "url": "https://www.moes.gov.in/static/uploads/2026/04/f1d652381229f1518be873434fecc74f.pdf",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "OPEN: the India–EU co-funded call under Horizon Europe WP 2026-2027 opened 17 November 2026 with a last date reported as 4 March 2027. Relevance to SKUAST-K is narrow — one of the two topics is multidisciplinary research on the Antarctic cryosphere and Southern Ocean, which is outside an agricultural university's scope; climate is the only defensible line tag. Also note the brief's 'RDESS' could not be located as a current MoES scheme name; MoES's university-facing funding now runs under the PRITHVI umbrella. Other 2026 MoES windows (Indo-Swiss mountain-hazards call, 8 April 2026; ANRF-ICMR-MoES Drone Mission, 26 May 2026) have closed. The URL is MoES's own call document, read via search extracts."
+    },
+    {
+      "funder": "ICMR (Indian Council of Medical Research)",
+      "name": "Extramural Grants 2027 — Small/ANVESHAN, Intermediate/NISCHAYAK ANVESHAN, and Follow-on variants",
+      "what_it_funds": "Investigator-initiated health research. Four parallel streams: Small (ANVESHAN) grants, Intermediate (NISCHAYAK ANVESHAN) grants, and Follow-on versions of each for PIs taking demonstrated outcomes from previous ICMR grants toward translation.",
+      "eligibility": "PI must be in regular employment at an Indian medical institute, research institute, university, college or recognised R&D laboratory. Contractual/temporary faculty may apply as PI provided one Co-PI is a regular employee; at least one Co-PI from the PI's own institution is mandatory. PI must not have more than five ongoing ICMR projects or more than Rs 25 crore in ongoing ICMR grants. ICMR scientists and institutes cannot apply. The PI draws no salary from the grant.",
+      "award_size": "Small/ANVESHAN: Rs 10 lakh to under Rs 2 crore. Intermediate/NISCHAYAK ANVESHAN: Rs 2 crore to under Rs 8 crore. Follow-on Intermediate considers a maximum of 50 proposals; Follow-on Small a maximum of 100.",
+      "duration": "Small: up to three years, with an additional six months possible for preparatory activities at no extra cost. Intermediate: up to four years.",
+      "status": "open",
+      "lines": [
+        "human-health",
+        "animal-health",
+        "molecular-methods"
+      ],
+      "url": "https://www.icmr.gov.in/call-for-proposals",
+      "checked": "2026-12-26",
+      "confidence": "verified",
+      "note": "OPEN — the single clearest live opportunity found in this survey. ICMR's own call-for-proposals page was read on 2026-12-26 (page last updated 17 December 2026) and shows all four 2027 extramural streams with a deadline of 20 January 2027, 17:00 IST, applied via the ICMR ePMS portal. Also open on that page: an EoI for transfer of a phytopharmaceutical technology from Trigonella foenum-graecum (fenugreek) seeds for pre-diabetes, closing 10 January 2027, and an Intramural Centre for Collaborative Research EoI closing 31 December 2026. The 'ad-hoc project' format named in the brief has been REPLACED by these tiered named categories. Relevance caveat for SKUAST-K: ICMR funds health research, so the fit is One Health, zoonoses and food-safety-adjacent work rather than crop science; animal-health is tagged only on that basis."
+    },
+    {
+      "funder": "PPV&FRA (Protection of Plant Varieties and Farmers' Rights Authority), MoA&FW",
+      "name": "Plant Genome Saviour Community Award, Farmer Reward and Farmer Recognition",
+      "what_it_funds": "Recognition and cash awards for conservation of plant genetic resources by farming communities and individual farmers, paid from the Gene Fund established under the PPV&FR Act, 2001.",
+      "eligibility": "Farming communities, self-help groups and individual farmers engaged in conservation of plant genetic resources. These are AWARDS to conservers, not research grants to institutions — a university's role is to identify and nominate/support applicants, not to receive the award.",
+      "award_size": "Community Award: Rs 10 lakh plus citation and memento, up to five per year. Farmer Reward: Rs 1.5 lakh. Farmer Recognition: Rs 1 lakh.",
+      "duration": "One-time award.",
+      "status": "unknown",
+      "lines": [
+        "cultivar"
+      ],
+      "url": "https://plantauthority.gov.in/plant-genome-saviour-farmer-rewards",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "Established under Rule 70(2)(a) of the PPV&FR Rules, 2003. Awards for 2026 were presented at PPV&FRA's 22nd Foundation Day on 12 November 2026; notably one Community Award went to Hattee Kisan Sangh associated with a Himachal Pradesh agricultural university, showing SAU involvement as a facilitator is an established pattern. Applications for the 2025-26 Community Award, Farmer Reward and Recognition are invited with submission due three months from a newspaper advertisement date, which I could not date, hence status unknown. I did not find any separate PPV&FRA research funding scheme. Detail read via search extracts of PPV&FRA pages, not by loading them."
+    },
+    {
+      "funder": "CSIR (Council of Scientific and Industrial Research) — Human Resource Development Group",
+      "name": "Extramural Research (EMR-II) scheme, including the ASPIRE special call for women scientists, and the CSIR Emeritus Scientist Scheme",
+      "what_it_funds": "Research grants to faculty at Indian universities and institutions in CSIR's areas of interest; the Emeritus Scientist Scheme supports superannuated scientists.",
+      "eligibility": "Regular faculty at Indian universities, colleges and recognised R&D institutions; ASPIRE is restricted to women scientists.",
+      "award_size": "Not verified in this pass.",
+      "duration": "Not verified.",
+      "status": "unknown",
+      "lines": [],
+      "url": "https://csirhrdg.res.in/Home/Index/1",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "IMPORTANT STATUS CAVEAT: general EMR-II new-proposal submission has been SUSPENDED since a CSIR-HRDG notice of May 2022, which cited a large backlog of 2020-21 and 2021-22 Covid-period applications and said 'the submission of new proposals for a research grant is suspended temporarily with immediate effect. A new call for proposals will be announced subsequently.' I found no evidence that general EMR-II calls have resumed as of December 2026. The EMR umbrella nonetheless remains active through targeted/special calls, notably ASPIRE for women scientists; the Pool Scheme (Senior Research Associateship) is also suspended. The CSIR Emeritus Scientist Scheme is running, with a cut-off of 30 September 2026 for FY 2027 consideration. CSIR's extramural footprint is small relative to DST/ICMR/DBT. I did not load the CSIR-HRDG page directly, so status is unknown rather than closed."
+    },
+
+    {
+      "funder": "Government of Jammu & Kashmir (Agriculture Production Department), Mission Directorate HADP/JKCIP",
+      "name": "Holistic Agriculture Development Programme (HADP)",
+      "what_it_funds": "J&K's flagship agriculture transformation programme: 29 projects (27 implemented at SKUAST-Kashmir) across seed and seed multiplication chains, pesticide reduction and IPM/natural farming, infrastructure and facility creation, R&D outputs, and human resource development, pivoted on 'economy, equity and ecology'.",
+      "eligibility": "NOT AN OPEN CALL. Projects were pre-allocated to implementing institutions — chiefly SKUAST-Kashmir, SKUAST-Jammu and the state Directorates of Agriculture, Horticulture, Sheep Husbandry and Animal Husbandry. SKUAST-K's HADP portal exposes only an 'Investigator PI Login', i.e. the system is for reporting by already-designated PIs, not for applications.",
+      "award_size": "Overall programme outlay approximately Rs 5,013 crore; SKUAST-Kashmir's portal reports about Rs 2,844 crore of total project budget across its 27 projects. Project 18, 'Minimizing Pesticide Use in Agriculture (Pilot)', led jointly by SKUAST-Kashmir and SKUAST-Jammu, is Rs 27 crore.",
+      "duration": "Five years, FY 2022-23 to FY 2026-27.",
+      "status": "closed",
+      "lines": [
+        "cultivar",
+        "biopesticide",
+        "disease-mgmt",
+        "insect-pest",
+        "orchard-mgmt",
+        "protected-cultivation",
+        "extension-adoption",
+        "postharvest",
+        "sheep-goat",
+        "dairy-cattle"
+      ],
+      "url": "https://skuastkashmir.in/hadp/",
+      "checked": "2026-12-26",
+      "confidence": "verified",
+      "note": "SKUAST-K's own HADP portal was read on 2026-12-26. Status is 'closed' in the specific sense that there is NO open call, grant window or submission deadline — the project slate is fixed and SKUAST-K is already inside it. This is the largest single pool of money the university touches, but it is an implementation mandate, not a fundable opportunity. Note the programme period ends FY 2026-27, i.e. within months, and reported expenditure (about Rs 3 crore on the portal's own figure) is very low against the sanctioned Rs 2,844 crore, which may indicate a portal data issue rather than real underspend. The portal is internally inconsistent on project count (27 in navigation, 29 in the dashboard). HADP is purely state-funded with no central component, and often stacks 30-50% on top of NHB/MIDH subsidies. Nodal Officer HADP/JKCIP: Prof. Haroon R. Naik, Directorate of Research, SKUAST-K, Shalimar."
+    },
+    {
+      "funder": "IFAD and Government of Jammu & Kashmir",
+      "name": "Competitiveness Improvement of Agriculture and Allied Sectors Project in J&K (JKCIP)",
+      "what_it_funds": "Four components: (A) climate-smart and market-led production; (B) agribusiness ecosystem development; (C) support to vulnerable communities; (D) project management, M&E, knowledge management and policy support. Covers high-value niche commodities through production, value addition and marketing, FPO formation, incubation and start-ups, Centres of Excellence, saffron, protected cultivation, youth clubs, and goat/sheep and equine breed improvement.",
+      "eligibility": "NOT AN OPEN CALL. Implementation is assigned: the Directorates of Agriculture and Horticulture (Jammu and Kashmir) and SKUAST-Jammu/SKUAST-Kashmir are named major parties, with Sheep Husbandry, Animal Husbandry and IIM Jammu in limited roles. SKUAST-K is already a designated implementing partner.",
+      "award_size": "Total project cost USD 217.18 million, of which IFAD financing is USD 100 million (approximately Rs 1,800 crore as reported locally). IFAD Loan No. 2000005021.",
+      "duration": "2024 to 2031; financing agreement signed 18 June 2024, completion 30 June 2031.",
+      "status": "closed",
+      "lines": [
+        "climate",
+        "protected-cultivation",
+        "sheep-goat",
+        "postharvest",
+        "processing",
+        "extension-adoption",
+        "orchard-mgmt",
+        "cultivar"
+      ],
+      "url": "https://www.ifad.org/en/w/projects/2000003933",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "Active and the main external-finance vehicle in J&K agriculture, but status 'closed' in the sense that there is no competitive call to apply to — SKUAST-K's participation is already mandated. Targets: 300,000 households (159,000 men, 141,000 women, including 90,000 youth and 30,000 from SC/ST), 45 new FPOs and 56 existing ones strengthened, 800 goat/sheep units. An IFAD supervision mission concluded in December 2026, at which SKUAST presented on FPOs, incubation, start-ups and Centres of Excellence; a baseline study was presented 19 December 2026. One state tender document refers to a 'Component 2 — Rural Livelihoods and Financial Inclusion' which does not match IFAD's official component naming, so component numbering in local documents should be treated with care. Detail is from IFAD project documents and the project factsheet read via search extracts."
+    },
+    {
+      "funder": "J&K Science Technology & Innovation Council (JKST&IC), Department of Science & Technology, Government of J&K",
+      "name": "Sponsored Research and Extension Programme (SREP)",
+      "what_it_funds": "Sponsored research, scientific studies and surveys at R&D and technical institutes in the UT, including collaborative interdisciplinary proposals on high-impact problems, technology development and policy/systems issues. Also runs Support for Innovation & Patent Filing and a Science Talent Promotion Scholarship.",
+      "eligibility": "Faculty and scientists in basic science or engineering at R&D centres and technical institutes within J&K, with relevant field experience as PI. SKUAST-Kashmir is an established grantee.",
+      "award_size": "2020 call parameters: sponsored research projects in any branch of S&T capped at Rs 10 lakh over two years, and short-term J&K-specific surveys/studies capped at Rs 3 lakh over one year. Secondary reporting on the 2025-26 call suggests up to about Rs 30 lakh. An actual 2025-26 sanction letter dated 2 December 2025 records Rs 12.00 lakh for a two-year grant.",
+      "duration": "Two years for research projects; one year for short-term studies.",
+      "status": "unknown",
+      "lines": [],
+      "url": "https://jansugam.jk.gov.in/",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "Smallest grants in this map but the lowest-barrier and most locally specific. JKST&IC has supported 123 short- and mid-term R&D projects at J&K universities including SKUAST-Jammu and SKUAST-Kashmir, with total expenditure of about Rs 5.50 crore — so typical awards are Rs 6–12 lakh. The SREP 2025-26 call was issued and sanctions were made in December 2025; no 2026-27 call was confirmed, hence status unknown. Applications are made through an online service on the J&K government's Jansugam portal. The departmental site jkdst.jk.gov.in did not resolve from this network, so I could not read official scheme pages and the amounts above span three sources that disagree — the Rs 10 lakh / Rs 3 lakh figures are from a 2020 call and may be superseded."
+    },
+
+    {
+      "funder": "DBT and Wellcome Trust (DBT/Wellcome Trust India Alliance)",
+      "name": "India Alliance Phase III — Biomedical Research Career Programme (Early Career, Intermediate and Senior Fellowships, Collaborative Grants, Research Management Programme)",
+      "what_it_funds": "Biomedical research fellowships and collaborative grants across basic, clinical and public health research.",
+      "eligibility": "Researchers at Indian host institutions; fellowship-level specific. Biomedical scope.",
+      "award_size": "Reported for 2026 calls: Early Career Fellowships up to Rs 3.6 crore over 5 years; Intermediate Fellowships up to Rs 4.5 crore over 5 years; Senior Fellowships and Collaborative Grants also offered. These figures are from aggregators and are NOT verified.",
+      "duration": "Five years for Early Career and Intermediate Fellowships.",
+      "status": "unknown",
+      "lines": [
+        "human-health",
+        "molecular-methods"
+      ],
+      "url": "https://www.indiaalliance.org/",
+      "checked": "2026-12-26",
+      "confidence": "unverified",
+      "note": "ANSWERS THE BRIEF'S QUESTION: India Alliance has NOT closed — it changed PHASE, not form. Phase III of the Biomedical Research Career Programme was launched as a joint DBT-Wellcome initiative of about Rs 1,500 crore (DBT Rs 1,000 crore, Wellcome Rs 500 crore), with new fellowships and grants to be awarded over 2025-26 to 2030-31 and funding continuing through their full terms afterwards. It began as an equal GBP 160 million Wellcome-DBT partnership. HOWEVER: indiaalliance.org reset the connection when I tried to load it, so nothing here is verified from the funder's own site and the award figures come from low-quality aggregators. Relevance to SKUAST-K is limited and indirect — the scope is biomedical, so only One Health, zoonoses and animal-disease work would plausibly fit."
+    },
+    {
+      "funder": "UK Government (DSIT/DBT, formerly BEIS) with Indian partners, delivered partly via British Council",
+      "name": "Newton-Bhabha Fund",
+      "what_it_funds": "UK-India bilateral research and innovation across four joint priority areas: sustainable cities and urbanisation, public health and wellbeing, the energy-food-water nexus, and understanding oceans. Included PhD Placements and Researcher Links Workshop Grants.",
+      "eligibility": "No longer applicable.",
+      "award_size": "GBP 104 million spent by the UK since 2014 (announced 2014 as GBP 50 million over 5 years with matched Indian effort).",
+      "duration": "2014 to 2021 for new awards; existing projects ran to scheduled completion.",
+      "status": "closed",
+      "lines": [],
+      "url": "https://www.britishcouncil.org/education/science/current-opportunities/newton-fund-phd-call-india",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "CLOSED TO NEW FUNDING — answers the brief directly. The Newton Fund, of which the Newton-Bhabha Fund is the India portfolio, CEASED MAKING NEW GRANTS IN 2021 following UK ODA reductions; existing projects continued to completion. Programme pages confirm this: the Newton Fund PhD Call - India is marked 'CLOSED' and Researcher Links Workshop Grants concluded with 2020-21 results. Oversight moved from BEIS to DSIT and the Department for Business and Trade. No 2026 revival was found. UK-India research cooperation has shifted to other mechanisms such as the UK-India Science and Innovation Council and the Technology Security Initiative, which were not assessed here. Do not plan around this fund."
+    },
+    {
+      "funder": "Indo-U.S. Science and Technology Forum (IUSSTF)",
+      "name": "IUSSTF programmes — Scientific Networks, Innovation & Entrepreneurship, Research & Development, Visitations & Fellowships, Strategic Initiatives; flagships USISTEF and USIAI",
+      "what_it_funds": "India-US bilateral S&T cooperation: bilateral workshops, symposia and training programmes; joint R&D in strategic areas of mutual interest; visitations and fellowships for human resource development; and the U.S.-India Science and Technology Endowment Fund (USISTEF) for joint commercialisation-oriented work.",
+      "eligibility": "Indian and US researchers and institutions; programme-specific. Agricultural science is not excluded but is not a named priority in the current flagships, which emphasise AI, quantum, critical and emerging technologies, and advanced materials and critical minerals.",
+      "award_size": "Not verified; no amounts appear on the pages read.",
+      "duration": "Programme-specific.",
+      "status": "unknown",
+      "lines": [],
+      "url": "https://www.iusstf.org/",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "The IUSSTF homepage was read on 2026-12-26 and confirms the five programme categories and both flagships. It advertises a 'USISTEF New Call for Proposals' and a 'Call for Proposal: Critical Emerging Technology' but gives NO application windows, deadlines, eligibility detail or amounts — both items link only to YouTube videos — so status is unknown rather than open. Recent awards shown are in Advanced Materials & Critical Minerals (11 awards). Fit for an agricultural university is weak on current priorities; the realistic route is a bilateral workshop grant rather than an R&D award. Deadlines would need to be checked on the Events & Announcements page or endowment.iusstf.org."
+    },
+    {
+      "funder": "CGIAR (and its centres in India, e.g. ICRISAT, IFPRI, IRRI, CIMMYT)",
+      "name": "CGIAR-NARES partnership route (CGIAR India Policy Innovation Hub; ICAR-CGIAR joint initiatives)",
+      "what_it_funds": "Collaborative agricultural research with India's National Agricultural Research and Education System. Priority areas identified jointly with ICAR in October 2026: rice-fallow intensification, pulses and oilseeds, seed systems and digital advisories.",
+      "eligibility": "Institutional partnership, typically via ICAR or a CGIAR centre, rather than an open competitive call to Indian universities. The CGIAR India Policy Innovation Hub (launched April 2026 by ICRISAT and IFPRI) explicitly invites research institutions to co-develop work and welcomes strategic partnerships.",
+      "award_size": "Not applicable as a published grant; funding flows through project agreements and sub-awards.",
+      "duration": "Project-specific.",
+      "status": "unknown",
+      "lines": [
+        "cultivar",
+        "soil-fertility",
+        "climate",
+        "extension-adoption"
+      ],
+      "url": "https://www.cgiar.org/cgiar-research-portfolio-2025-2030/policy-innovations/policy-innovation-hubs/india",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "NO OPEN COMPETITIVE CALL FOUND for Indian institutions. CGIAR-India collaboration runs through institutional partnership, not competitive grants: ten CGIAR centres operate in India and ICAR's DG has called for stronger CGIAR-NARES collaboration and 'larger joint initiatives'. The realistic entry points are (a) the India Policy Innovation Hub, which invites institutional co-development, and (b) the ICAR-CGIAR Science and Partnership Week, 12-17 April 2027 in New Delhi, hosted by ICAR under DARE with 5,000+ delegates expected — a concrete networking opportunity within the planning horizon. Lines reflect the jointly identified priority areas. I did not load the CGIAR page directly."
+    },
+    {
+      "funder": "IFAD (International Fund for Agricultural Development)",
+      "name": "IFAD country programme lending (India)",
+      "what_it_funds": "Sovereign loans and grants to governments for rural poverty reduction and agricultural development projects.",
+      "eligibility": "The BORROWER IS THE GOVERNMENT, not a university. Universities participate as designated implementing partners within an approved project. There is no open call for Indian universities to apply to IFAD directly.",
+      "award_size": "Project-scale; for J&K, USD 100 million of IFAD financing within a USD 217.18 million project.",
+      "duration": "Project-specific; JKCIP runs 2024-2031.",
+      "status": "closed",
+      "lines": [],
+      "url": "https://www.ifad.org/en/w/projects/2000003933",
+      "checked": "2026-12-26",
+      "confidence": "partial",
+      "note": "Listed separately from JKCIP to make the structural point explicit: IFAD is NOT a grant funder that SKUAST-K can apply to. IFAD money reaches the university only through JKCIP, where it is already a named implementing party. Status 'closed' means there is no application route, not that IFAD is inactive. IFAD also runs small competitive grant windows globally from time to time, which I did not assess in this pass."
+    }
+  ],
+  "not_found": [
+    {
+      "programme": "DBT Rural Bioresource Complex",
+      "why": "No DBT scheme under this exact name could be located. Searches returned only adjacent programmes: the Himalayan Bio-resource Mission (NER-only, PI must be from a North Eastern Region institution, closed 19 January 2026) and an unnamed DBT rural/farmer-outreach hub programme at Rs 60 lakh per year for 2 years extendable by 3. The name may be an older or renamed DBT initiative. DBT's own portals (dbt.gov.in/call-for-proposal and dbtepromis.nic.in) could not be loaded from this network — both failed with a TLS 'unable to get local issuer certificate' error — so the DBT scheme list could not be checked authoritatively."
+    },
+    {
+      "programme": "DST Technology Development and Transfer (TDT) — current scheme page",
+      "why": "The expected DST scheme URL returned HTTP 404 and no current official TDT programme page was found. TDT is not a standalone umbrella: it sits under the 'Innovation, Technology Development and Deployment' component that was merged into the Vigyan Dhara unified scheme in August 2024. An entry is included with url null and confidence unverified rather than filling fields from memory."
+    },
+    {
+      "programme": "MoES 'RDESS' scheme",
+      "why": "No scheme by this acronym was found at the Ministry of Earth Sciences. MoES university-facing funding now runs under the PRITHVI umbrella. The name may be stale or may refer to a sub-component not separately published."
+    },
+    {
+      "programme": "FAO research funding for Indian universities",
+      "why": "Not assessed in this pass due to time, and no competitive research grant window for Indian universities was identified incidentally. FAO generally engages institutions through Letters of Agreement and procurement rather than open research grant calls, but this was NOT verified against FAO sources and should not be treated as established."
+    },
+    {
+      "programme": "DST call-for-proposals current list",
+      "why": "dst.gov.in/callforproposals returned empty page content when fetched, so DST's live call list (and therefore the current status of INSPIRE, WISE-KIRAN and SEED windows) could not be confirmed. All three are recorded with status unknown as a result."
+    },
+    {
+      "programme": "ICAR-NASF current call (Call XI/XII) detail",
+      "why": "The NASF portal nasf.icar.gov.in did not resolve from this network (DNS failure), and the ICAR landing page only links an archived 'Call X' invitation PDF whose URL returned HTTP 404. Per-project ceiling, duration and live call status could not be verified."
+    },
+    {
+      "programme": "ICAR Niche Area of Excellence funding ceiling",
+      "why": "The NAE guidelines PDF (August 2022) is hosted on skuast.org, which returned HTTP 500 when fetched. The programme is confirmed from ICAR's own annual review meeting proceedings, but the per-centre funding amount and duration remain unknown."
+    },
+    {
+      "programme": "NABARD Rural Innovation Fund official guidelines",
+      "why": "The correct NABARD PDF URL was identified but the fetch timed out with no response after 30 seconds. Eligibility and the 90%-of-outlay figure come from search-result extracts of that document, not from direct reading. Per-project ceiling is unconfirmed."
+    },
+    {
+      "programme": "NABARD FPO promotion scheme (current window)",
+      "why": "No official NABARD page for the current FPO promotion/POPI grant window was located, so no URL is given. FPO work in J&K is in any case being delivered through JKCIP."
+    },
+    {
+      "programme": "SERB-POWER current status",
+      "why": "Conflicting evidence that could not be resolved. ANRF's portal still hosts SERB-POWER pages under 'Erstwhile SERB Schemes' and one aggregator reports a 31 January 2026 deadline, but POWER is absent from ANRF's published 2026 annual calendar and from the 2026 ANRF compendium per an independent guide. The POWER page itself was not loaded. Recorded as an entry with confidence unverified."
+    },
+    {
+      "programme": "J&K Science Technology & Innovation Council official scheme pages",
+      "why": "jkdst.jk.gov.in did not resolve from this network (DNS failure). SREP detail was assembled from a sanction letter and call documents republished by other J&K institutions, and the three sources disagree on the grant ceiling (Rs 10 lakh in a 2020 call, Rs 12 lakh in an actual 2025-26 sanction, about Rs 30 lakh in secondary reporting)."
+    },
+    {
+      "programme": "India Alliance official fellowship pages",
+      "why": "indiaalliance.org reset the connection when fetched (ECONNRESET), so Phase III call windows and award sizes are unverified and rest on aggregator sources."
+    },
+    {
+      "programme": "BIRAC SBIRI, BIPP, PACE and BioNEST call documents",
+      "why": "Open status and deadlines are verified from BIRAC's own call-for-proposals page, but the individual call documents were not opened, so award size, duration and detailed eligibility for each are unverified. PACE's acronym expansion in particular is approximate."
+    },
+    {
+      "programme": "National Bee Board / NBHM official guidelines",
+      "why": "nbb.gov.in returned only the string 'NBB' when fetched. All NBHM detail is from secondary summaries, which frequently conflate NBHM with KVIC's separate Honey Mission. No application window was found."
+    }
+  ]
+}

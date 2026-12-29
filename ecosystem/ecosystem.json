@@ -1,0 +1,165 @@
+{
+  "meta": {
+    "title": "SKUAST-Kashmir research ecosystem map",
+    "built": "2026-12-25",
+    "method": "Crawled from primary sources on 2026-12-25: skuastkashmir.ac.in (session-authenticated, ASP.NET pages return HTTP 500 without a session cookie), caiml.skuastk.org, hadp.jk.gov.in, jkcip.jk.gov.in. Figures are quoted from those pages, not inferred. Where two official sources disagree, both are shown.",
+    "analogy": "Symbiocene's provider graph ranks firms against rule-created demand. Here the demand is created by government programmes and statutory obligations; the providers are divisions, stations, centres and named scientists; the ranking evidence is patents, publications and prior sanctioned grants. The missing layer, in both, is price and loss."
+  },
+
+  "funders": [
+    {
+      "id": "hadp",
+      "name": "HADP — Holistic Agriculture Development Programme",
+      "owner": "Agriculture Production Department, UT of J&K",
+      "scale": "29 integrated projects, 171+ schemes and activities",
+      "targets": "5-year targets: 287,910 jobs, 18,861 enterprises, 1,300,000 families' livelihoods secured, ₹28,142 cr/yr addition to SGDP, 250,000 persons skilled",
+      "note": "CAIML's HADP page cites ₹5,013 crore across 29 projects and 20 districts — that is the whole J&K programme, not the centre's share.",
+      "source": "https://hadp.jk.gov.in/",
+      "reaches": ["caiml", "apd"]
+    },
+    {
+      "id": "jkcip",
+      "name": "JKCIP — J&K Competitiveness Improvement in Agriculture and Allied Sectors",
+      "owner": "IFAD + Government of J&K",
+      "scale": "₹1,803 crore over 7 years, 2024-25 to 2030-31",
+      "split": "IFAD ₹832 cr (46%), GoJK ₹219 cr (12%), beneficiary contribution ₹379 cr (21%), convergence ₹28 cr (1.6%), private sector ₹172 cr (9.5%), banks ₹173 cr (9.6%)",
+      "targets": "1.5 million individuals / 300,000 households across all 20 districts, 90 blocks. Women 47% (141,000 HH), youth 30% (90,000 HH), vulnerable communities 10% (30,000 HH). 87 business-led enterprises mentoring 1,117 individual enterprises.",
+      "launched": "20 June 2024, by the Prime Minister",
+      "source": "https://jkcip.jk.gov.in/about/",
+      "reaches": ["apd"]
+    },
+    {
+      "id": "meity",
+      "name": "MeitY — Ministry of Electronics and IT",
+      "owner": "Government of India",
+      "scale": "DISPUTED. Press reporting: ₹42 crore / 4 years / 6 institutions. CAIML's own projects page, same title and same PI: 'Sanctioned Grant: 421 Lakhs' (₹4.21 cr), 2023-2025. MeitY Annual Report 2025-26 §5.3.2.8.1 describes the programme and states no amount.",
+      "order": "Sanction order 26(1)/2024-ESDA dated 17-03-2025",
+      "project": "Application of Electronics & ICT in Himalayan Region Crop Management",
+      "pi": "Prof Syed Zameer Hussain, Prof J N Khan, Dr Showkat Rasool",
+      "posts": "16 posts advertised 28/04/2025 (AU/FST/MeiTY/2025/198), re-advertised 27/04/2026 (AU/FST/MeiTY/2026/M-1/41-42) at ₹49,560 SRF / ₹43,660 JRF / ₹23,600 / ₹21,240 per month",
+      "source": "https://caiml.skuastk.org/projects.php",
+      "reaches": ["caiml"]
+    },
+    {
+      "id": "dst",
+      "name": "DST — Department of Science and Technology",
+      "owner": "Government of India",
+      "scale": "₹52.09 lakh (intelligent sprayer, 2022-25, completed, patented) + ₹60 lakh (saffron post-harvest grading, 2025-27)",
+      "source": "https://caiml.skuastk.org/projects.php",
+      "reaches": ["caiml"]
+    },
+    {
+      "id": "anrf",
+      "name": "ANRF — Anusandhan National Research Foundation",
+      "owner": "Government of India",
+      "scale": "₹55 lakh (2025-27) + ₹68.6 lakh (animal identification, behaviour and welfare, 2025-27)",
+      "source": "https://caiml.skuastk.org/projects.php",
+      "reaches": ["caiml"]
+    },
+    {
+      "id": "icar",
+      "name": "ICAR — Indian Council of Agricultural Research",
+      "owner": "Government of India",
+      "scale": "KVK scheme is 100% GoI financed. Also AICRP projects, NAHEP/IDP, National Seed Project, and ATIC under the National Agricultural Technology Project.",
+      "note": "SKUAST-K's own Research Projects registry lists AICRP, State-funded and GoI-sponsored headings but publishes no project records under them.",
+      "source": "https://www.skuastkashmir.ac.in/DisplayDivisionPageInformation.aspx?id=503",
+      "reaches": ["kvk", "research-stations", "doe"]
+    },
+    {
+      "id": "insurance",
+      "name": "Crop insurance and loss pricing",
+      "owner": "Unfilled",
+      "scale": "No sanctioned programme found",
+      "note": "This is the empty branch. No published per-hectare loss figure exists for apple scab in Kashmir, so no premium, no spray-economics threshold and no payout trigger can be calibrated from local evidence.",
+      "source": "gap",
+      "reaches": []
+    }
+  ],
+
+  "units": [
+    {"id": "skuastk", "kind": "university", "name": "SKUAST-Kashmir", "head": "Prof. Nazir Ahmad Ganai, Vice Chancellor", "place": "Shalimar, Srinagar 190025", "source": "https://caiml.skuastk.org/faculty.php"},
+    {"id": "dor", "kind": "directorate", "name": "Directorate of Research", "head": "Dr. Syed Zameer Hussain, Director Research", "place": "Shalimar", "note": "Also Chief Principal Investigator of the MeitY Agri-Excellence programme. Signs programme notices as ADR, SKUAST-K Shalimar.", "source": "https://caiml.skuastk.org/faculty.php"},
+    {"id": "doe", "kind": "directorate", "name": "Directorate of Extension", "place": "Shalimar", "source": "https://www.skuastkashmir.ac.in/DisplayDivisions.aspx?id=303"},
+    {"id": "doedu", "kind": "directorate", "name": "Directorate of Education", "place": "Shalimar", "source": "https://www.skuastkashmir.ac.in/DisplayDivisions.aspx?id=301"},
+    {"id": "dpm", "kind": "directorate", "name": "Directorate of Planning and Monitoring", "place": "Shalimar", "source": "https://www.skuastkashmir.ac.in/DisplayDivisions.aspx?id=306"},
+    {"id": "caiml", "kind": "centre", "name": "CAIML — Centre for Artificial Intelligence & Machine Learning", "head": "Dr. Showkat Rasool, Incharge/Head", "place": "Discovery Building, Shalimar Campus", "contact": "caiml@skuastk.org · s.rasool@skuastkashmir.ac.in · 0194-2461271", "note": "Runs B.Tech in AI in Agriculture, short courses and an LMS. Six sponsored projects totalling about ₹8.57 crore as listed, of which the MeitY line is the disputed one.", "source": "https://caiml.skuastk.org/"},
+
+    {"id": "foa", "kind": "faculty", "name": "Faculty of Agriculture", "place": "Wadura, Sopore (92 ha)", "est": "1960", "note": "~6,000 graduates to date", "source": "https://www.skuastkashmir.ac.in/DisplayFaculty.aspx?id=1"},
+    {"id": "fvsc", "kind": "faculty", "name": "Faculty of Veterinary Sciences & Animal Husbandry", "place": "Shuhama, Ganderbal", "source": "https://www.skuastkashmir.ac.in/DisplayFaculty.aspx?id=2"},
+    {"id": "foh", "kind": "faculty", "name": "Faculty of Horticulture", "place": "Shalimar", "est": "2007, fully operational April 2014, ICAR accreditation 2009", "source": "https://www.skuastkashmir.ac.in/DisplayFaculty.aspx?id=3"},
+    {"id": "fof", "kind": "faculty", "name": "Faculty of Fisheries", "place": "Rangil, Ganderbal", "est": "2005-06", "source": "https://www.skuastkashmir.ac.in/DisplayFaculty.aspx?id=4"},
+    {"id": "fofo", "kind": "faculty", "name": "Faculty of Forestry", "place": "Benhama, Ganderbal", "est": "1987", "source": "https://www.skuastkashmir.ac.in/DisplayFaculty.aspx?id=5"},
+    {"id": "coaet", "kind": "faculty", "name": "College of Agricultural Engineering and Technology", "place": "Shalimar", "source": "https://www.skuastkashmir.ac.in/DisplayFaculty.aspx?id=6"},
+    {"id": "cots", "kind": "faculty", "name": "College of Temperate Sericulture", "place": "Mirgund", "source": "https://www.skuastkashmir.ac.in/DisplayFaculty.aspx?id=7"},
+
+    {"id": "rcrqa", "kind": "centre", "name": "RCRQA — Residual Control Centre", "note": "Pesticide residue analysis. The natural home for a spray-reduction evidence trail.", "source": "https://www.skuastkashmir.ac.in/DisplayDivisionPageInformation.aspx?id=504"},
+    {"id": "rtcpppm", "kind": "centre", "name": "RTCPPPM — Pollination Centre", "source": "https://www.skuastkashmir.ac.in/DisplayDivisionPageInformation.aspx?id=504"},
+    {"id": "nsp", "kind": "centre", "name": "NSP — National Seed Project", "source": "https://www.skuastkashmir.ac.in/DisplayDivisionPageInformation.aspx?id=504"},
+    {"id": "utp", "kind": "centre", "name": "UTP — Urban Technology Park", "source": "https://www.skuastkashmir.ac.in/DisplayDivisionPageInformation.aspx?id=504"},
+    {"id": "atic", "kind": "centre", "name": "ATIC — Agriculture Technology Information Centre", "note": "ICAR's single-window technology delivery system, introduced under NATP.", "source": "https://www.skuastkashmir.ac.in/DisplayDivisionPageInformation.aspx?id=515"},
+    {"id": "fmtc", "kind": "centre", "name": "FMTC — Farm Machinery Testing Centre", "source": "https://www.skuastkashmir.ac.in/DisplayInformation.aspx?id=224"}
+  ],
+
+  "stations": [
+    {"name": "Ambri Apple Research Centre", "place": "Balpora", "crop": "apple"},
+    {"name": "Dryland (Karewa) Agriculture Research Station", "place": "Budgam", "crop": "dryland"},
+    {"name": "Highland Agriculture Research and Extension Station", "place": "Zanaskar", "crop": "highland"},
+    {"name": "Highland Pastoral Systems Research and Extension Station", "place": "Nyoma", "crop": "pastoral"},
+    {"name": "Kargil Apricot Research Centre", "place": "Kargil", "crop": "apricot"},
+    {"name": "Mountain Agriculture Research and Extension Station", "place": "Gurez", "crop": "mountain"},
+    {"name": "Mountain Agriculture Research and Extension Station", "place": "Kargil", "crop": "mountain"},
+    {"name": "Mountain Crop Research Station", "place": "Larnoo", "crop": "mountain"},
+    {"name": "Mountain Crop Research Station", "place": "Sagam", "crop": "mountain"},
+    {"name": "Mountain Research Centre for Field Crops", "place": "Khudwani", "crop": "field crops"},
+    {"name": "Mountain Livestock Research Institute", "place": "Manasbal", "crop": "livestock"},
+    {"name": "Mountain Research Centre for Sheep and Goat", "place": "Shuhama", "crop": "sheep and goat"},
+    {"name": "Saffron Research Station", "place": "Pampore", "crop": "saffron"}
+  ],
+
+  "kvks": ["Srinagar", "Ganderbal", "Malangpora", "Anantnag", "Budgam", "Shopian", "Bandipora", "Kupwara", "Leh", "Kulgam", "Kargil", "Nyoma"],
+
+  "people": [
+    {"name": "Prof. Nazir Ahmad Ganai", "role": "Vice Chancellor, SKUAST-K", "unit": "skuastk", "field": "", "source": "caiml faculty"},
+    {"name": "Dr. Syed Zameer Hussain", "role": "Director Research; Chief PI, MeitY Agri-Excellence", "unit": "dor", "field": "Food science and post-harvest technology", "evidence": "Patents: in-shelled walnut processing system (471699, 2023), improved walnut pre-conditioning for cracking (508996, 2024), high-efficiency electric walnut grading machine (524816, 2024). Technologies: cherry grader, cherry pitter, saffron beverage, walnut shell valorisation.", "source": "caiml faculty + SKUAST-K patents register"},
+    {"name": "Dr. Showkat Rasool", "role": "Incharge/Head CAIML; Asst Prof cum Junior Scientist", "unit": "caiml", "field": "Precision agriculture and agricultural robotics", "evidence": "Co-PI on MeitY crop management, PI on DST saffron grading (₹60 L), co-PI on HADP-17 sensor-based smart agriculture (₹200 L).", "contact": "s.rasool@skuastkashmir.ac.in · +91-9932001527", "source": "caiml faculty + projects"},
+    {"name": "Prof. Rohitashw Kumar", "role": "Associate Dean", "unit": "caiml", "field": "Water and irrigation engineering", "evidence": "PI, HADP-17 sensor-based smart agriculture, ₹200 lakh, 2025-27.", "source": "caiml projects"},
+    {"name": "Dr. Ambreen Hamadani", "role": "Asst Prof cum Junior Scientist", "unit": "caiml", "field": "Animal/plant modelling, AI, animal genetics and breeding", "evidence": "PI, ANRF ₹68.6 lakh animal identification and welfare. Patents incl. portable solar brooder (446339-001, 2025), load carrying device (426229-001, 2024).", "source": "caiml + patents"},
+    {"name": "Dr. Ab Rouf Khan", "role": "Asst Prof; Incharge Academics, B.Tech AI in Agriculture", "unit": "caiml", "field": "Machine learning and big data modelling", "source": "caiml faculty"},
+    {"name": "Dr. Basharat A. Bhat", "role": "Asst Prof cum Junior Scientist", "unit": "caiml", "field": "ML and bioinformatics", "source": "caiml faculty"},
+    {"name": "Dr. Syed Rameem Zahra", "role": "Asst Prof cum Junior Scientist", "unit": "caiml", "field": "5G/6G security and AI/ML", "source": "caiml faculty"},
+    {"name": "Er. Shah Haris Nabi", "role": "Computer Programmer", "unit": "caiml", "field": "Hardware and software development", "source": "caiml faculty"},
+    {"name": "Dr. Tariq Ahmad", "role": "PhD Mechanical Engineering", "unit": "caiml", "field": "", "source": "caiml faculty"},
+    {"name": "Er. Mohammad Saqib Dar", "role": "Project Assistant, CAD/CAE", "unit": "caiml", "field": "CAD, precision agriculture, farm machinery design", "source": "caiml faculty"},
+    {"name": "Dr. Showkat Ahmed Dar", "role": "Inventor", "unit": "skuastk", "field": "Devices for pest and disease control", "evidence": "Most prolific patentee on the register: 9 granted patents including bio-spray device for mildew control, solar-powered bio-pesticide sprayer for aphids, hemlock extract bio-pesticide dispenser, sod cutter.", "source": "SKUAST-K patents register"},
+    {"name": "Dr. Khalid Z. Masoodi", "role": "Inventor", "unit": "skuastk", "field": "Biotechnology, transgenics, medicinal compounds", "evidence": "6 granted patents including nucleotide sequences improving plant stress tolerance (484202, 2023), pH indicator (545929, 2024), benzothiazole-piperazine hybrids for prostate cancer (563922, 2025).", "source": "SKUAST-K patents register"},
+    {"name": "Dr. F. A. Mohiddin", "role": "Inventor", "unit": "skuastk", "field": "Biopesticides", "evidence": "Earliest patents on the register: biopesticide composition (239609, 2010) and a US patent for commercial biopesticide production (US 7,815,903, 2010).", "source": "SKUAST-K patents register"},
+    {"name": "Dr. Efath Shahnaz", "role": "Inventor", "unit": "skuastk", "field": "Plant pathology / biocontrol", "evidence": "Low-cost gelatin-capsule Trichoderma production (567311, 2024).", "source": "SKUAST-K patents register"},
+    {"name": "Dr. Malik Mukhtar", "role": "Inventor", "unit": "rcrqa", "field": "Pesticide residue analysis", "evidence": "Estimation of mineral oil residues in soil and apple fruit by GC-FID (380705, 2021) — the only apple-residue measurement method on the register.", "source": "SKUAST-K patents register"},
+    {"name": "Dr. Rafiya Mushtaq", "role": "Inventor", "unit": "skuastk", "field": "Orchard tools", "evidence": "Electromechanical sensor-based pruning secateurs (416041-001, 2024; 558537, 2025).", "source": "SKUAST-K patents register"}
+  ],
+
+  "outputs": {
+    "patents": {"count": 86, "all_granted": true, "by_year": {"2010": 2, "2019": 1, "2020": 3, "2021": 3, "2022": 1, "2023": 5, "2024": 52, "2025": 19}, "distinct_inventors": 63, "note": "71 of 86 grants (83%) fall in 2024-25. Patent count is an institutional ranking metric, which is the likeliest explanation for the step change.", "source": "https://www.skuastkashmir.ac.in/PatentsDisplay.aspx"},
+    "publications": {"count": 101, "note": "A high-impact list ranked by journal rating, not the full publication record. Top entries sit in Science of the Total Environment (15.80), Technology in Society (15.20), Critical Reviews in Biotechnology (15.06).", "source": "https://www.skuastkashmir.ac.in/PublicationDisplay.aspx"},
+    "technologies": {"count": 19, "by_domain": {"Food Science": 8, "Horticulture": 6, "Forestry": 4, "Animal/Fish": 1, "AI & ML": 0, "Agri Engineering": 0, "Biotechnology": 0, "Sericulture": 0}, "note": "The AI & ML, Agri Engineering, Biotechnology and Sericulture category pages exist and are empty, while CAIML separately lists six funded AI projects. The registry and the centre are not connected.", "source": "https://www.skuastkashmir.ac.in/TechnologiesDeveloped.aspx"}
+  },
+
+  "gaps": [
+    {"id": "g1", "title": "The university's own research-project registry is a stub", "detail": "ResearchProjects.aspx reports 'Total Research Projects: 2'. Both are test records: 'Ttesting Title' by 'mmuneer' (₹5,500, Submitted) and 'Cyber Extension Hub' by 'Dr. Abc' (₹500,000, Approved). The filter offers ICAR, DST, DBT, ICMR, SERB, ICFRI, J&K and Other; none returns anything. There is no public, machine-readable list of what SKUAST-K is funded to do.", "severity": "high"},
+    {"id": "g2", "title": "No Kashmir apple scab loss figure exists", "detail": "The figure circulating as ₹3.91 lakh/ha (72.68%) is from a study of apple scar skin viroid in a single orchard at Chiyog, Theog, Himachal Pradesh — a different disease, misattributed. Without a local loss number, spray-timing economics, insurance premiums and payout triggers cannot be calibrated.", "severity": "high"},
+    {"id": "g3", "title": "Spore monitoring is not joined to symptom or loss data", "detail": "The 2026 Scientific Reports validation of the PAT ascospore model at Shalimar (34.1471 N, 74.8790 E, Burkard trap, 2020-2025) states that symptom onset was not monitored. The inoculum curve exists; the damage curve does not.", "severity": "high"},
+    {"id": "g4", "title": "MeitY programme size is contradicted by its own host", "detail": "Press: ₹42 crore over 4 years across 6 institutions. CAIML's own projects page, same title and PI: ₹421 lakh, 2023-2025. MeitY's Annual Report 2025-26 describes the programme with no amount. A factor-of-ten discrepancy sits unresolved on the implementing centre's public page.", "severity": "medium"},
+    {"id": "g5", "title": "The technology register has empty AI and engineering shelves", "detail": "Four of eight technology categories, including AI & ML and Agri Engineering, list zero technologies, while CAIML lists six funded projects worth about ₹8.57 crore in exactly those areas.", "severity": "medium"},
+    {"id": "g6", "title": "Nothing prices the work", "detail": "Symbiocene's graph ranks providers on past work, place, price and results. SKUAST-K publishes who exists and what they patented. It publishes no cost of work, no measured result, and no link from a funded project to an outcome at a place.", "severity": "high"}
+  ],
+
+  "economics": [
+    {"label": "Pesticide cost, non-adopters of recommended practice", "value": "₹69,543/ha", "source": "IJARIIE 2019, survey year 2017-18"},
+    {"label": "Spray labour, non-adopters", "value": "₹27,314/ha", "source": "IJARIIE 2019"},
+    {"label": "Pesticide cost, adopters", "value": "₹29,418/ha", "source": "IJARIIE 2019"},
+    {"label": "Incremental net return, adopters over non-adopters", "value": "₹157,906/ha", "source": "IJARIIE 2019"},
+    {"label": "Plant protection, farmer's actual practice", "value": "₹69,164/ha", "source": "IJAE 2021 (Wani et al.)"},
+    {"label": "Plant protection, essential sprays only", "value": "₹30,809/ha — a saving of ₹38,355/ha, about ₹555 crore valley-wide", "source": "IJAE 2021"},
+    {"label": "Scab control achieved in SKUAST-K trials, 2015-17", "value": "77.9-93.8% reduction in leaf scab, with 8 sprays against 14-16 routine", "source": "SKUAST-K fungicide trial"}
+  ]
+}

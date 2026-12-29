@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HADP Collaboration | CAIML SKUAST-K</title>
+    <meta name="description" content="Explore the Holistic Agriculture Development Program (HADP) initiatives and projects implemented at SKUAST-K CAIML.">
+    <meta name="theme-color" content="#0f241d">
+    <link rel="icon" type="image/png" href="assets/img/logo.png">
+    <link rel="canonical" href="https://caiml.skuastk.org/hadp.php">
+
+    <!-- OpenGraph & Twitter Card Metadata -->
+    <meta property="og:site_name" content="CAIML SKUAST-Kashmir">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="HADP Collaboration | CAIML SKUAST-K">
+    <meta property="og:description" content="Explore the Holistic Agriculture Development Program (HADP) initiatives and projects implemented at SKUAST-K CAIML.">
+    <meta property="og:url" content="https://caiml.skuastk.org/hadp.php">
+    <meta property="og:image" content="https://caiml.skuastk.org/assets/img/newhero.webp">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="HADP Collaboration | CAIML SKUAST-K">
+    <meta name="twitter:description" content="Explore the Holistic Agriculture Development Program (HADP) initiatives and projects implemented at SKUAST-K CAIML.">
+
+    <!-- Preconnect to CDN domains -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome (Non-render-blocking for fast mobile FCP) -->
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    <!-- Google Fonts (Non-render-blocking preload + font-size-adjust stability) -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet"></noscript>
+
+    <!-- Vite-Compiled CAIML Design System & Core Scripts -->
+    <link rel="stylesheet" href="assets/dist/css/main-DfBoaKWP.css">
+    <script type="module" src="assets/dist/js/main-Dly3VGY5.js"></script>
+    <!-- Ensure Cross-Document View Transitions Wait Until Above-the-Fold Main Content Is Parsed -->
+    <link rel="expect" href="#main-content" blocking="render">
+
+    <!-- Render-Blocking Lightweight Cross-Document View Transition Orchestrator (Directional + Faculty Avatar Morph, bfcache-safe) -->
+    <script blocking="render">
+        (function () {
+            if (!('onpagereveal' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            var navOrder = ['index.php', 'about.php', 'academics.php', 'btech_ai.php', 'short_term_courses.php', 'industry_programme.php', 'skill_development.php', 'courses.php', 'faculty.php', 'faculty_profile.php', 'faculty_course.php', 'research_overview.php', 'projects.php', 'publications.php', 'patents.php', 'technologies.php', 'facilities.php', 'services.php', 'meity.php', 'hadp.php', 'student.php', 'notifications.php', 'contact.php'];
+            function getFile(url) {
+                try {
+                    var p = new URL(url).pathname.split('/').pop();
+                    return p || 'index.php';
+                } catch (err) { return 'index.php'; }
+            }
+            function getFacultyId(url) {
+                try {
+                    var u = new URL(url);
+                    if (getFile(url) === 'faculty_profile.php') return u.searchParams.get('id');
+                } catch (err) {}
+                return null;
+            }
+            window.addEventListener('pageswap', function (e) {
+                if (!e.viewTransition || !e.activation || !e.activation.entry) return;
+                var toUrl = e.activation.entry.url;
+                var fromUrl = e.activation.from ? e.activation.from.url : window.location.href;
+                var targetId = getFacultyId(toUrl) || getFacultyId(fromUrl);
+                if (targetId) {
+                    var el = document.querySelector('[data-vt-faculty="' + targetId.replace(/[^0-9]/g, '') + '"]');
+                    if (el) {
+                        el.style.viewTransitionName = 'faculty-avatar';
+                        e.viewTransition.finished.finally(function () { el.style.viewTransitionName = ''; });
+                    }
+                }
+            });
+            window.addEventListener('pagereveal', async function (e) {
+                if (!e.viewTransition) return;
+                var activation = window.navigation && window.navigation.activation;
+                var el = null;
+                if (activation && activation.from && activation.entry) {
+                    var fromUrl = activation.from.url;
+                    var toUrl = activation.entry.url;
+                    var fromIdx = navOrder.indexOf(getFile(fromUrl));
+                    var toIdx = navOrder.indexOf(getFile(toUrl));
+                    if (fromIdx !== -1 && toIdx !== -1 && fromIdx !== toIdx && e.viewTransition.types) {
+                        e.viewTransition.types.add(toIdx > fromIdx ? 'forward' : 'back');
+                    }
+                    var targetId = getFacultyId(toUrl) || getFacultyId(fromUrl);
+                    if (targetId) {
+                        el = document.querySelector('[data-vt-faculty="' + targetId.replace(/[^0-9]/g, '') + '"]');
+                        if (el) el.style.viewTransitionName = 'faculty-avatar';
+                    }
+                }
+                try {
+                    await e.viewTransition.ready;
+                } catch (err) {
+                    if (!err || err.name !== 'InvalidStateError') throw err;
+                } finally {
+                    try { await e.viewTransition.finished; } catch (err2) {}
+                    if (el) el.style.viewTransitionName = '';
+                }
+            });
+        })();
+    </script>
+
+        <!-- Speculation Rules: Instant SPA-like Prerendering on Hover for Read-Only Public Pages (Portals/Forms/Downloads Strictly Excluded) -->
+    <script type="speculationrules">
+    {
+      "prefetch": [
+        {
+          "tag": "caiml-public-prefetch",
+          "where": {
+            "and": [
+              { "href_matches": "/*.php" },
+              { "not": { "href_matches": "*/admin/*" } },
+              { "not": { "href_matches": "*/faculty/*" } },
+              { "not": { "href_matches": "*/student/*" } },
+              { "not": { "href_matches": "*logout*" } },
+              { "not": { "href_matches": "*login.php*" } },
+              { "not": { "href_matches": "*apply.php*" } },
+              { "not": { "href_matches": "*book_facility.php*" } },
+              { "not": { "href_matches": "*booking_confirmation.php*" } },
+              { "not": { "href_matches": "*industry_programme.php*" } },
+              { "not": { "href_matches": "*upload_documents.php*" } },
+              { "not": { "href_matches": "*download_notification.php*" } },
+              { "not": { "href_matches": "*verify_email.php*" } },
+              { "not": { "href_matches": "*view_application_print.php*" } },
+              { "not": { "selector_matches": ".do-not-prerender, [rel~=nofollow], [download], [target=_blank]" } }
+            ]
+          },
+          "eagerness": "moderate"
+        }
+      ],
+      "prerender": [
+        {
+          "tag": "caiml-public-prerender",
+          "where": {
+            "and": [
+              { "href_matches": "/*.php" },
+              { "not": { "href_matches": "*/admin/*" } },
+              { "not": { "href_matches": "*/faculty/*" } },
+              { "not": { "href_matches": "*/student/*" } },
+              { "not": { "href_matches": "*logout*" } },
+              { "not": { "href_matches": "*login.php*" } },
+              { "not": { "href_matches": "*apply.php*" } },
+              { "not": { "href_matches": "*book_facility.php*" } },
+              { "not": { "href_matches": "*booking_confirmation.php*" } },
+              { "not": { "href_matches": "*industry_programme.php*" } },
+              { "not": { "href_matches": "*upload_documents.php*" } },
+              { "not": { "href_matches": "*download_notification.php*" } },
+              { "not": { "href_matches": "*verify_email.php*" } },
+              { "not": { "href_matches": "*view_application_print.php*" } },
+              { "not": { "selector_matches": ".do-not-prerender, [rel~=nofollow], [download], [target=_blank]" } }
+            ]
+          },
+          "eagerness": "moderate"
+        }
+      ]
+    }
+    </script>
+    
+    </head>
+
+<body>
+    <!-- Accessibility Skip Link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Scroll Reading Progress Hairline -->
+    <div class="scroll-progress-bar" aria-hidden="true"></div>
+
+    
+    <!-- Site Header & Navigation -->
+    <header class="osu-header-wrapper" id="mainHeader">
+        <!-- Desktop Top Utility Bar (Retracts cleanly as the navbar detaches like a droplet) -->
+        <div class="osu-top-bar bg-dark text-white py-1 d-none d-lg-block">
+            <div class="container-fluid px-4 px-xl-5">
+                <div class="d-flex justify-content-between align-items-center">
+                    <div class="d-flex align-items-center gap-3">
+                        <a href="mailto:caiml@skuastk.org" class="d-inline-flex align-items-center gap-1 hover-warning">
+                            <i class="fas fa-envelope text-warning" aria-hidden="true"></i>
+                            <span>caiml@skuastk.org</span>
+                        </a>
+                        <span class="text-white-50" aria-hidden="true">|</span>
+                        <a href="tel:01942461271" class="d-inline-flex align-items-center gap-1 hover-warning">
+                            <i class="fas fa-phone text-warning" aria-hidden="true"></i>
+                            <span>0194-2461271</span>
+                        </a>
+                    </div>
+                    <div class="d-flex align-items-center gap-3">
+                        <button type="button" class="caiml-topbar-search-btn" data-spotlight-open aria-label="Quick search site (Ctrl+K)" aria-haspopup="dialog" aria-controls="caimlSpotlightDialog">
+                            <i class="fas fa-magnifying-glass" aria-hidden="true"></i>
+                            <span>Quick Search</span>
+                            <kbd>Ctrl K</kbd>
+                        </button>
+                        <span class="text-white-50" aria-hidden="true">|</span>
+                                                    <a href="login.php" class="d-inline-flex align-items-center gap-1 hover-warning">
+                                <i class="fas fa-sign-in-alt text-warning" aria-hidden="true"></i>
+                                <span>Portal Login</span>
+                            </a>
+                                                <span class="text-white-50" aria-hidden="true">|</span>
+                        <a href="contact.php" class="d-inline-flex align-items-center gap-1 hover-warning">
+                            <i class="fas fa-headset" aria-hidden="true"></i>
+                            <span>Contact</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Docked Full-Width Glass Surface + Brand Wordmark (Fades/retracts purely via GPU transform + opacity) -->
+        <div class="osu-docked-bg d-none d-lg-flex flex-column justify-content-end" aria-hidden="true">
+            <div class="osu-docked-rail-line"></div>
+            <div class="osu-subtitle-row">
+                <div class="osu-brand-wordmark osu-brand-wordmark-left">CAIML</div>
+                <div class="osu-brand-wordmark-spacer"></div>
+                <div class="osu-brand-wordmark osu-brand-wordmark-right">SKUAST-K</div>
+            </div>
+        </div>
+
+        <!-- Unified Desktop Navigation Shell (100% GPU transform/opacity — zero width/padding/font reflow!) -->
+        <nav class="osu-nav-droplet d-none d-lg-flex" aria-label="Primary navigation">
+            <!-- Fixed-geometry Apple Liquid Glass Droplet Pill (only transform + opacity animate) -->
+            <div class="osu-droplet-shell" aria-hidden="true"></div>
+            <div class="osu-droplet-inner">
+                <div class="osu-nav-row">
+                    <!-- Left Nav -->
+                    <div class="osu-nav-side osu-nav-side-left">
+                        <ul class="nav align-items-center justify-content-end justify-content-xl-center flex-nowrap w-100 mb-0">
+                            <li class="nav-item">
+                                <a class="nav-link osu-nav-link" href="about.php">About</a>
+                            </li>
+                            <li class="nav-item dropdown caiml-hover-dropdown">
+                                <a class="nav-link osu-nav-link dropdown-toggle" href="academics.php" role="button" data-bs-toggle="dropdown" aria-expanded="false">Academics</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="academics.php">Academics Overview</a></li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item" href="btech_ai.php">B.Tech AI</a></li>
+                                    <li><a class="dropdown-item" href="short_term_courses.php">Short Term Courses</a></li>
+                                    <li><a class="dropdown-item" href="industry_programme.php">Industry Oriented Programme</a></li>
+                                    <li><a class="dropdown-item" href="skill_development.php">Skill Development Trainings</a></li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item fw-bold text-emerald" href="courses.php">Online Courses (LMS)</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link osu-nav-link" href="faculty.php">Faculty</a>
+                            </li>
+                            <li class="nav-item dropdown caiml-hover-dropdown">
+                                <a class="nav-link osu-nav-link dropdown-toggle" href="research_overview.php" role="button" data-bs-toggle="dropdown" aria-expanded="false">Research</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="research_overview.php">Overview</a></li>
+                                    <li><a class="dropdown-item" href="projects.php">Projects</a></li>
+                                    <li><a class="dropdown-item" href="publications.php">Publications</a></li>
+                                    <li><a class="dropdown-item" href="patents.php">Patents</a></li>
+                                    <li><a class="dropdown-item" href="technologies.php">Technology Developed</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Central Crest Logo -->
+                    <div class="osu-logo-slot">
+                        <div class="osu-logo-container">
+                            <a href="index.php" class="d-flex justify-content-center align-items-center w-100 h-100" aria-label="CAIML SKUAST-K Home">
+                                <picture><source type="image/webp" srcset="assets/img/logo.webp"><img src="assets/img/logo.png" alt="CAIML SKUAST-K Logo" class="osu-logo-large" width="96" height="96" decoding="async"></picture>                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Nav -->
+                    <div class="osu-nav-side osu-nav-side-right">
+                        <ul class="nav align-items-center justify-content-start justify-content-xl-center flex-nowrap w-100 mb-0">
+                            <li class="nav-item dropdown caiml-hover-dropdown">
+                                <a class="nav-link osu-nav-link dropdown-toggle" href="facilities.php" role="button" data-bs-toggle="dropdown" aria-expanded="false">Facilities</a>
+                                <ul class="dropdown-menu dropdown-menu-end">
+                                    <li><a class="dropdown-item" href="facilities.php">Research Laboratories</a></li>
+                                    <li><a class="dropdown-item" href="services.php">Technical Services</a></li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item" href="book_facility.php">Book a Facility</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown caiml-hover-dropdown">
+                                <a class="nav-link osu-nav-link dropdown-toggle active" href="meity.php" role="button" data-bs-toggle="dropdown" aria-expanded="false">Collaboration</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="meity.php">MeitY</a></li>
+                                    <li><a class="dropdown-item active" href="hadp.php" aria-current="page">HADP</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown caiml-hover-dropdown">
+                                <a class="nav-link osu-nav-link dropdown-toggle" href="student.php" role="button" data-bs-toggle="dropdown" aria-expanded="false">Students</a>
+                                <ul class="dropdown-menu dropdown-menu-end">
+                                    <li><a class="dropdown-item" href="student.php">Student Corner</a></li>
+                                    <li><a class="dropdown-item" href="assistantships.php">Assistantships &amp; Fellowships</a></li>
+                                    <li><a class="dropdown-item" href="apply.php">Course Application</a></li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item fw-bold text-emerald" href="student/login.php">Student LMS Portal</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link osu-nav-link" href="notifications.php">Notifications</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Mobile Header Bar (< 992px Only) -->
+        <div class="osu-header-compact d-flex d-lg-none">
+            <div class="container-fluid px-3">
+                <div class="d-flex align-items-center justify-content-between py-2 gap-2">
+                    <a class="navbar-brand fw-bold d-flex align-items-center text-decoration-none flex-shrink-0" href="index.php" style="line-height: 1.15;">
+                        <picture><source type="image/webp" srcset="assets/img/logo.webp"><img src="assets/img/logo.png" alt="CAIML Logo" class="osu-logo-compact flex-shrink-0 me-2" width="40" height="40" decoding="async"></picture>                        <span class="d-flex flex-column">
+                            <span class="osu-brand-text-top text-uppercase fw-semibold">SKUAST-K</span>
+                            <span class="osu-brand-text-main fw-bold">CAIML</span>
+                        </span>
+                    </a>
+
+                    <div class="d-flex align-items-center gap-2">
+                        <button class="btn btn-sm btn-caiml-search-mobile d-inline-flex align-items-center justify-content-center rounded-circle"
+                            type="button" data-spotlight-open aria-label="Open quick search" aria-haspopup="dialog" aria-controls="caimlSpotlightDialog">
+                            <i class="fas fa-magnifying-glass" aria-hidden="true"></i>
+                        </button>
+                        <button class="btn btn-sm btn-caiml-menu-trigger d-flex align-items-center px-3 py-2 rounded-pill fw-bold"
+                            type="button" data-bs-toggle="offcanvas" data-bs-target="#osuOffcanvas" aria-controls="osuOffcanvas" aria-label="Open navigation menu">
+                            <i class="fas fa-bars" aria-hidden="true"></i><span class="d-none d-md-inline ms-2">MENU</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Modern CAIML Offcanvas Side Drawer -->
+    <div class="offcanvas offcanvas-end caiml-offcanvas" tabindex="-1" id="osuOffcanvas" aria-labelledby="osuOffcanvasLabel">
+        <div class="caiml-drawer-header d-flex align-items-center justify-content-between p-3 px-4">
+            <div class="d-flex align-items-center gap-3">
+                <div class="caiml-drawer-logo-badge">
+                    <picture><source type="image/webp" srcset="assets/img/logo.webp"><img src="assets/img/logo.png" alt="CAIML SKUAST-K" class="caiml-drawer-logo" loading="lazy" width="36" height="36" decoding="async"></picture>                </div>
+                <div>
+                    <span class="caiml-drawer-tagline">SKUAST-KASHMIR</span>
+                    <h2 class="caiml-drawer-title mb-0" id="osuOffcanvasLabel">Centre for AI &amp; ML</h2>
+                </div>
+            </div>
+            <button type="button" class="caiml-drawer-close-btn" data-bs-dismiss="offcanvas" aria-label="Close navigation menu">
+                <i class="fas fa-xmark" aria-hidden="true"></i>
+            </button>
+        </div>
+
+        <div class="offcanvas-body caiml-drawer-body p-3 p-md-4">
+                            <a href="login.php" class="caiml-drawer-auth-pill mb-3 px-3 py-2 d-flex align-items-center justify-content-between text-decoration-none">
+                    <span class="caiml-auth-link"><i class="fas fa-arrow-right-to-bracket me-2 text-emerald" aria-hidden="true"></i>Portal Login &amp; Registration</span>
+                    <i class="fas fa-arrow-right small text-muted" aria-hidden="true"></i>
+                </a>
+            
+            <nav class="caiml-drawer-menu" aria-label="Mobile navigation">
+                <div class="caiml-drawer-section-label">EXPLORE &amp; DISCOVER</div>
+
+                <a href="index.php" class="caiml-drawer-link">
+                    <div class="caiml-nav-icon"><i class="fas fa-house" aria-hidden="true"></i></div>
+                    <span class="caiml-nav-text">Home</span>
+                    <i class="fas fa-chevron-right caiml-nav-arrow" aria-hidden="true"></i>
+                </a>
+
+                <a href="about.php" class="caiml-drawer-link">
+                    <div class="caiml-nav-icon"><i class="fas fa-building-columns" aria-hidden="true"></i></div>
+                    <span class="caiml-nav-text">About CAIML</span>
+                    <i class="fas fa-chevron-right caiml-nav-arrow" aria-hidden="true"></i>
+                </a>
+
+                <a href="faculty.php" class="caiml-drawer-link">
+                    <div class="caiml-nav-icon"><i class="fas fa-chalkboard-user" aria-hidden="true"></i></div>
+                    <span class="caiml-nav-text">Faculty &amp; Scientists</span>
+                    <i class="fas fa-chevron-right caiml-nav-arrow" aria-hidden="true"></i>
+                </a>
+
+                <a href="facilities.php" class="caiml-drawer-link">
+                    <div class="caiml-nav-icon"><i class="fas fa-microchip" aria-hidden="true"></i></div>
+                    <span class="caiml-nav-text">Research Laboratories</span>
+                    <i class="fas fa-chevron-right caiml-nav-arrow" aria-hidden="true"></i>
+                </a>
+                <a href="services.php" class="caiml-drawer-link">
+                    <div class="caiml-nav-icon"><i class="fas fa-cogs" aria-hidden="true"></i></div>
+                    <span class="caiml-nav-text">Technical Services</span>
+                    <i class="fas fa-chevron-right caiml-nav-arrow" aria-hidden="true"></i>
+                </a>
+
+                <a href="student.php" class="caiml-drawer-link">
+                    <div class="caiml-nav-icon"><i class="fas fa-user-graduate" aria-hidden="true"></i></div>
+                    <span class="caiml-nav-text">Student Corner</span>
+                    <span class="caiml-badge-pill ms-auto me-2">Hub</span>
+                    <i class="fas fa-chevron-right caiml-nav-arrow" aria-hidden="true"></i>
+                </a>
+
+                <div class="caiml-drawer-section-label mt-3">ACADEMIC EXCELLENCE</div>
+
+                <div class="caiml-drawer-accordion-group">
+                    <button class="caiml-drawer-accordion-btn" type="button" data-bs-toggle="collapse" data-bs-target="#caimlAcademicsCollapse" aria-expanded="false" aria-controls="caimlAcademicsCollapse">
+                        <div class="caiml-nav-icon"><i class="fas fa-graduation-cap" aria-hidden="true"></i></div>
+                        <span class="caiml-nav-text">Academic Programmes</span>
+                        <span class="caiml-badge-pill ms-auto me-2">6 Tracks</span>
+                        <i class="fas fa-chevron-down caiml-accordion-chevron" aria-hidden="true"></i>
+                    </button>
+                    <div class="collapse caiml-drawer-submenu" id="caimlAcademicsCollapse">
+                        <div class="caiml-submenu-inner">
+                            <a href="academics.php" class="caiml-sub-link">
+                                <span><i class="fas fa-circle-dot me-2 small" aria-hidden="true"></i>Academics Overview</span>
+                            </a>
+                            <a href="btech_ai.php" class="caiml-sub-link">
+                                <span><i class="fas fa-brain me-2 small" aria-hidden="true"></i>B.Tech in AI &amp; ML</span>
+                                <span class="badge bg-gold-subtle text-gold">Flagship</span>
+                            </a>
+                            <a href="short_term_courses.php" class="caiml-sub-link">
+                                <span><i class="fas fa-certificate me-2 small" aria-hidden="true"></i>Short Term Courses</span>
+                            </a>
+                            <a href="industry_programme.php" class="caiml-sub-link">
+                                <span><i class="fas fa-industry me-2 small" aria-hidden="true"></i>Industry Oriented Programme</span>
+                                <span class="badge bg-emerald-subtle text-emerald">Govt/Industry</span>
+                            </a>
+                            <a href="skill_development.php" class="caiml-sub-link">
+                                <span><i class="fas fa-bolt me-2 small" aria-hidden="true"></i>Skill Development Trainings</span>
+                            </a>
+                            <a href="courses.php" class="caiml-sub-link">
+                                <span><i class="fas fa-laptop-code me-2 small" aria-hidden="true"></i>Online LMS Courses</span>
+                                <span class="badge bg-emerald-subtle text-emerald">LMS</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="caiml-drawer-accordion-group">
+                    <button class="caiml-drawer-accordion-btn" type="button" data-bs-toggle="collapse" data-bs-target="#caimlResearchCollapse" aria-expanded="false" aria-controls="caimlResearchCollapse">
+                        <div class="caiml-nav-icon"><i class="fas fa-atom" aria-hidden="true"></i></div>
+                        <span class="caiml-nav-text">Research &amp; Innovation</span>
+                        <span class="caiml-badge-pill ms-auto me-2">5 Areas</span>
+                        <i class="fas fa-chevron-down caiml-accordion-chevron" aria-hidden="true"></i>
+                    </button>
+                    <div class="collapse caiml-drawer-submenu" id="caimlResearchCollapse">
+                        <div class="caiml-submenu-inner">
+                            <a href="research_overview.php" class="caiml-sub-link">
+                                <span><i class="fas fa-circle-dot me-2 small" aria-hidden="true"></i>Research Overview</span>
+                            </a>
+                            <a href="projects.php" class="caiml-sub-link">
+                                <span><i class="fas fa-diagram-project me-2 small" aria-hidden="true"></i>Sponsored Projects</span>
+                            </a>
+                            <a href="publications.php" class="caiml-sub-link">
+                                <span><i class="fas fa-book-journal-whills me-2 small" aria-hidden="true"></i>Publications &amp; Journals</span>
+                            </a>
+                            <a href="patents.php" class="caiml-sub-link">
+                                <span><i class="fas fa-award me-2 small" aria-hidden="true"></i>Patents &amp; IP</span>
+                            </a>
+                            <a href="technologies.php" class="caiml-sub-link">
+                                <span><i class="fas fa-robot me-2 small" aria-hidden="true"></i>Technologies Developed</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="caiml-drawer-accordion-group">
+                    <button class="caiml-drawer-accordion-btn" type="button" data-bs-toggle="collapse" data-bs-target="#caimlCollabCollapse" aria-expanded="true" aria-controls="caimlCollabCollapse">
+                        <div class="caiml-nav-icon"><i class="fas fa-handshake-angle" aria-hidden="true"></i></div>
+                        <span class="caiml-nav-text">Collaborations</span>
+                        <i class="fas fa-chevron-down caiml-accordion-chevron" aria-hidden="true"></i>
+                    </button>
+                    <div class="collapse caiml-drawer-submenu show" id="caimlCollabCollapse">
+                        <div class="caiml-submenu-inner">
+                            <a href="meity.php" class="caiml-sub-link">
+                                <span><i class="fas fa-landmark me-2 small" aria-hidden="true"></i>MeitY Initiatives</span>
+                            </a>
+                            <a href="hadp.php" class="caiml-sub-link" aria-current="page">
+                                <span><i class="fas fa-seedling me-2 small" aria-hidden="true"></i>HADP Kashmir</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="caiml-drawer-accordion-group">
+                    <button class="caiml-drawer-accordion-btn" type="button" data-bs-toggle="collapse" data-bs-target="#caimlPortalCollapse" aria-expanded="false" aria-controls="caimlPortalCollapse">
+                        <div class="caiml-nav-icon"><i class="fas fa-id-card-clip" aria-hidden="true"></i></div>
+                        <span class="caiml-nav-text">Student Portal Hub</span>
+                        <i class="fas fa-chevron-down caiml-accordion-chevron" aria-hidden="true"></i>
+                    </button>
+                    <div class="collapse caiml-drawer-submenu" id="caimlPortalCollapse">
+                        <div class="caiml-submenu-inner">
+                                                            <a href="student/login.php" class="caiml-sub-link">
+                                    <span><i class="fas fa-right-to-bracket me-2 small" aria-hidden="true"></i>Student Sign In</span>
+                                </a>
+                                <a href="student/register.php" class="caiml-sub-link">
+                                    <span><i class="fas fa-user-plus me-2 small" aria-hidden="true"></i>Create Account</span>
+                                </a>
+                                                    </div>
+                    </div>
+                </div>
+
+                <div class="caiml-drawer-section-label mt-3">UPDATES &amp; CONNECT</div>
+
+                <a href="notifications.php" class="caiml-drawer-link">
+                    <div class="caiml-nav-icon"><i class="fas fa-bell" aria-hidden="true"></i></div>
+                    <span class="caiml-nav-text">Notifications &amp; Circulars</span>
+                    <span class="caiml-dot-pulse ms-auto me-2" aria-hidden="true"></span>
+                    <i class="fas fa-chevron-right caiml-nav-arrow" aria-hidden="true"></i>
+                </a>
+
+                <a href="contact.php" class="caiml-drawer-link">
+                    <div class="caiml-nav-icon"><i class="fas fa-headset" aria-hidden="true"></i></div>
+                    <span class="caiml-nav-text">Contact &amp; Helpdesk</span>
+                    <i class="fas fa-chevron-right caiml-nav-arrow" aria-hidden="true"></i>
+                </a>
+            </nav>
+
+            <!-- Drawer Bottom Info Card -->
+            <div class="caiml-drawer-footer mt-4 p-3">
+                <div class="d-flex align-items-center gap-2 mb-2">
+                    <span class="caiml-live-indicator" aria-hidden="true"></span>
+                    <span class="small fw-bold text-dark" style="font-size: 0.8rem; letter-spacing: 0.3px;">SKUAST-K SHALIMAR CAMPUS</span>
+                </div>
+                <div class="d-flex flex-column gap-1" style="font-size: 0.8rem;">
+                    <a href="tel:01942461271" class="text-muted text-decoration-none d-flex align-items-center gap-2 hover-emerald">
+                        <i class="fas fa-phone small text-emerald" aria-hidden="true"></i> 0194-2461271
+                    </a>
+                    <a href="mailto:caiml@skuastk.org" class="text-muted text-decoration-none d-flex align-items-center gap-2 hover-emerald">
+                        <i class="fas fa-envelope small text-emerald" aria-hidden="true"></i> caiml@skuastk.org
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+        <main id="main-content" tabindex="-1">
+    
+<!-- HADP Hero Header -->
+<section class="page-hero">
+    <div class="container text-center hero-cascade">
+        <span class="badge-tech badge-tech-gold mb-2"><i class="fas fa-seedling" aria-hidden="true"></i> J&amp;K UT Govt Flagship Mission</span>
+        <h1 class="fw-bold gradient-text-navy-indigo">HADP Technological Initiatives</h1>
+        <p class="page-hero-lead mb-0">
+            Holistic Agriculture Development Program &mdash; driving sustainable Agri-Tech transformation, precision telemetry, and farmer empowerment across Jammu &amp; Kashmir.
+        </p>
+    </div>
+</section>
+
+<div class="container py-5">
+    <!-- Flagship Mandate Card -->
+    <div class="glass-card tilt-card p-4 p-lg-5 mb-5 border-0 shadow-sm" style="border-left: 4px solid var(--accent-gold) !important;">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+                <span class="badge-tech badge-tech-gold mb-2"><i class="fas fa-landmark"></i> Institutional Mandate</span>
+                <h3 class="fw-bold text-dark mb-3" style="font-size: 1.6rem;">Technological Brain of the ₹5,013 Crore Agriculture Mission</h3>
+                <p class="text-secondary lead mb-3" style="font-size: 1.05rem; line-height: 1.75;">
+                    The Holistic Agriculture Development Program (HADP), approved by the Government of Jammu & Kashmir, encompasses 29 visionary projects. SKUAST-Kashmir's CAIML leads the implementation of artificial intelligence, sensor networks, cloud decision support, and digital farmer registries.
+                </p>
+                <div class="row g-3 pt-2">
+                    <div class="col-sm-6">
+                        <div class="d-flex align-items-center gap-2">
+                            <i class="fas fa-check-circle text-emerald"></i>
+                            <span class="small fw-semibold text-dark">Orchard Health Digitization</span>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="d-flex align-items-center gap-2">
+                            <i class="fas fa-check-circle text-emerald"></i>
+                            <span class="small fw-semibold text-dark">Automated Weather & Frost Stations</span>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="d-flex align-items-center gap-2">
+                            <i class="fas fa-check-circle text-emerald"></i>
+                            <span class="small fw-semibold text-dark">Drone Spraying Logistics</span>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="d-flex align-items-center gap-2">
+                            <i class="fas fa-check-circle text-emerald"></i>
+                            <span class="small fw-semibold text-dark">Himalayan Agro-Ecological Models</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 text-center">
+                <div class="p-4 rounded-4" style="background: rgba(245, 158, 11, 0.05); border: 1px solid rgba(245, 158, 11, 0.2);">
+                    <div class="icon-box-3d mx-auto mb-3" style="width: 70px; height: 70px; background: rgba(245, 158, 11, 0.15); color: var(--accent-gold); font-size: 1.8rem;">
+                        <i class="fas fa-shield-halved"></i>
+                    </div>
+                    <h5 class="fw-bold text-dark mb-1">Government of J&K</h5>
+                    <p class="small text-muted mb-3">Agriculture Production Department &amp; SKUAST-Kashmir Alliance.</p>
+                    <a href="projects.php" class="btn btn-sm btn-luxury-primary rounded-pill px-4 py-2 fw-semibold">View All Projects</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4 Key Technology Intervention Cards -->
+    <div class="text-center mb-5">
+        <span class="badge-tech mb-2"><i class="fas fa-microchip"></i> Key Interventions</span>
+        <h2 class="fw-bold gradient-text-navy-indigo mb-2">CAIML's HADP Technology Pillars</h2>
+        <p class="text-muted" style="max-width: 600px; margin: 0 auto;">Direct engineering solutions deployed to modernize farming across all 20 districts of J&K.</p>
+    </div>
+
+    <div class="row g-4 mb-5">
+        <!-- Pillar 1 -->
+        <div class="col-md-6 col-lg-3">
+            <div class="glass-card tilt-card h-100 p-4 d-flex flex-column justify-content-between">
+                <div>
+                    <div class="icon-box-3d mb-3" style="width: 50px; height: 50px; background: rgba(5, 150, 105, 0.12); color: var(--accent-emerald); font-size: 1.3rem;">
+                        <i class="fas fa-apple-whole"></i>
+                    </div>
+                    <h5 class="fw-bold text-dark mb-2">High-Density Apple Monitoring</h5>
+                    <p class="text-muted small mb-0">Canopy volume quantification, bloom density counting, and yield estimation through computer vision and drone cameras.</p>
+                </div>
+                <div class="pt-3 mt-3 border-top">
+                    <span class="badge bg-emerald-subtle text-emerald small fw-bold">Orchard Vision</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="col-md-6 col-lg-3">
+            <div class="glass-card tilt-card h-100 p-4 d-flex flex-column justify-content-between">
+                <div>
+                    <div class="icon-box-3d mb-3" style="width: 50px; height: 50px; background: rgba(245, 158, 11, 0.15); color: var(--accent-gold); font-size: 1.3rem;">
+                        <i class="fas fa-cloud-sun-rain"></i>
+                    </div>
+                    <h5 class="fw-bold text-dark mb-2">Smart IoT Weather Stations</h5>
+                    <p class="text-muted small mb-0">Solar-powered edge weather nodes monitoring soil telemetry, relative humidity, and frost risk for real-time alerts.</p>
+                </div>
+                <div class="pt-3 mt-3 border-top">
+                    <span class="badge bg-gold-subtle text-gold small fw-bold">Telemetry Nodes</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="col-md-6 col-lg-3">
+            <div class="glass-card tilt-card h-100 p-4 d-flex flex-column justify-content-between">
+                <div>
+                    <div class="icon-box-3d mb-3" style="width: 50px; height: 50px; background: rgba(13, 148, 136, 0.12); color: #0d9488; font-size: 1.3rem;">
+                        <i class="fas fa-helicopter" aria-hidden="true"></i>
+                    </div>
+                    <h5 class="fw-bold text-dark mb-2">UAV Spraying Fleet</h5>
+                    <p class="text-muted small mb-0">Automated drone routing protocols for pesticide micro-dosing, reducing chemical exposure by 70% while safeguarding hillside orchards.</p>
+                </div>
+                <div class="pt-3 mt-3 border-top">
+                    <span class="badge bg-light text-dark small fw-bold border">Agri-Robotics</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pillar 4 -->
+        <div class="col-md-6 col-lg-3">
+            <div class="glass-card tilt-card h-100 p-4 d-flex flex-column justify-content-between">
+                <div>
+                    <div class="icon-box-3d mb-3" style="width: 50px; height: 50px; background: rgba(5, 150, 105, 0.12); color: var(--accent-emerald); font-size: 1.3rem;">
+                        <i class="fas fa-mobile-screen-button"></i>
+                    </div>
+                    <h5 class="fw-bold text-dark mb-2">Mobile Advisory DSS</h5>
+                    <p class="text-muted small mb-0">AI decision support app providing vernacular language recommendations for irrigation timing, spray schedules, and market linkages.</p>
+                </div>
+                <div class="pt-3 mt-3 border-top">
+                    <span class="badge bg-emerald-subtle text-emerald small fw-bold">Farmer Portal</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Impact Numbers Strip -->
+    <div class="row g-3 text-center mb-5">
+        <div class="col-md-3 col-6">
+            <div class="glass-card tilt-card p-4 h-100 d-flex flex-column justify-content-center align-items-center">
+                <h2 class="fw-bold gradient-text-navy-indigo mb-1">29</h2>
+                <span class="small text-muted fw-semibold text-uppercase d-block">Approved Projects</span>
+            </div>
+        </div>
+        <div class="col-md-3 col-6">
+            <div class="glass-card tilt-card p-4 h-100 d-flex flex-column justify-content-center align-items-center">
+                <h2 class="fw-bold gradient-text-gold mb-1">₹5,013 Cr</h2>
+                <span class="small text-muted fw-semibold text-uppercase d-block">Total Allocation</span>
+            </div>
+        </div>
+        <div class="col-md-3 col-6">
+            <div class="glass-card tilt-card p-4 h-100 d-flex flex-column justify-content-center align-items-center">
+                <h2 class="fw-bold gradient-text-navy-indigo mb-1">20</h2>
+                <span class="small text-muted fw-semibold text-uppercase d-block">Districts Covered</span>
+            </div>
+        </div>
+        <div class="col-md-3 col-6">
+            <div class="glass-card tilt-card p-4 h-100 d-flex flex-column justify-content-center align-items-center">
+                <h2 class="fw-bold gradient-text-emerald mb-1">2.5 Lakh+</h2>
+                <span class="small text-muted fw-semibold text-uppercase d-block">Farmers Impacted</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Action Card -->
+    <div class="glass-card tilt-card p-4 p-md-5 text-center text-white" style="background: linear-gradient(135deg, #071f16 0%, #064e3b 100%) !important;">
+        <h3 class="fw-bold text-white mb-2" style="color: #ffffff !important;">Learn More About HADP Collaborations</h3>
+        <p class="lead mb-4 mx-auto" style="max-width: 650px; color: #e2e8f0 !important;">Connect with our project coordinators for collaborative research, technical inquiries, or farmer training programs.</p>
+        <div class="d-flex flex-wrap justify-content-center gap-3">
+            <a href="contact.php" class="btn btn-luxury-primary px-4 py-2 fw-bold">Contact Project Cell</a>
+            <a href="projects.php" class="btn btn-luxury-outline px-4 py-2 fw-bold text-white border-white">Explore All Projects</a>
+        </div>
+    </div>
+</div>
+
+        </main>
+    
+    <!-- Floating Back-to-Top Control -->
+    <button type="button" id="backToTopBtn" class="back-to-top" aria-label="Back to top" aria-hidden="true" tabindex="-1">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <!-- Native Public Spotlight Quick-Jump Dialog (Ctrl+K) -->
+        <dialog id="caimlSpotlightDialog" class="caiml-spotlight-dialog" closedby="any" aria-labelledby="caimlSpotlightTitle">
+        <div class="caiml-spotlight-box">
+            <div class="caiml-spotlight-header">
+                <i class="fas fa-magnifying-glass caiml-spotlight-icon" aria-hidden="true"></i>
+                <label for="caimlSpotlightInput" id="caimlSpotlightTitle" class="visually-hidden">Quick search across CAIML SKUAST-K</label>
+                <input type="search"
+                       id="caimlSpotlightInput"
+                       class="caiml-spotlight-input"
+                       placeholder="Search programmes, labs, faculty, research, or portals..."
+                       autocomplete="off"
+                       spellcheck="false">
+                <button type="button" class="caiml-spotlight-close" data-spotlight-close aria-label="Close quick search">
+                    <span>Esc</span>
+                </button>
+            </div>
+            <div class="caiml-spotlight-results" id="caimlSpotlightResults" role="listbox" aria-label="Quick search results">
+                                    <a href="index.php"
+                       class="caiml-spotlight-item is-focused"
+                       role="option"
+                       aria-selected="true"
+                       data-spotlight-item
+                       data-spotlight-search="explore caiml home home start landing overview hero">
+                        <span class="caiml-spotlight-item-icon"><i class="fas fa-house" aria-hidden="true"></i></span>
+                        <span class="caiml-spotlight-item-text">
+                            <strong>CAIML Home</strong>
+                            <small>Explore</small>
+                        </span>
+                        <i class="fas fa-arrow-right caiml-spotlight-item-go" aria-hidden="true"></i>
+                    </a>
+                                    <a href="about.php"
+                       class="caiml-spotlight-item"
+                       role="option"
+                       aria-selected="false"
+                       data-spotlight-item
+                       data-spotlight-search="explore about caiml skuast-k about vision mission history directorate">
+                        <span class="caiml-spotlight-item-icon"><i class="fas fa-building-columns" aria-hidden="true"></i></span>
+                        <span class="caiml-spotlight-item-text">
+                            <strong>About CAIML SKUAST-K</strong>
+                            <small>Explore</small>
+                        </span>
+                        <i class="fas fa-arrow-right caiml-spotlight-item-go" aria-hidden="true"></i>
+                    </a>
+                                    <a href="academics.php"
+                       class="caiml-spotlight-item"
+                       role="option"
+                       aria-selected="false"
+                       data-spotlight-item
+                       data-spotlight-search="academics academics overview academics education degrees curriculum">
+                        <span class="caiml-spotlight-item-icon"><i class="fas fa-graduation-cap" aria-hidden="true"></i></span>
+                        <span class="caiml-spotlight-item-text">
+                            <strong>Academics Overview</strong>
+                            <small>Academics</small>
+                        </span>
+                        <i class="fas fa-arrow-right caiml-spotlight-item-go" aria-hidden="true"></i>
+                    </a>
+                                    <a href="btech_ai.php"
+                       class="caiml-spotlight-item"
+                       role="option"
+                       aria-selected="false"
+                       data-spotlight-item
+                       data-spotlight-search="academics b.tech in ai in agriculture btech degree iit mandi jee admission syllabus">
+                        <span class="caiml-spotlight-item-icon"><i class="fas fa-brain" aria-hidden="true"></i></span>
+                        <span class="caiml-spotlight-item-text">
+                            <strong>B.Tech in AI in Agriculture</strong>
+                            <small>Academics</small>
+                        </span>
+                        <i class="fas fa-arrow-right caiml-spotlight-item-go" aria-hidden="true"></i>
+                    </a>
+                                    <a href="short_term_courses.php"
+                       class="caiml-spotlight-item"
+                       role="option"
+                       aria-selected="false"
+                       data-spotlight-item
+                       data-spotlight-search="academics short term courses short term certificate python gis iot">
+                        <span class="caiml-spotlight-item-icon"><i class="fas fa-certificate" aria-hidden="true"></i></span>
+                        <span class="caiml-spotlight-item-text">
+                            <strong>Short Term Courses</strong>
+                            <small>Academics</small>
+                        </span>
+                        <i class="fas fa-arrow-right caiml-spotlight-item-go" aria-hidden="true"></i>
+                    </a>
+                                    <a href="industry_programme.php"
+                       class="caiml-spotlight-item"
+                       role="option"
+                       aria-selected="false"
+                       data-spotlight-item
+                       data-spotlight-search="academics industry oriented programme industry experiential training orchards uav">
+                        <span class="caiml-spotlight-item-icon"><i class="fas fa-industry" aria-hidden="true"></i></span>
+                        <span class="caiml-spotlight-item-text">
+                            <strong>Industry Oriented Programme</strong>
+                            <small>Academics</small>
+                        </span>
+                        <i class="fas fa-arrow-right caiml-spotlight-item-go" aria-hidden="true"></i>
+                    </a>
+                                    <a href="skill_development.php"
+                       class="caiml-spotlight-item"
+                       role="option"
+                       aria-selected="false"
+                       data-spotlight-item
+                       data-spotlight-search="academics skill development trainings skill youth workshops hands-on training">
+                        <span class="caiml-spotlight-item-icon"><i class="fas fa-bolt" aria-hidden="true"></i></span>
+                        <span class="caiml-spotlight-item-text">
+                            <strong>Skill Development Trainings</strong>
+                            <small>Academics</small>
+                        </span>
+                        <i class="fas fa-arrow-right caiml-spotlight-item-go" aria-hidden="true"></i>
+                    </a>
+                                    <a href="courses.php"
+                       class="caiml-spotlight-item"
+                       role="option"
+                       aria-selected="false"
+                       data-spotlight-item
+                       data-spotlight-search="academics online courses (lms) online lms self paced videos quizzes certificate">
+                        <span class="caiml-spotlight-item-icon"><i class="fas fa-laptop-code" aria-hidden="true"></i></span>
+                        <span class="caiml-spotlight-item-text">
+                            <strong>Online Courses (LMS)</strong>
+                            <small>Academics</small>
+                        </span>
+                        <i class="fas fa-arrow-right caiml-spotlight-item-go" aria-hidden="true"></i>
+                    </a>
+                                    <a href="faculty.php"
+                       class="caiml-spotlight-item"
+                       role="option"
+                       aria-selected="false"
+                       data-spotlight-item
+                       data-spotlight-search="people faculty &amp; scientists faculty professors doctors core team calendar">
+                        <span class="caiml-spotlight-item-icon"><i class="fas fa-chalkboard-user" aria-hidden="true"></i></span>
+                        <span class="caiml-spotlight-item-text">
+                            <strong>Faculty &amp; Scientists</strong>
+                            <small>People</small>
+                        </span>
+                        <i class="fas fa-arrow-right caiml-spotlight-item-go" aria-hidden="true"></i>
+                    </a>
+                                    <a href="research_overview.php"
+                       class="caiml-spotlight-item"
+                       role="option"
+                       aria-selected="false"
+                       data-spotlight-item
+                       data-spotlight-search="research research overview research domains vision robotics bioinformatics">
+                        <span class="caiml-spotlight-item-icon"><i class="fas fa-atom" aria-hidden="true"></i></span>
+                        <span class="caiml-spotlight-item-text">
+                            <strong>Research Overview</strong>
+                            <small>Research</small>
+                        </span>
+                        <i class="fas fa-arrow-right caiml-spotlight-item-go" aria-hidden="true"></i>
+                    </a>
+                                    <a href="projects.php"
+                       class="caiml-spotlight-item"
+                       role="option"
+                       aria-selected="false"
+                       data-spotlight-item
+                       data-spotlight-search="research sponsored research projects projects grants funded meity hadp">
+                        <span class="caiml-spotlight-item-icon"><i class="fas fa-diagram-project" aria-hidden="true"></i></span>
+                        <span class="caiml-spotlight-item-text">
+                            <strong>Sponsored Research Projects</strong>
+                            <small>Research</small>
+                        </span>
+                        <i class="fas fa-arrow-right caiml-spotlight-item-go" aria-hidden="true"></i>
+                    </a>
+                                    <a href="publications.php"
+                       class="caiml-spotlight-item"
+                       role="option"
+                       aria-selected="false"
+                       data-spotlight-item
+                       data-spotlight-search="research research publications publications papers journals ieee springer">
+                        <span class="caiml-spotlight-item-icon"><i class="fas fa-book-open" aria-hidden="true"></i></span>
+                        <span class="caiml-spotlight-item-text">
+                            <strong>Research Publications</strong>
+                            <small>Research</small>
+                        </span>
+                        <i class="fas fa-arrow-right caiml-spotlight-item-go" aria-hidden="true"></i>
+                    </a>
+                                    <a href="patents.php"
+                       class="caiml-spotlight-item"
+                       role="option"
+                       aria-selected="false"
+                       data-spotlight-item
+                       data-spotlight-search="research patents &amp; intellectual property patents ip filings granted innovations">
+                        <span class="caiml-spotlight-item-icon"><i class="fas fa-award" aria-hidden="true"></i></span>
+                        <span class="caiml-spotlight-item-text">
+                            <strong>Patents &amp; Intellectual Property</strong>
+                            <small>Research</small>
+                        </span>
+                        <i class="fas fa-arrow-right caiml-spotlight-item-go" aria-hidden="true"></i>
+                    </a>
+                                    <a href="technologies.php"
+                       class="caiml-spotlight-item"
+                       role="option"
+                       aria-selected="false"
+                       data-spotlight-item
+                       data-spotlight-search="research technologies developed technologies models hardware drones sensors">
+                        <span class="caiml-spotlight-item-icon"><i class="fas fa-microchip" aria-hidden="true"></i></span>
+                        <span class="caiml-spotlight-item-text">
+                            <strong>Technologies Developed</strong>
+                            <small>Research</small>
+                        </span>
+                        <i class="fas fa-arrow-right caiml-spotlight-item-go" aria-hidden="true"></i>
+                    </a>
+                                    <a href="facilities.php"
+                       class="caiml-spotlight-item"
+                       role="option"
+                       aria-selected="false"
+                       data-spotlight-item
+                       data-spotlight-search="facilities research laboratories labs gpu nvidia hpc supercomputer drone fab">
+                        <span class="caiml-spotlight-item-icon"><i class="fas fa-server" aria-hidden="true"></i></span>
+                        <span class="caiml-spotlight-item-text">
+                            <strong>Research Laboratories</strong>
+                            <small>Facilities</small>
+                        </span>
+                        <i class="fas fa-arrow-right caiml-spotlight-item-go" aria-hidden="true"></i>
+                    </a>
+                                    <a href="services.php"
+                       class="caiml-spotlight-item"
+                       role="option"
+                       aria-selected="false"
+                       data-spotlight-item
+                       data-spotlight-search="facilities technical services services 3d printing cnc drone mapping hpc">
+                        <span class="caiml-spotlight-item-icon"><i class="fas fa-cogs" aria-hidden="true"></i></span>
+                        <span class="caiml-spotlight-item-text">
+                            <strong>Technical Services</strong>
+                            <small>Facilities</small>
+                        </span>
+                        <i class="fas fa-arrow-right caiml-spotlight-item-go" aria-hidden="true"></i>
+                    </a>
+                                    <a href="book_facility.php"
+                       class="caiml-spotlight-item"
+                       role="option"
+                       aria-selected="false"
+                       data-spotlight-item
+                       data-spotlight-search="facilities book a facility book booking reserve lab gpu drone 3d print">
+                        <span class="caiml-spotlight-item-icon"><i class="fas fa-calendar-check" aria-hidden="true"></i></span>
+                        <span class="caiml-spotlight-item-text">
+                            <strong>Book a Facility</strong>
+                            <small>Facilities</small>
+                        </span>
+                        <i class="fas fa-arrow-right caiml-spotlight-item-go" aria-hidden="true"></i>
+                    </a>
+                                    <a href="meity.php"
+                       class="caiml-spotlight-item"
+                       role="option"
+                       aria-selected="false"
+                       data-spotlight-item
+                       data-spotlight-search="partners meity initiatives meity agri excellence government india grant">
+                        <span class="caiml-spotlight-item-icon"><i class="fas fa-landmark" aria-hidden="true"></i></span>
+                        <span class="caiml-spotlight-item-text">
+                            <strong>MeitY Initiatives</strong>
+                            <small>Partners</small>
+                        </span>
+                        <i class="fas fa-arrow-right caiml-spotlight-item-go" aria-hidden="true"></i>
+                    </a>
+                                    <a href="hadp.php"
+                       class="caiml-spotlight-item"
+                       role="option"
+                       aria-selected="false"
+                       data-spotlight-item
+                       data-spotlight-search="partners hadp kashmir programme hadp holistic agriculture development kashmir">
+                        <span class="caiml-spotlight-item-icon"><i class="fas fa-seedling" aria-hidden="true"></i></span>
+                        <span class="caiml-spotlight-item-text">
+                            <strong>HADP Kashmir Programme</strong>
+                            <small>Partners</small>
+                        </span>
+                        <i class="fas fa-arrow-right caiml-spotlight-item-go" aria-hidden="true"></i>
+                    </a>
+                                    <a href="student.php"
+                       class="caiml-spotlight-item"
+                       role="option"
+                       aria-selected="false"
+                       data-spotlight-item
+                       data-spotlight-search="students student corner &amp; admissions student corner apply admissions fellowship">
+                        <span class="caiml-spotlight-item-icon"><i class="fas fa-user-graduate" aria-hidden="true"></i></span>
+                        <span class="caiml-spotlight-item-text">
+                            <strong>Student Corner &amp; Admissions</strong>
+                            <small>Students</small>
+                        </span>
+                        <i class="fas fa-arrow-right caiml-spotlight-item-go" aria-hidden="true"></i>
+                    </a>
+                                    <a href="assistantships.php"
+                       class="caiml-spotlight-item"
+                       role="option"
+                       aria-selected="false"
+                       data-spotlight-item
+                       data-spotlight-search="students assistantships &amp; fellowships assistantship fellowship stipend phd research">
+                        <span class="caiml-spotlight-item-icon"><i class="fas fa-hand-holding-heart" aria-hidden="true"></i></span>
+                        <span class="caiml-spotlight-item-text">
+                            <strong>Assistantships &amp; Fellowships</strong>
+                            <small>Students</small>
+                        </span>
+                        <i class="fas fa-arrow-right caiml-spotlight-item-go" aria-hidden="true"></i>
+                    </a>
+                                    <a href="apply.php"
+                       class="caiml-spotlight-item"
+                       role="option"
+                       aria-selected="false"
+                       data-spotlight-item
+                       data-spotlight-search="students apply for a course apply form registration admission course">
+                        <span class="caiml-spotlight-item-icon"><i class="fas fa-file-signature" aria-hidden="true"></i></span>
+                        <span class="caiml-spotlight-item-text">
+                            <strong>Apply for a Course</strong>
+                            <small>Students</small>
+                        </span>
+                        <i class="fas fa-arrow-right caiml-spotlight-item-go" aria-hidden="true"></i>
+                    </a>
+                                    <a href="notifications.php"
+                       class="caiml-spotlight-item"
+                       role="option"
+                       aria-selected="false"
+                       data-spotlight-item
+                       data-spotlight-search="updates notifications &amp; circulars notifications circulars notices pdf announcements">
+                        <span class="caiml-spotlight-item-icon"><i class="fas fa-bell" aria-hidden="true"></i></span>
+                        <span class="caiml-spotlight-item-text">
+                            <strong>Notifications &amp; Circulars</strong>
+                            <small>Updates</small>
+                        </span>
+                        <i class="fas fa-arrow-right caiml-spotlight-item-go" aria-hidden="true"></i>
+                    </a>
+                                    <a href="contact.php"
+                       class="caiml-spotlight-item"
+                       role="option"
+                       aria-selected="false"
+                       data-spotlight-item
+                       data-spotlight-search="connect contact &amp; location contact phone email shalimar campus map">
+                        <span class="caiml-spotlight-item-icon"><i class="fas fa-headset" aria-hidden="true"></i></span>
+                        <span class="caiml-spotlight-item-text">
+                            <strong>Contact &amp; Location</strong>
+                            <small>Connect</small>
+                        </span>
+                        <i class="fas fa-arrow-right caiml-spotlight-item-go" aria-hidden="true"></i>
+                    </a>
+                                    <a href="login.php"
+                       class="caiml-spotlight-item"
+                       role="option"
+                       aria-selected="false"
+                       data-spotlight-item
+                       data-spotlight-search="portal student &amp; faculty portal login login sign in student faculty portal dashboard">
+                        <span class="caiml-spotlight-item-icon"><i class="fas fa-right-to-bracket" aria-hidden="true"></i></span>
+                        <span class="caiml-spotlight-item-text">
+                            <strong>Student &amp; Faculty Portal Login</strong>
+                            <small>Portal</small>
+                        </span>
+                        <i class="fas fa-arrow-right caiml-spotlight-item-go" aria-hidden="true"></i>
+                    </a>
+                                <div class="caiml-spotlight-empty" id="caimlSpotlightEmpty" hidden>
+                    <i class="fas fa-compass mb-2" aria-hidden="true"></i>
+                    <div>No matching pages or programmes found.</div>
+                </div>
+            </div>
+            <div class="caiml-spotlight-footer">
+                <span><kbd>&uarr;</kbd> <kbd>&darr;</kbd> Navigate</span>
+                <span><kbd>Enter</kbd> Open</span>
+                <span><kbd>Esc</kbd> Close</span>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Centralized Accessible Polite Announcer -->
+    <div id="caimlLiveAnnouncer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- Footer -->
+    <footer class="caiml-footer text-white pt-5 pb-4">
+        <div class="container position-relative">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 mb-3">
+                    <div class="d-flex align-items-center gap-2 mb-3">
+                        <picture><source type="image/webp" srcset="assets/img/logo.webp"><img src="assets/img/logo.png" alt="CAIML Logo" loading="lazy" width="44" height="44" style="height: 44px; width: auto; filter: drop-shadow(0 2px 8px rgba(0,0,0,0.35));" decoding="async"></picture>                        <div>
+                            <h5 class="mb-0 text-white fw-bold pb-0">CAIML SKUAST-K</h5>
+                            <span class="small" style="color: #94a3b8; font-size: 0.78rem;">Centre of Excellence</span>
+                        </div>
+                    </div>
+                    <p class="small mb-3">
+                        Centre for Artificial Intelligence &amp; Machine Learning.<br>
+                        Spearheading ICT-driven innovations, robotics, precision telemetry, and autonomous intelligence in Himalayan agriculture.
+                    </p>
+                    <div class="footer-institution-pill">
+                        <span class="live-pulse-dot" aria-hidden="true"></span>
+                        <span>Shalimar Campus &middot; Srinagar, J&amp;K</span>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-3">
+                    <h5 class="text-white">Quick Links</h5>
+                    <ul class="list-unstyled footer-link-grid mb-0">
+                        <li><a href="index.php" class="text-decoration-none"><i class="fas fa-chevron-right me-2 text-warning small" aria-hidden="true"></i>Home</a></li>
+                        <li><a href="academics.php" class="text-decoration-none"><i class="fas fa-chevron-right me-2 text-warning small" aria-hidden="true"></i>Academic Programmes</a></li>
+                        <li><a href="facilities.php" class="text-decoration-none"><i class="fas fa-chevron-right me-2 text-warning small" aria-hidden="true"></i>Research Laboratories</a></li>
+                        <li><a href="services.php" class="text-decoration-none"><i class="fas fa-chevron-right me-2 text-warning small" aria-hidden="true"></i>Technical Services</a></li>
+                        <li><a href="faculty.php" class="text-decoration-none"><i class="fas fa-chevron-right me-2 text-warning small" aria-hidden="true"></i>People &amp; Faculty</a></li>
+                        <li><a href="publications.php" class="text-decoration-none"><i class="fas fa-chevron-right me-2 text-warning small" aria-hidden="true"></i>Publications</a></li>
+                        <li><a href="student.php" class="text-decoration-none"><i class="fas fa-chevron-right me-2 text-warning small" aria-hidden="true"></i>Student Corner</a></li>
+                        <li><a href="contact.php" class="text-decoration-none"><i class="fas fa-chevron-right me-2 text-warning small" aria-hidden="true"></i>Contact Directorate</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-12 mb-3">
+                    <h5 class="text-white">Contact Us</h5>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                        <span>Discovery Building, SKUAST-Kashmir, Shalimar Campus, Srinagar, J&amp;K — 190025</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                        <span>
+                            <a href="mailto:caiml@skuastk.org" class="text-decoration-none">caiml@skuastk.org</a>
+                            <span class="text-white-50 mx-1">/</span>
+                            <a href="mailto:s.rasool@skuastkashmir.ac.in" class="text-decoration-none">s.rasool@skuastkashmir.ac.in</a>
+                        </span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone-alt" aria-hidden="true"></i>
+                        <span>
+                            <a href="tel:+919932001527" class="text-decoration-none">+91-9932001527</a>
+                            <span class="text-white-50 mx-1">/</span>
+                            <a href="tel:01942461271" class="text-decoration-none">0194-2461271</a>
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="footer-bottom-bar d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 pt-1">
+                <p class="mb-0 small copyright-text">
+                    &copy; 2026 Centre for Artificial Intelligence &amp; Machine Learning (CAIML), SKUAST-K. All Rights Reserved.
+                </p>
+                <a href="admin/login.php" class="admin-link text-decoration-none small">
+                    <i class="fas fa-shield-alt me-1" aria-hidden="true"></i>Admin Portal
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS (Deprioritized so it never contends with hero LCP image or critical CSS) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" defer fetchpriority="low"></script>
+</body>
+
+</html>

@@ -1,0 +1,803 @@
+[
+  {
+    "name": "Seven Star Fruits Private Limited",
+    "type": "company",
+    "relationship": "signed MoU",
+    "description": "A university-disclosed MoU names Seven Star Fruits Private Limited and SKUAST-K as parties. The scanned agreement dates the signing to 24 January 2018.",
+    "url": "https://www.skuastkashmir.ac.in/frmPDF.aspx?FN=20_ranking-compressed.pdf#page=200",
+    "locator": "Annexure C7 and scanned MoU, PDF pp. 199–200",
+    "date": "2018-01-24"
+  },
+  {
+    "name": "Jammu and Kashmir Fruit and Vegetable Processing and Integrated Cold Chain Association",
+    "type": "association",
+    "relationship": "listed R&D relationship",
+    "description": "The university lists this organization in the private-sector R&D partnerships annex. The listed entry supplies no agreement date or specific project.",
+    "url": "https://www.skuastkashmir.ac.in/frmPDF.aspx?FN=20_ranking-compressed.pdf#page=199",
+    "locator": "Annexure C7, private-sector R&D partnership table",
+    "date": null
+  },
+  {
+    "name": "Biotech Consortium India Limited",
+    "type": "company",
+    "relationship": "listed R&D relationship",
+    "description": "The university lists this organization in the private-sector R&D partnerships annex. The listed entry supplies no agreement date or specific project.",
+    "url": "https://www.skuastkashmir.ac.in/frmPDF.aspx?FN=20_ranking-compressed.pdf#page=199",
+    "locator": "Annexure C7, private-sector R&D partnership table",
+    "date": null
+  },
+  {
+    "name": "H N Agri Serve Private Limited",
+    "type": "company",
+    "relationship": "listed R&D relationship",
+    "description": "The university lists this organization in the private-sector R&D partnerships annex. The listed entry supplies no agreement date or specific project.",
+    "url": "https://www.skuastkashmir.ac.in/frmPDF.aspx?FN=20_ranking-compressed.pdf#page=199",
+    "locator": "Annexure C7, private-sector R&D partnership table",
+    "date": null
+  },
+  {
+    "name": "Sickle Innovations Private Limited",
+    "type": "company",
+    "relationship": "listed R&D relationship",
+    "description": "The university lists this organization in the private-sector R&D partnerships annex. The listed entry supplies no agreement date or specific project.",
+    "url": "https://www.skuastkashmir.ac.in/frmPDF.aspx?FN=20_ranking-compressed.pdf#page=199",
+    "locator": "Annexure C7, private-sector R&D partnership table",
+    "date": null
+  },
+  {
+    "name": "Cytozyme Laboratories",
+    "type": "company",
+    "relationship": "listed R&D relationship",
+    "description": "The university lists this organization in the private-sector R&D partnerships annex. The listed entry supplies no agreement date or specific project.",
+    "url": "https://www.skuastkashmir.ac.in/frmPDF.aspx?FN=20_ranking-compressed.pdf#page=199",
+    "locator": "Annexure C7, private-sector R&D partnership table",
+    "date": null
+  },
+  {
+    "name": "Ayurvet Limited",
+    "type": "company",
+    "relationship": "listed R&D relationship",
+    "description": "The university lists this organization in the private-sector R&D partnerships annex. The listed entry supplies no agreement date or specific project. The source spells Ayurvet as “Avurvet” in its annex.",
+    "url": "https://www.skuastkashmir.ac.in/frmPDF.aspx?FN=20_ranking-compressed.pdf#page=199",
+    "locator": "Annexure C7, private-sector R&D partnership table",
+    "date": null
+  },
+  {
+    "name": "Invati Creations Private Limited",
+    "type": "company",
+    "relationship": "technology license",
+    "description": "The company signed a SKUAST-K technology licensing agreement for commercial distribution of a patented poultry-feed product. This source documents licensing, not later deployment.",
+    "url": "https://www.greaterkashmir.com/business/technology-transfer-skuast-k-commercialises-lactobacillus-based-probiotic-poultry-feed-for-nationwide-production/",
+    "locator": "Opening paragraphs, agreement signing",
+    "date": "2025-07-10"
+  },
+  {
+    "name": "Biotechnology Industry Research Assistance Council (BIRAC)",
+    "type": "government",
+    "relationship": "technology license signatory",
+    "description": "The council was represented as a signatory at the SKUAST-K and Invati Creations technology license signing.",
+    "url": "https://kashmirlife.net/skuast-k-licenses-landmark-poultry-probiotic-to-invati-creations-marks-new-era-in-animal-biotechnology-396665/",
+    "locator": "Signing ceremony report",
+    "date": "2025-07-10"
+  },
+  {
+    "name": "LuLu Group International",
+    "type": "company",
+    "relationship": "reported signed MoU",
+    "description": "The university press statement reports a signed market-linkage agreement at World Food India for J&K agripreneurs, self-help groups and producer organizations. The signing representative was CEO of its Fair Exports India division.",
+    "url": "https://thekashmirhorizon.com/2023/11/05/skuast-k-signs-mou-with-lulu-group-for-building-value-chain-for-kashmir-exports/",
+    "locator": "World Food India signing, opening paragraphs",
+    "date": "2023-11-04"
+  },
+  {
+    "name": "Khyber Greens Private Limited",
+    "type": "company",
+    "relationship": "reported signed MoU",
+    "description": "The parties signed an agreement for fodder seed production, feed quality and dissemination support.",
+    "url": "https://kashmirreader.com/2022/04/08/skuast-k-khyber-greens-to-work-for-profitable-fodder-farming/",
+    "locator": "Signing at Shalimar, April 2022",
+    "date": "2022-04"
+  },
+  {
+    "name": "Khyber Greens Private Limited",
+    "type": "company",
+    "relationship": "reported signed MoU",
+    "description": "An agreement reported on 9 August 2024 covered commercial silage production at KVK Ganderbal, Shuhama. The source also uses the spelling Khyber Green Private Limited.",
+    "url": "https://epaper.kashmirobserver.net/uploads/epaper/2024-08/66b735e8ec779.pdf#page=5",
+    "locator": "PDF p. 5, silage agreement",
+    "date": "2024-08-09"
+  },
+  {
+    "name": "Vivek PARC Foundation",
+    "type": "nonprofit",
+    "relationship": "reported signed MoU",
+    "description": "A university statement reports a signed agreement for farm technology, support to incubated startups and self-help groups, and sharing expertise in millet production, processing and marketing.",
+    "url": "https://greaterjammu.com/skuast-k-vivek-parc-foundation-signs-mou-for-collaboration-in-farm-and-farm-related-ventures/",
+    "locator": "Signing report and scope",
+    "date": null
+  },
+  {
+    "name": "Banday Impex Private Limited",
+    "type": "company",
+    "relationship": "campus recruitment",
+    "description": "Banday Impex conducted a SKUAST-K food technology placement drive, the university reported.",
+    "url": "https://risingkashmir.com/skuast-k-organises-placement-drive-for-food-technology-students/",
+    "locator": "University statement reproduced in coverage",
+    "date": "2024-01-13"
+  },
+  {
+    "name": "ICICI Foundation",
+    "type": "nonprofit",
+    "relationship": "campus recruitment",
+    "description": "ICICI Foundation conducted a campus placement drive with the university. Another local account identifies ICICI, Mumbai as the placement partner.",
+    "url": "https://epaperimages.blob.core.windows.net/statetimes/files/112022902141718.pdf#page=1",
+    "locator": "PDF p. 1, campus placement item",
+    "date": "2022-11"
+  },
+  {
+    "name": "Bio-Enzyme Entrepreneurs Academy of India",
+    "type": "association",
+    "relationship": "reported signed MoU",
+    "description": "The university reported signing an agreement for bio-enzyme entrepreneurship and joint training in waste-to-value practice.",
+    "url": "https://thekashmirimages.com/2026/09/07/skuast-k-to-train-students-farmers-in-waste-to-wealth-practices/",
+    "locator": "Signing report and training scope",
+    "date": "2026-09-07"
+  },
+  {
+    "name": "T-Hub",
+    "type": "nonprofit",
+    "relationship": "co-organized workshop",
+    "description": "The incubator and SKIIE held a two-day workshop on entrepreneurship and idea validation at the Shalimar campus.",
+    "url": "https://kashmirreader.com/2026/09/14/two-day-workshop-on-entrepreneurial-mindset-and-idea-validation-concludes-at-skuast-k/",
+    "locator": "Workshop organizers",
+    "date": "2026-09"
+  },
+  {
+    "name": "ISAP India Foundation",
+    "type": "nonprofit",
+    "relationship": "reported signed MoU",
+    "description": "At the campus interaction, the foundation signed an agreement with SKUAST-K’s Rural Business Incubation Centre to connect startups and producer organizations with field operations.",
+    "url": "https://brighterkashmir.com/news/skuast-k-signs-mou-with-isap-india-foundation-85704.html",
+    "locator": "Signing report",
+    "date": "2026-03-25"
+  },
+  {
+    "name": "ISAP India Foundation",
+    "type": "nonprofit",
+    "relationship": "listed knowledge partner",
+    "description": "The foundation’s annual report names SKUAST-K’s RBIC in Kashmir as a knowledge and academic partner.",
+    "url": "https://www.isapindia.org/assets/templates/isap/images/report/Annual-Report-23-24.pdf#page=29",
+    "locator": "Partners and geography, p. 29",
+    "date": null
+  },
+  {
+    "name": "OCP Foundation",
+    "type": "nonprofit",
+    "relationship": "exploratory meeting",
+    "description": "Representatives joined a SKUAST-K meeting to discuss sustainable agriculture and possible collaborations. The signed agreement described in the same article was with ISAP India Foundation.",
+    "url": "https://brighterkashmir.com/news/skuast-k-signs-mou-with-isap-india-foundation-85704.html",
+    "locator": "International knowledge-exchange discussion",
+    "date": "2026-03-25"
+  },
+  {
+    "name": "OCP Support Services Private Limited",
+    "type": "company",
+    "relationship": "exploratory meeting",
+    "description": "The regional company’s director joined the interaction at SKUAST-K about possible collaborations. The reported agreement was with ISAP India Foundation.",
+    "url": "https://in.linkedin.com/in/bharat-raj-choudhary-aa3791191",
+    "locator": "Public account of ISAP signatory, meeting description",
+    "date": "2026-03-25"
+  },
+  {
+    "name": "HDFC Bank",
+    "type": "company",
+    "relationship": "educational exposure visit",
+    "description": "The bank’s CSR report names SKUAST and KVK Anantnag among the destinations of participant exposure visits organized under its Parivartan programme.",
+    "url": "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/2025-26/CSR_Booklet_2025-26_Jammu_and_Kashmir.pdf#page=28",
+    "locator": "CSR booklet 2025–26, PDF p. 28, exposure visits",
+    "date": null
+  },
+  {
+    "name": "Hemaal NutriNuts Farmer Producer Company Limited",
+    "type": "company",
+    "relationship": "educational exposure visit",
+    "description": "The farmer producer company co-organized member visits to research centres including SKUAST and KVK Anantnag, according to HDFC Bank’s report.",
+    "url": "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/2025-26/CSR_Booklet_2025-26_Jammu_and_Kashmir.pdf#page=28",
+    "locator": "CSR booklet 2025–26, PDF p. 28, exposure visits",
+    "date": null
+  },
+  {
+    "name": "Jammu and Kashmir Entrepreneurship Development Institute (JKEDI)",
+    "type": "government",
+    "relationship": "published MoU",
+    "description": "A publicly available agreement names JKEDI and SKUAST-K as parties to institutional cooperation on entrepreneurship.",
+    "url": "https://www.startupjk.com/assets/dbrap/mous/Srinagar_mou2.pdf#page=2",
+    "locator": "MoU preamble and parties",
+    "date": null
+  },
+  {
+    "name": "Foundation for Innovation and Technology Transfer (IIT Delhi)",
+    "type": "nonprofit",
+    "relationship": "listed incubation partner",
+    "description": "SKIIE identifies IIT Delhi’s FIIT as a partner for mentorship and industry linkages.",
+    "url": "https://skiie.co.in/about",
+    "locator": "About SKIIE, funded programmes and partners",
+    "date": null
+  },
+  {
+    "name": "IIM Jammu Srinagar Campus Innovation Hub",
+    "type": "university",
+    "relationship": "reported signed MoU",
+    "description": "IIM Jammu’s Srinagar Innovation Hub reports signing an agreement with SKIIE under Mission YUVA covering incubation, mentorship and technical support.",
+    "url": "https://www.linkedin.com/posts/iim-jammu-srinagar-campus-7103a7312_iimjammu-iimsrinagar-innovationhub-activity-7500480015743205376-qFIg",
+    "locator": "IIM Jammu Srinagar campus announcement",
+    "date": "2026-08"
+  },
+  {
+    "name": "FaimFarms Private Limited",
+    "type": "company",
+    "relationship": "incubated startup",
+    "description": "The student-led startup was mentored under SKIIE and received a grant separately from ICAR-Pusa, according to a university statement reproduced by the publication.",
+    "url": "https://www.thebetterkashmir.com/young-innovators-skuast-k-student-start-up-bags-%E2%82%B95-lakh-grant-in-aid/",
+    "locator": "Startup and mentoring report",
+    "date": null
+  },
+  {
+    "name": "Multi-Tech Engineering Private Limited",
+    "type": "company",
+    "relationship": "project collaborator",
+    "description": "The Office of the Principal Scientific Adviser identifies this organization in the industry collaboration field for the SKUAST-K developed power-operated walnut cracker.",
+    "url": "https://psa.gov.in/CMS/web/sites/default/files/publication/RuTAG%20Annual%20Progress%20Report_2024-25.pdf#page=81",
+    "locator": "RuTAG 2024–25, PDF p. 81, industry collaboration field",
+    "date": null
+  },
+  {
+    "name": "The Kashmir Walnut Producers Cooperative Limited",
+    "type": "association",
+    "relationship": "project collaborator",
+    "description": "The Office of the Principal Scientific Adviser identifies this organization in the industry collaboration field for the SKUAST-K developed power-operated walnut cracker.",
+    "url": "https://psa.gov.in/CMS/web/sites/default/files/publication/RuTAG%20Annual%20Progress%20Report_2024-25.pdf#page=81",
+    "locator": "RuTAG 2024–25, PDF p. 81, industry collaboration field",
+    "date": null
+  },
+  {
+    "name": "Dassault Systèmes Foundation",
+    "type": "nonprofit",
+    "relationship": "project collaborator",
+    "description": "The Office of the Principal Scientific Adviser identifies this organization in the industry collaboration field for the SKUAST-K developed power-operated walnut cracker.",
+    "url": "https://psa.gov.in/CMS/web/sites/default/files/publication/RuTAG%20Annual%20Progress%20Report_2024-25.pdf#page=81",
+    "locator": "RuTAG 2024–25, PDF p. 81, industry collaboration field",
+    "date": null
+  },
+  {
+    "name": "Aarafh Foods and Spices",
+    "type": "company",
+    "relationship": "project collaborator",
+    "description": "The Office of the Principal Scientific Adviser lists this organization as a partner of the SKUAST-K RuTAG 2.0 centre.",
+    "url": "https://psa.gov.in/CMS/web/sites/default/files/publication/RuTAG%20Annual%20Progress%20Report_2024-25.pdf#page=19",
+    "locator": "RuTAG 2024–25, PDF p. 19, SKUAST-Kashmir centre collaborators",
+    "date": null
+  },
+  {
+    "name": "National Agricultural Cooperative Marketing Federation of India (NAFED)",
+    "type": "association",
+    "relationship": "project collaborator",
+    "description": "The Office of the Principal Scientific Adviser lists this organization as a partner of the SKUAST-K RuTAG 2.0 centre.",
+    "url": "https://psa.gov.in/CMS/web/sites/default/files/publication/RuTAG%20Annual%20Progress%20Report_2024-25.pdf#page=19",
+    "locator": "RuTAG 2024–25, PDF p. 19, SKUAST-Kashmir centre collaborators",
+    "date": null
+  },
+  {
+    "name": "National Institute of Food Technology, Entrepreneurship and Management, Kundli (NIFTEM-K)",
+    "type": "university",
+    "relationship": "project collaborator",
+    "description": "The Office of the Principal Scientific Adviser lists this organization as a partner of the SKUAST-K RuTAG 2.0 centre.",
+    "url": "https://psa.gov.in/CMS/web/sites/default/files/publication/RuTAG%20Annual%20Progress%20Report_2024-25.pdf#page=19",
+    "locator": "RuTAG 2024–25, PDF p. 19, SKUAST-Kashmir centre collaborators",
+    "date": null
+  },
+  {
+    "name": "Food Safety and Standards Authority of India (FSSAI)",
+    "type": "government",
+    "relationship": "project collaborator",
+    "description": "The Office of the Principal Scientific Adviser lists this organization as a partner of the SKUAST-K RuTAG 2.0 centre.",
+    "url": "https://psa.gov.in/CMS/web/sites/default/files/publication/RuTAG%20Annual%20Progress%20Report_2024-25.pdf#page=19",
+    "locator": "RuTAG 2024–25, PDF p. 19, SKUAST-Kashmir centre collaborators",
+    "date": null
+  },
+  {
+    "name": "Poshte Foods",
+    "type": "company",
+    "relationship": "joint event participant",
+    "description": "This enterprise’s founder presented venture experience at the SKUAST-K, SKIIE and MANAGE stakeholder event. The report establishes participation rather than a continuing partnership.",
+    "url": "https://www.manage.gov.in/managecia/images/SCP/Jammu%20%26%20Kashmir.pdf",
+    "locator": "Agri-Startup Stakeholders Connect, startup experience-sharing session",
+    "date": "2026-10-23"
+  },
+  {
+    "name": "Chota Nandi Tools Private Limited",
+    "type": "company",
+    "relationship": "joint event participant",
+    "description": "This enterprise’s founder presented venture experience at the SKUAST-K, SKIIE and MANAGE stakeholder event. The report establishes participation rather than a continuing partnership.",
+    "url": "https://www.manage.gov.in/managecia/images/SCP/Jammu%20%26%20Kashmir.pdf",
+    "locator": "Agri-Startup Stakeholders Connect, startup experience-sharing session",
+    "date": "2026-10-23"
+  },
+  {
+    "name": "K.R. Mushroom",
+    "type": "company",
+    "relationship": "joint event participant",
+    "description": "This enterprise’s founder presented venture experience at the SKUAST-K, SKIIE and MANAGE stakeholder event. The report establishes participation rather than a continuing partnership.",
+    "url": "https://www.manage.gov.in/managecia/images/SCP/Jammu%20%26%20Kashmir.pdf",
+    "locator": "Agri-Startup Stakeholders Connect, startup experience-sharing session",
+    "date": "2026-10-23"
+  },
+  {
+    "name": "Grassroots Innovations Augmentation Network (GIAN)",
+    "type": "nonprofit",
+    "relationship": "joint event participant",
+    "description": "The MANAGE report names a representative of the organization as a technical-session contributor at the event co-hosted with SKUAST-K and SKIIE.",
+    "url": "https://www.manage.gov.in/managecia/images/SCP/Jammu%20%26%20Kashmir.pdf",
+    "locator": "Agri-Startup Stakeholders Connect, technical sessions",
+    "date": "2026-10-23"
+  },
+  {
+    "name": "Agricultural and Processed Food Products Export Development Authority (APEDA)",
+    "type": "government",
+    "relationship": "joint event participant",
+    "description": "The MANAGE report names a representative of the organization as a technical-session contributor at the event co-hosted with SKUAST-K and SKIIE.",
+    "url": "https://www.manage.gov.in/managecia/images/SCP/Jammu%20%26%20Kashmir.pdf",
+    "locator": "Agri-Startup Stakeholders Connect, technical sessions",
+    "date": "2026-10-23"
+  },
+  {
+    "name": "Fruit Master Agro Fresh Private Limited",
+    "type": "company",
+    "relationship": "educational exposure visit",
+    "description": "Faculty of Agriculture students visited or were introduced to this enterprise at the Lassipora SIDCO industrial estate during their Rural Agricultural Work Experience study tour. No commercial or research agreement is stated. The visit ran 18–19 November.",
+    "url": "https://kashmirreader.com/2026/11/21/skuast-ks-rawe-students-explore-agri-preneurship-at-lassipora-industrial-estate/",
+    "locator": "Rural Agricultural Work Experience exposure visit report",
+    "date": "2026-11-18"
+  },
+  {
+    "name": "Hapico",
+    "type": "company",
+    "relationship": "educational exposure visit",
+    "description": "Faculty of Agriculture students visited or were introduced to this enterprise at the Lassipora SIDCO industrial estate during their Rural Agricultural Work Experience study tour. No commercial or research agreement is stated. The legal spelling and any match to the NIRF listing “Hapicco Pvt Ltd” remain unverified. The visit ran 18–19 November.",
+    "url": "https://kashmirreader.com/2026/11/21/skuast-ks-rawe-students-explore-agri-preneurship-at-lassipora-industrial-estate/",
+    "locator": "Rural Agricultural Work Experience exposure visit report",
+    "date": "2026-11-18"
+  },
+  {
+    "name": "KHT Foods",
+    "type": "company",
+    "relationship": "educational exposure visit",
+    "description": "Faculty of Agriculture students visited or were introduced to this enterprise at the Lassipora SIDCO industrial estate during their Rural Agricultural Work Experience study tour. No commercial or research agreement is stated. The visit ran 18–19 November.",
+    "url": "https://kashmirreader.com/2026/11/21/skuast-ks-rawe-students-explore-agri-preneurship-at-lassipora-industrial-estate/",
+    "locator": "Rural Agricultural Work Experience exposure visit report",
+    "date": "2026-11-18"
+  },
+  {
+    "name": "Lazzat Spices",
+    "type": "company",
+    "relationship": "educational exposure visit",
+    "description": "The Sopore processor hosted SKUAST-K Wadura students for on-site exposure to industrial operations under the Rural Agricultural Work Experience programme.",
+    "url": "https://www.knskashmir.com/lazzat-spices-hosts-skuast-k-wadura-students--offers-hands-on-exposure-to-spice-manufacturing-209674",
+    "locator": "Host and visit details",
+    "date": "2026-12-03"
+  },
+  {
+    "name": "Al Noor CA Store",
+    "type": "company",
+    "relationship": "educational exposure visit",
+    "description": "The university video records a visit to the named controlled-atmosphere store in Lassipora during an MSME-sponsored training programme.",
+    "url": "https://www.youtube.com/watch?v=VdHCOiW2nYg",
+    "locator": "SKUAST-K channel, visit title and programme description",
+    "date": "2026"
+  },
+  {
+    "name": "Aviana HV Bioscience",
+    "type": "company",
+    "relationship": "training contributor",
+    "description": "The university activity record names the company’s CEO as speaker for sessions of an existing university drone workshop.",
+    "url": "https://www.skiie.in/DownloadPdf/NahepActivities.pdf#page=9",
+    "locator": "NAHEP activities, April 2022, activities 7, 9 and 17",
+    "date": "2022-04"
+  },
+  {
+    "name": "GB Academy",
+    "type": "other",
+    "relationship": "training contributor",
+    "description": "A GB Academy instructor is named as speaker in university sessions on digital marketing and design.",
+    "url": "https://www.skiie.in/DownloadPdf/NahepActivities.pdf#page=9",
+    "locator": "NAHEP activities, April 2022, activities 10, 13 and 15",
+    "date": "2022-04"
+  },
+  {
+    "name": "Daskdan Innovation Private Limited",
+    "type": "company",
+    "relationship": "listed startup",
+    "description": "The university names this venture in its NIRF innovation return. This listing does not identify the support arrangement or establish product adoption. Certain corporate suffixes are clipped in the displayed table.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NIRF-Innovation2025.pdf#page=6",
+    "locator": "NIRF Innovation 2025, PDF p. 6, innovations at various stages of technology readiness",
+    "date": null
+  },
+  {
+    "name": "IAPS Agritech Private Limited",
+    "type": "company",
+    "relationship": "listed startup",
+    "description": "The university names this venture in its NIRF innovation return. This listing does not identify the support arrangement or establish product adoption. Certain corporate suffixes are clipped in the displayed table.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NIRF-Innovation2025.pdf#page=6",
+    "locator": "NIRF Innovation 2025, PDF p. 6, innovations at various stages of technology readiness",
+    "date": null
+  },
+  {
+    "name": "BB&GG LLP",
+    "type": "company",
+    "relationship": "listed startup",
+    "description": "The university names this venture in its NIRF innovation return. This listing does not identify the support arrangement or establish product adoption. Certain corporate suffixes are clipped in the displayed table.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NIRF-Innovation2025.pdf#page=6",
+    "locator": "NIRF Innovation 2025, PDF p. 6, innovations at various stages of technology readiness",
+    "date": null
+  },
+  {
+    "name": "Pherobank Technologies Private Limited",
+    "type": "company",
+    "relationship": "listed startup",
+    "description": "The university names this venture in its NIRF innovation return. This listing does not identify the support arrangement or establish product adoption. Certain corporate suffixes are clipped in the displayed table.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NIRF-Innovation2025.pdf#page=6",
+    "locator": "NIRF Innovation 2025, PDF p. 6, innovations at various stages of technology readiness",
+    "date": null
+  },
+  {
+    "name": "KashVet Innovations Private Limited",
+    "type": "company",
+    "relationship": "listed startup",
+    "description": "The university names this venture in its NIRF innovation return. This listing does not identify the support arrangement or establish product adoption. Certain corporate suffixes are clipped in the displayed table.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NIRF-Innovation2025.pdf#page=6",
+    "locator": "NIRF Innovation 2025, PDF p. 6, innovations at various stages of technology readiness",
+    "date": null
+  },
+  {
+    "name": "Just Order",
+    "type": "company",
+    "relationship": "listed startup",
+    "description": "The university names this venture in its NIRF innovation return. This listing does not identify the support arrangement or establish product adoption. Certain corporate suffixes are clipped in the displayed table.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NIRF-Innovation2025.pdf#page=6",
+    "locator": "NIRF Innovation 2025, PDF p. 6, innovations at various stages of technology readiness",
+    "date": null
+  },
+  {
+    "name": "Zeeba Biotech",
+    "type": "company",
+    "relationship": "listed startup",
+    "description": "The university names this venture in its NIRF innovation return. This listing does not identify the support arrangement or establish product adoption. Certain corporate suffixes are clipped in the displayed table.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NIRF-Innovation2025.pdf#page=6",
+    "locator": "NIRF Innovation 2025, PDF p. 6, innovations at various stages of technology readiness",
+    "date": null
+  },
+  {
+    "name": "Cashmir Biotech Private Limited",
+    "type": "company",
+    "relationship": "listed startup",
+    "description": "The university names this venture in its NIRF innovation return. This listing does not identify the support arrangement or establish product adoption. Certain corporate suffixes are clipped in the displayed table.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NIRF-Innovation2025.pdf#page=6",
+    "locator": "NIRF Innovation 2025, PDF p. 6, innovations at various stages of technology readiness",
+    "date": null
+  },
+  {
+    "name": "Organogreens",
+    "type": "company",
+    "relationship": "listed startup",
+    "description": "The university names this venture in its NIRF innovation return. This listing does not identify the support arrangement or establish product adoption. Certain corporate suffixes are clipped in the displayed table.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NIRF-Innovation2025.pdf#page=6",
+    "locator": "NIRF Innovation 2025, PDF p. 6, innovations at various stages of technology readiness",
+    "date": null
+  },
+  {
+    "name": "Al Hamdan Crafts Private Limited",
+    "type": "company",
+    "relationship": "listed startup",
+    "description": "The university names this venture in its NIRF innovation return. This listing does not identify the support arrangement or establish product adoption. Certain corporate suffixes are clipped in the displayed table.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NIRF-Innovation2025.pdf#page=6",
+    "locator": "NIRF Innovation 2025, PDF p. 6, innovations at various stages of technology readiness",
+    "date": null
+  },
+  {
+    "name": "ACell Imprint Private Limited",
+    "type": "company",
+    "relationship": "listed startup",
+    "description": "The university names this venture in its NIRF innovation return. This listing does not identify the support arrangement or establish product adoption. Certain corporate suffixes are clipped in the displayed table.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NIRF-Innovation2025.pdf#page=6",
+    "locator": "NIRF Innovation 2025, PDF p. 6, innovations at various stages of technology readiness",
+    "date": null
+  },
+  {
+    "name": "Farm Draft Equipment",
+    "type": "company",
+    "relationship": "listed startup",
+    "description": "The university names this venture in its NIRF innovation return. This listing does not identify the support arrangement or establish product adoption. Certain corporate suffixes are clipped in the displayed table.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NIRF-Innovation2025.pdf#page=6",
+    "locator": "NIRF Innovation 2025, PDF p. 6, innovations at various stages of technology readiness",
+    "date": null
+  },
+  {
+    "name": "Safa Biotech Private Limited",
+    "type": "company",
+    "relationship": "listed startup",
+    "description": "The university names this venture in its NIRF innovation return. This listing does not identify the support arrangement or establish product adoption. Certain corporate suffixes are clipped in the displayed table.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NIRF-Innovation2025.pdf#page=6",
+    "locator": "NIRF Innovation 2025, PDF p. 6, innovations at various stages of technology readiness",
+    "date": null
+  },
+  {
+    "name": "SeriDiet Innovations",
+    "type": "company",
+    "relationship": "listed startup",
+    "description": "The university names this venture in its NIRF innovation return. This listing does not identify the support arrangement or establish product adoption. Certain corporate suffixes are clipped in the displayed table.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NIRF-Innovation2025.pdf#page=6",
+    "locator": "NIRF Innovation 2025, PDF p. 6, innovations at various stages of technology readiness",
+    "date": null
+  },
+  {
+    "name": "Cashmir Herbal Innovationz",
+    "type": "company",
+    "relationship": "listed startup",
+    "description": "The university names this venture in its NIRF innovation return. This listing does not identify the support arrangement or establish product adoption. Certain corporate suffixes are clipped in the displayed table.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NIRF-Innovation2025.pdf#page=6",
+    "locator": "NIRF Innovation 2025, PDF p. 6, innovations at various stages of technology readiness",
+    "date": null
+  },
+  {
+    "name": "GreenFood Innovations",
+    "type": "company",
+    "relationship": "listed startup",
+    "description": "The university names this venture in its NIRF innovation return. This listing does not identify the support arrangement or establish product adoption. Certain corporate suffixes are clipped in the displayed table.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NIRF-Innovation2025.pdf#page=6",
+    "locator": "NIRF Innovation 2025, PDF p. 6, innovations at various stages of technology readiness",
+    "date": null
+  },
+  {
+    "name": "SeriKon Innovations",
+    "type": "company",
+    "relationship": "listed startup",
+    "description": "The university names this venture in its NIRF innovation return. This listing does not identify the support arrangement or establish product adoption. Certain corporate suffixes are clipped in the displayed table.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NIRF-Innovation2025.pdf#page=6",
+    "locator": "NIRF Innovation 2025, PDF p. 6, innovations at various stages of technology readiness",
+    "date": null
+  },
+  {
+    "name": "Cropcopter Innovations",
+    "type": "company",
+    "relationship": "listed startup",
+    "description": "The university names this venture in its NIRF innovation return. This listing does not identify the support arrangement or establish product adoption. Certain corporate suffixes are clipped in the displayed table.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NIRF-Innovation2025.pdf#page=6",
+    "locator": "NIRF Innovation 2025, PDF p. 6, innovations at various stages of technology readiness",
+    "date": null
+  },
+  {
+    "name": "Favaforte Private Limited",
+    "type": "company",
+    "relationship": "listed startup",
+    "description": "The university names this venture in its NIRF innovation return. This listing does not identify the support arrangement or establish product adoption. Certain corporate suffixes are clipped in the displayed table.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NIRF-Innovation2025.pdf#page=6",
+    "locator": "NIRF Innovation 2025, PDF p. 6, innovations at various stages of technology readiness",
+    "date": null
+  },
+  {
+    "name": "Smart Sheep Breeder",
+    "type": "company",
+    "relationship": "listed startup",
+    "description": "The university names this venture in its NIRF innovation return. This listing does not identify the support arrangement or establish product adoption. Certain corporate suffixes are clipped in the displayed table.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NIRF-Innovation2025.pdf#page=6",
+    "locator": "NIRF Innovation 2025, PDF p. 6, innovations at various stages of technology readiness",
+    "date": null
+  },
+  {
+    "name": "Vaxineer Innovations Private Limited",
+    "type": "company",
+    "relationship": "listed startup",
+    "description": "The university names this venture in its NIRF innovation return. This listing does not identify the support arrangement or establish product adoption. Certain corporate suffixes are clipped in the displayed table.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NIRF-Innovation2025.pdf#page=6",
+    "locator": "NIRF Innovation 2025, PDF p. 6, innovations at various stages of technology readiness",
+    "date": null
+  },
+  {
+    "name": "Mesense MSME",
+    "type": "company",
+    "relationship": "listed startup",
+    "description": "The university names this venture in its NIRF innovation return. This listing does not identify the support arrangement or establish product adoption. Certain corporate suffixes are clipped in the displayed table.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NIRF-Innovation2025.pdf#page=6",
+    "locator": "NIRF Innovation 2025, PDF p. 6, innovations at various stages of technology readiness",
+    "date": null
+  },
+  {
+    "name": "Geoinfinity India",
+    "type": "company",
+    "relationship": "listed startup",
+    "description": "The university names this venture in its NIRF innovation return. This listing does not identify the support arrangement or establish product adoption. Certain corporate suffixes are clipped in the displayed table.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NIRF-Innovation2025.pdf#page=6",
+    "locator": "NIRF Innovation 2025, PDF p. 6, innovations at various stages of technology readiness",
+    "date": null
+  },
+  {
+    "name": "Al-Kareem Souq Private Limited",
+    "type": "company",
+    "relationship": "listed startup",
+    "description": "The university names this venture in its NIRF innovation return’s venture turnover section. This listing does not identify the support arrangement.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NIRF-Innovation2025.pdf#page=7",
+    "locator": "NIRF Innovation 2025, ventures/startups turnover table",
+    "date": null
+  },
+  {
+    "name": "Techno Orchard LLP",
+    "type": "company",
+    "relationship": "listed startup",
+    "description": "The university names this venture in its NIRF innovation return’s venture turnover section. This listing does not identify the support arrangement.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NIRF-Innovation2025.pdf#page=7",
+    "locator": "NIRF Innovation 2025, ventures/startups turnover table",
+    "date": null
+  },
+  {
+    "name": "Hapicco Private Limited",
+    "type": "company",
+    "relationship": "listed startup",
+    "description": "The university names this venture in its NIRF innovation return’s venture turnover section. This listing does not identify the support arrangement.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NIRF-Innovation2025.pdf#page=7",
+    "locator": "NIRF Innovation 2025, ventures/startups turnover table",
+    "date": null
+  },
+  {
+    "name": "Glowtips Private Limited",
+    "type": "company",
+    "relationship": "listed startup",
+    "description": "The university names this venture in its NIRF innovation return’s venture turnover section. This listing does not identify the support arrangement.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NIRF-Innovation2025.pdf#page=7",
+    "locator": "NIRF Innovation 2025, ventures/startups turnover table",
+    "date": null
+  },
+  {
+    "name": "Kashmir Care Foundation",
+    "type": "nonprofit",
+    "relationship": "agreement terminated",
+    "description": "A university Directorate of Research memo, described in the report, says the 15 April 2025 Letter of Agreement was cancelled with immediate effect. This is a historical agreement.",
+    "url": "https://kashmirobserver.net/2026/04/12/three-kashmir-universities-end-academic-agreements-with-us-based-kcf/",
+    "locator": "SKUAST-K cancellation paragraph",
+    "date": "2026-04"
+  },
+  {
+    "name": "KashVet Innovations Private Limited",
+    "type": "company",
+    "relationship": "startup profit-sharing",
+    "description": "A university event report identifies this SKIIE-nurtured venture as one of seven student or faculty startups that gave the university a share of their profits. Corroborates the organization’s relationship beyond the venture listing.",
+    "url": "https://kashmirreader.com/2023/12/14/skuast-k-startups-forge-sustainability-path-share-profit-with-university/",
+    "locator": "Named profit-sharing venture list, IRTIQA-2023",
+    "date": "2023-12-13"
+  },
+  {
+    "name": "Cashmir Biotech Private Limited",
+    "type": "company",
+    "relationship": "startup profit-sharing",
+    "description": "A university event report identifies this SKIIE-nurtured venture as one of seven student or faculty startups that gave the university a share of their profits. Corroborates the organization’s relationship beyond the venture listing.",
+    "url": "https://kashmirreader.com/2023/12/14/skuast-k-startups-forge-sustainability-path-share-profit-with-university/",
+    "locator": "Named profit-sharing venture list, IRTIQA-2023",
+    "date": "2023-12-13"
+  },
+  {
+    "name": "Zeeba Biotech",
+    "type": "company",
+    "relationship": "startup profit-sharing",
+    "description": "A university event report identifies this SKIIE-nurtured venture as one of seven student or faculty startups that gave the university a share of their profits. Corroborates the organization’s relationship beyond the venture listing.",
+    "url": "https://kashmirreader.com/2023/12/14/skuast-k-startups-forge-sustainability-path-share-profit-with-university/",
+    "locator": "Named profit-sharing venture list, IRTIQA-2023",
+    "date": "2023-12-13"
+  },
+  {
+    "name": "Pherobank Technologies Private Limited",
+    "type": "company",
+    "relationship": "startup profit-sharing",
+    "description": "A university event report identifies this SKIIE-nurtured venture as one of seven student or faculty startups that gave the university a share of their profits. Corroborates the organization’s relationship beyond the venture listing.",
+    "url": "https://kashmirreader.com/2023/12/14/skuast-k-startups-forge-sustainability-path-share-profit-with-university/",
+    "locator": "Named profit-sharing venture list, IRTIQA-2023",
+    "date": "2023-12-13"
+  },
+  {
+    "name": "Organogreens",
+    "type": "company",
+    "relationship": "startup profit-sharing",
+    "description": "A university event report identifies this SKIIE-nurtured venture as one of seven student or faculty startups that gave the university a share of their profits. Corroborates the organization’s relationship beyond the venture listing.",
+    "url": "https://kashmirreader.com/2023/12/14/skuast-k-startups-forge-sustainability-path-share-profit-with-university/",
+    "locator": "Named profit-sharing venture list, IRTIQA-2023",
+    "date": "2023-12-13"
+  },
+  {
+    "name": "BB&GG LLP",
+    "type": "company",
+    "relationship": "startup profit-sharing",
+    "description": "A university event report identifies this SKIIE-nurtured venture as one of seven student or faculty startups that gave the university a share of their profits. Corroborates the organization’s relationship beyond the venture listing.",
+    "url": "https://kashmirreader.com/2023/12/14/skuast-k-startups-forge-sustainability-path-share-profit-with-university/",
+    "locator": "Named profit-sharing venture list, IRTIQA-2023",
+    "date": "2023-12-13"
+  },
+  {
+    "name": "GreenFood Innovations",
+    "type": "company",
+    "relationship": "startup profit-sharing",
+    "description": "A university event report identifies this SKIIE-nurtured venture as one of seven student or faculty startups that gave the university a share of their profits. Corroborates the organization’s relationship beyond the venture listing.",
+    "url": "https://kashmirreader.com/2023/12/14/skuast-k-startups-forge-sustainability-path-share-profit-with-university/",
+    "locator": "Named profit-sharing venture list, IRTIQA-2023",
+    "date": "2023-12-13"
+  },
+  {
+    "name": "Tech Me Go Private Limited",
+    "type": "company",
+    "relationship": "startup award recipient",
+    "description": "A university event report names this startup as a grant recipient during the IRTIQA event at SKUAST-K.",
+    "url": "https://kashmirreader.com/2023/12/14/skuast-k-startups-forge-sustainability-path-share-profit-with-university/",
+    "locator": "Named student award recipients, IRTIQA-2023",
+    "date": "2023-12-13"
+  },
+  {
+    "name": "Garden Guardians",
+    "type": "company",
+    "relationship": "university exhibition participant",
+    "description": "A horticulture services company presented at the Gongul fair. Its founder is reported as a SKUAST-K doctoral student and described its voluntary university-to-farm knowledge work.",
+    "url": "https://kashmirlife.net/kashmirs-agriculture-show-vol-17-issue-48-426010/",
+    "locator": "Gongul 2026 coverage, named enterprise profile",
+    "date": "2026"
+  },
+  {
+    "name": "Garden Navigator",
+    "type": "company",
+    "relationship": "university exhibition participant",
+    "description": "The horticulture services company participated in the Gongul fair. The report identifies its managing director as a SKUAST-K horticulture student.",
+    "url": "https://kashmirlife.net/kashmirs-agriculture-show-vol-17-issue-48-426010/",
+    "locator": "Gongul 2026 coverage, named enterprise profile",
+    "date": "2026"
+  },
+  {
+    "name": "Cred Agro Food",
+    "type": "company",
+    "relationship": "university exhibition participant",
+    "description": "The agricultural processor presented its products and business model in coverage of the SKUAST-K Gongul fair.",
+    "url": "https://kashmirlife.net/kashmirs-agriculture-show-vol-17-issue-48-426010/",
+    "locator": "Gongul 2026 coverage, named enterprise profile",
+    "date": "2026"
+  },
+  {
+    "name": "FruTech",
+    "type": "company",
+    "relationship": "university exhibition participant",
+    "description": "The orchard service enterprise presented its work in coverage of the SKUAST-K Gongul fair.",
+    "url": "https://kashmirlife.net/kashmirs-agriculture-show-vol-17-issue-48-426010/",
+    "locator": "Gongul 2026 coverage, named enterprise profile",
+    "date": "2026"
+  },
+  {
+    "name": "Sepio Health",
+    "type": "company",
+    "relationship": "university exhibition participant",
+    "description": "The agricultural health protection venture showcased its work at the Gongul fair, as reported by Kashmir Life.",
+    "url": "https://kashmirlife.net/kashmirs-agriculture-show-vol-17-issue-48-426010/",
+    "locator": "Gongul 2026 coverage, named enterprise profile",
+    "date": "2026"
+  },
+  {
+    "name": "Jammu and Kashmir Department of Agriculture",
+    "type": "government",
+    "relationship": "technology transfer",
+    "description": "The Department received a patented SKUAST-K mushroom production technology to support wider extension and adoption.",
+    "url": "https://kashmirlife.net/skuast-kashmir-transfers-patented-exotic-mushroom-technology-to-agriculture-department-448347/",
+    "locator": "Reported technology transfer dated 19 August 2026",
+    "date": "2026-08-19"
+  },
+  {
+    "name": "Multi-Tech Engineering Private Limited",
+    "type": "company",
+    "relationship": "reported signed MoU",
+    "description": "The Office of the Principal Scientific Adviser’s Manthan account reports an agreement with Multi Tech Engineering for fabrication of the SKUAST-K-developed power-operated walnut cracker.",
+    "url": "https://www.linkedin.com/posts/manthanpsa_rsvc-rutag-walnutprocessing-activity-7463455878977851393-29m6",
+    "locator": "Manthan project progress post, fabrication agreement",
+    "date": "2026"
+  }
+]

@@ -1,0 +1,597 @@
+{
+ "retrieved": "2026-12-26",
+ "bodies": [
+  {
+   "name": "Agriculture Production & Farmers Welfare Department (Agriculture Production Department, APD), Government of J&K (UT)",
+   "type": "department",
+   "role": "Administrative department at Civil Secretariat Jammu/Srinagar. Its own site states a vision of a 'sustainable, technology-driven sector boosting farmer incomes and food security aligned with HADP', a mission to build 'a modern, resilient agricultural system' through new policies and technology uptake, and an objective of improving crop productivity, food security and farmer incomes. It is the department that issued the HADP implementation guidelines for 29 projects.",
+   "jurisdiction": "whole UT",
+   "relation_to_skuast": "Published: the APD-issued 'Implementation Guidelines of 29 Projects Cleared by the Apex Committee' (hadp.jk.gov.in/pdfs/ig.pdf) repeatedly names SKUAST-K and SKUAST-J as collaborating/technical/implementing agencies (seed chain in-situ conservation, niche-product FPOs, ABC branding centres, Rural Business & Service Hubs, market intelligence, medicinal/aromatic plants, beekeeping CoE, IFS, floriculture). The APD site also carried a Vice-Chancellor recruitment notice referencing SKUAST-Kashmir, indicating APD is the administrative department for the university, though the page does not state that relationship explicitly.",
+   "url": "https://apd.jk.gov.in/",
+   "checked": "2026-12-26",
+   "confidence": "verified",
+   "note": "Site carries the disclaimer 'This site is solely for information purposes' and has no organisational chart enumerating subordinate bodies; the only agriculture subordinate links in its footer are Agriculture Jammu, Agriculture Kashmir, CAD Jammu and CAD Kashmir. Officials named differ across J&K sites (apd.jk.gov.in names Shailendra Kumar IAS as Financial Commissioner/ACS; diragrikmr.jk.gov.in and fisheries.jk.gov.in name Nikhil Kumar IAS as Commissioner/Secretary) - at least one is stale."
+  },
+  {
+   "name": "Directorate of Agriculture Production & Farmers Welfare, Kashmir",
+   "type": "directorate",
+   "role": "Divisional directorate. Its page states no formal mission; functions evidenced on the site are administering centrally sponsored schemes (RKVY, NMSA, NFSM, PMKSY, MIDH, NMOOP, SMAM), PMFBY crop insurance, saffron development including a saffron mission, soil maps and soil health cards, agromet SMS advisories, licensing of fertiliser/seed/pesticide dealers, farmer skilling via Daksh Kisan, KCC and PM-KISAN facilitation, seed village procurement rate fixation, micro-irrigation registration under PDMC, and organic certification through the J&K Organic Certification Agency-Kashmir.",
+   "jurisdiction": "Kashmir division",
+   "relation_to_skuast": null,
+   "url": "https://diragrikmr.jk.gov.in/",
+   "checked": "2026-12-26",
+   "confidence": "verified",
+   "note": "Page titles itself 'Department of Agriculture & Farmers Welfare Kashmir' while naming its head 'Director, Department of Agriculture Production & Farmers Welfare Kashmir' - naming is inconsistent on the body's own site. No mention of SKUAST, ATMA, SAMETI or KVK anywhere on the page. It also links the India International Kashmir Saffron Trading Centre (IIKSTC)."
+  },
+  {
+   "name": "Directorate of Agriculture Production & Farmers Welfare, Jammu",
+   "type": "directorate",
+   "role": "Divisional directorate. No formal mandate is stated on its page; evidenced functions are farm advisories (fall armyworm, wheat yellow rust, monkey menace), publishing packages of practices for kharif/rabi/vegetable crops, administering centrally sponsored scheme guidelines (SMAM, NFSM, PMKSY, MIDH, PMFBY, PM-KISAN), seed stock e-auctions and tenders, pesticide and fertiliser licensing, personnel administration, and farmer outreach via an e-library, Citizen's Charter and agromet SMS advisories.",
+   "jurisdiction": "Jammu division (district profiles for Jammu, Kathua, Samba, Udhampur, Reasi, Rajouri, Poonch, Doda, Kishtwar, Ramban)",
+   "relation_to_skuast": "Links SKUAST-Jammu and SKUAST-Kashmir under 'Important Links' only; no partnership is described.",
+   "url": "https://diragrijmu.jk.gov.in/",
+   "checked": "2026-12-26",
+   "confidence": "verified",
+   "note": "No mention of ATMA or SAMETI on the page; the closest item is 'NMAET' under CSS Guidelines."
+  },
+  {
+   "name": "Horticulture Department, Government of J&K (UT)",
+   "type": "department",
+   "role": "Administrative department whose stated vision is to create 'an enabling environment to enhance the contribution of Horticulture in GDP' and whose mission centres on introducing new technologies to lift quality and productivity and 'creating infrastructure through developing markets and mandis for post-harvest management'. Objectives include bringing uncultivable land under horticulture, improving market connectivity and enabling direct mandi-to-export supply chains.",
+   "jurisdiction": "whole UT",
+   "relation_to_skuast": null,
+   "url": "https://horticulture.jk.gov.in/",
+   "checked": "2026-12-26",
+   "confidence": "verified",
+   "note": "Its own page states the department is 'headed by the Secretary with three Directorates: Horticulture Jammu, Horticulture Kashmir, and Horticulture Planning & Marketing', but the 'Sub-departments' list gives five bodies - adding Directorate of Floriculture and JK Horticulture Produce Marketing Corporation. Neither SKUAST nor CITH appears anywhere on the page. Note it describes itself as operating under the 'Agriculture Production & Horticulture Department', a formulation that does not match the APD's own naming; post-2019 and post-HADP naming is not consistent across J&K sites."
+  },
+  {
+   "name": "Directorate of Horticulture, Kashmir",
+   "type": "directorate",
+   "role": "COULD NOT CONFIRM from the body's own page. Listed by the J&K Horticulture Department as one of its three divisional/UT directorates; divisional offices are headed by a Director Horticulture with district offices under Chief Horticulture Officers. Named in the APD HADP guidelines as chair of the Divisional Level Purchase Committee for nursery/rootstock/mother-orchard proposals.",
+   "jurisdiction": "Kashmir division",
+   "relation_to_skuast": "Published in the APD HADP implementation guidelines: proposals for rootstock banks, nurseries, mother orchards and protected cultivation are scrutinised by a Technical Committee 'having members from the Department of Horticulture, Jammu/Kashmir, SKUAST, Jammu/Kashmir and CITH, Kashmir (for Kashmir Division)', and rootstock may be procured 'From Department of Horticulture/SKUAST-JK/CITH-K'.",
+   "url": "https://hortikashmir.gov.in/",
+   "checked": "2026-12-26",
+   "confidence": "unverified",
+   "note": "hortikashmir.gov.in is the URL published in the horticulture.jk.gov.in footer but it did not respond at all (connection timeout, no HTTP status) on 2026-12-26. A separate site jkhorticulture.in self-describes as 'Department of Horticulture, Jammu & Kashmir', Lal Mandi Srinagar, 'developed under the e-Governance initiative of the Government of Jammu & Kashmir' - but it is a .in rather than .gov.in domain, is not linked from horticulture.jk.gov.in, and has no substantive About content, so it is not treated as confirmation. An older domain kashmirhorticulture.com serves documents but returns 404 at its root."
+  },
+  {
+   "name": "Directorate of Horticulture, Jammu",
+   "type": "directorate",
+   "role": "Divisional directorate. Its own page states the mandate as: production and distribution of quality fruit plants; implementation of the CAPEX budget and various centrally sponsored schemes; and value addition of fruits and post-harvest management practices. It also issues orchard advisories (frost, heat wave, unseasonal rain) and runs canning centres.",
+   "jurisdiction": "Jammu division",
+   "relation_to_skuast": null,
+   "url": "https://hortijmu.jk.gov.in/",
+   "checked": "2026-12-26",
+   "confidence": "verified",
+   "note": "History stated on the page: up to 1967-68 Horticulture Jammu was 'under joint command Directorate Agriculture', after which a State-level Directorate of Horticulture was created; in April 2004 two separate Directorates were made functional for Jammu and Kashmir divisions. This site also publishes JKCIP selection lists, so it participates in JKCIP implementation. No SKUAST mention found on the pages loaded."
+  },
+  {
+   "name": "Directorate of Horticulture (Planning & Marketing), J&K",
+   "type": "directorate",
+   "role": "UT-level marketing directorate. Role is taken from the APD-issued HADP implementation guidelines, which make it the implementing agency for market infrastructure, niche-product marketing FPOs, Agri Business Centres (branding), Rural Business & Service Hubs, market intelligence and digital marketing under the 'Strengthening Agri-Marketing System in UT of J&K' project. Its own website could not be loaded.",
+   "jurisdiction": "whole UT",
+   "relation_to_skuast": "Published in the APD HADP implementation guidelines: 'Directorate of Horticulture, Planning & Marketing, J&K in collaboration with allied departments as well as SKUAST-K & SKUAST-J will form, promote and handhold the niche product marketing FPOs'; the same directorate 'in collaboration with SKUAST-K and SKUAST-J will establish the 02 ABC centres', which 'will either come up in two farm universities'; and for Market Intelligence, 'SKUAST-K in collaboration with Directorate of Horticulture, Planning & Marketing will implement and operationalize the activity as a permanent scheme. The budget allocated for the R&D activity of the scheme will be made available to SKUAST-K institute in annual equal instalments.' This is a published funding relationship, not merely an MoU.",
+   "url": "https://www.jkdhpm.in/",
+   "checked": "2026-12-26",
+   "confidence": "partial",
+   "note": "jkdhpm.in (and www.jkdhpm.in) returns HTTP 410 Gone on every path tested, including /notices.aspx and /pdf/CitizensCharter.pdf, although it is still published as a link on horticulture.jk.gov.in. Role therefore comes from the APD HADP guidelines PDF, not the directorate's own page. Press reporting (not loaded as an official source) describes it as nodal agency for unified trader licensing and says all 17 functional mandis are on e-NAM - not confirmed here."
+  },
+  {
+   "name": "Directorate of Floriculture, J&K",
+   "type": "directorate",
+   "role": "COULD NOT CONFIRM a role from an official page. Listed as one of five sub-departments of the J&K Horticulture Department on that department's own site. The APD HADP guidelines include a project 'Promotion of commercial floriculture in UT of J&K' and an activity 'Development of Model Floriculture Farm at SKUAST-K'.",
+   "jurisdiction": "whole UT (asserted; not confirmed)",
+   "relation_to_skuast": "The APD HADP guidelines list 'Development of Model Floriculture Farm at SKUAST-K' under the commercial floriculture project, but do not state that the Directorate of Floriculture is the implementing agency for that specific activity.",
+   "url": "https://horticulture.jk.gov.in/",
+   "checked": "2026-12-26",
+   "confidence": "partial",
+   "note": "No standalone official site for the Directorate of Floriculture was found. Listed only on the parent department's site. Its exact mandate and jurisdiction are unconfirmed."
+  },
+  {
+   "name": "J&K Horticultural Produce Marketing & Processing Corporation Ltd. (JKHPMC)",
+   "type": "corporation",
+   "role": "COULD NOT CONFIRM from the body's own page - its site did not resolve. Listed by the J&K Horticulture Department as one of its five sub-departments / a body under its administrative control.",
+   "jurisdiction": "whole UT (head office Rajbagh Srinagar; regional office Fruit Mandi Narwal Jammu; marketing office Azadpur Delhi, per search-engine snippets only)",
+   "relation_to_skuast": null,
+   "url": "https://jkhpmc.jk.gov.in/",
+   "checked": "2026-12-26",
+   "confidence": "unverified",
+   "note": "jkhpmc.jk.gov.in is indexed by search engines (including /Organization/About and /Contact) but the hostname returns NXDOMAIN - DNS resolution fails entirely as of 2026-12-26. Everything commonly stated about JKHPMC (established 1978 as a State Public Undertaking, joint venture of GoI and the then State, pack-houses, cold stores, processing plants) could NOT be confirmed against the corporation's own page and is not asserted here."
+  },
+  {
+   "name": "Animal/Sheep Husbandry & Fisheries Department (ASHF), Government of J&K (UT)",
+   "type": "department",
+   "role": "Administrative department whose own site states an aim to build a 'vibrant, technologically-driven livestock and fisheries sector in J&K' by improving farmer livelihoods and food security, delivering veterinary services and genetic improvement, running vaccination and disease surveillance programmes, and promoting poultry, fisheries and trout farming through 'fish seed, feed, training and marketing assistance'.",
+   "jurisdiction": "whole UT",
+   "relation_to_skuast": null,
+   "url": "https://ash.jk.gov.in/",
+   "checked": "2026-12-26",
+   "confidence": "verified",
+   "note": "REORGANISATION: Animal Husbandry, Sheep Husbandry and Fisheries are grouped under this single administrative department, which is separate from the Agriculture Production Department. This makes any older structure that places all three under APD obsolete. However, the subordinate sites still show APD: sheephusbandrykashmir.jk.gov.in and fisheries.jk.gov.in both name the Commissioner/Secretary of the AGRICULTURE PRODUCTION Department as their senior officer, while ash.jk.gov.in names its own Administrative Secretary. Published J&K sources therefore disagree about the current reporting line; I could not resolve this. The ASH site's 'Who is Who' and 'Organisational Chart' menu items are placeholder links (href='#'), so no subordinate directorates are enumerated on it. No SKUAST mention."
+  },
+  {
+   "name": "Department of Animal Husbandry, J&K (Directorates, Kashmir and Jammu)",
+   "type": "directorate",
+   "role": "COULD NOT CONFIRM from a directorate-level official page; no standalone site for the Animal Husbandry directorates was located. The parent ASHF department page describes veterinary services, genetic improvement, vaccination and disease surveillance, and poultry promotion. District offices are headed by a Chief Animal Husbandry Officer (per NIC district portals, not loaded as a primary source).",
+   "jurisdiction": "Kashmir and Jammu divisions",
+   "relation_to_skuast": "Published in the APD HADP implementation guidelines: 'The scheme shall be implemented through Agriculture Department Jammu/Kashmir, Horticulture Department Jammu/Kashmir, Animal/Sheep Husbandry Department Jammu/Kashmir and technically supported by SKUAST-Jammu, SKUAST-Kashmir and their respective KVKs' (Integrated Farming System / Integrated Livelihood Systems project). The Chief Animal Husbandry Officer also sits on HADP district coordination structures alongside KVK in-charges and SAUs.",
+   "url": "https://ash.jk.gov.in/",
+   "checked": "2026-12-26",
+   "confidence": "partial",
+   "note": "Only the parent department page could be loaded. The directorate's own name, exact structure and jurisdiction boundaries are unconfirmed. ash.jk.gov.in exposes separate DDO login streams for Animal/Sheep Husbandry and for Fisheries, implying distinct wings, but names no directorates."
+  },
+  {
+   "name": "Sheep Husbandry Department, Kashmir",
+   "type": "directorate",
+   "role": "Divisional department. Its own site states it 'came into existence in year 1962' with the main objective of 'promoting sheep and goat development' given J&K's pastures and meadows, is headed by a Director with a Deputy Director in each of the Jammu and Kashmir divisions, and covers sheep breeding policy, Kashmir Merino, sheep shearing/dipping, disease prevention, dosing and vaccination schedules, forage development and livestock statistics.",
+   "jurisdiction": "Kashmir division",
+   "relation_to_skuast": "Published in the APD HADP implementation guidelines (IFS/ILS project): implemented through the Animal/Sheep Husbandry Department Jammu/Kashmir and 'technically supported by SKUAST-Jammu, SKUAST-Kashmir and their respective KVKs'. The Chief Sheep Husbandry Officer also appears in HADP district-level coordination structures alongside SAUs and KVKs.",
+   "url": "https://sheephusbandrykashmir.jk.gov.in/",
+   "checked": "2026-12-26",
+   "confidence": "verified",
+   "note": "Page lists the Commissioner/Secretary, Agriculture Production Department as its senior officer, contradicting ash.jk.gov.in which presents Sheep Husbandry as part of the Animal/Sheep Husbandry & Fisheries Department with its own Administrative Secretary. One of the two is stale; I could not determine which. Site character encoding for Hindi/Urdu is broken."
+  },
+  {
+   "name": "Sheep Husbandry Department, Jammu",
+   "type": "directorate",
+   "role": "COULD NOT CONFIRM - no official page for the Jammu wing was located. Its counterpart's page states the department is 'headed by Director Deputy Director each Jammu and Kashmir divisions', implying a parallel Jammu structure.",
+   "jurisdiction": "Jammu division",
+   "relation_to_skuast": "Same HADP IFS/ILS implementation clause as the Kashmir wing names 'Animal/Sheep Husbandry Department Jammu/Kashmir ... technically supported by SKUAST-Jammu, SKUAST-Kashmir and their respective KVKs'.",
+   "url": null,
+   "checked": "2026-12-26",
+   "confidence": "unverified",
+   "note": "No URL is given because none was found; I will not guess one. Existence is inferred from the Kashmir wing's own description of a two-division structure and from the HADP guidelines' 'Jammu/Kashmir' phrasing."
+  },
+  {
+   "name": "Directorate of Fisheries, J&K",
+   "type": "directorate",
+   "role": "Directorate whose live site shows trout angling permit issuance (online booking, season closing 30-09-2026), orders and notices. Director Fisheries named on the page as Shri Ab. Majid Tak. The parent ASHF page describes fisheries and trout farming promotion through 'fish seed, feed, training and marketing assistance'. HADP project 26 is 'Technological Interventions for Fish Seed and Trout Production in UT of J&K'.",
+   "jurisdiction": "whole UT (offices at Tourist Reception Centre Srinagar and Nowabad Canal Road Jammu, per search snippets)",
+   "relation_to_skuast": null,
+   "url": "https://fisheries.jk.gov.in/",
+   "checked": "2026-12-26",
+   "confidence": "partial",
+   "note": "BROKEN TLS: the site is live over HTTP(S) and returns 200, but its TLS certificate (CN=fisheries.jk.gov.in) expired on 19 Oct 2026, so browsers and ordinary fetch tools refuse it; it could only be read with certificate verification disabled. Content is also thin - most substance is in linked PDFs. The page names the Commissioner/Secretary of the Agriculture Production Department, not the ASHF Administrative Secretary, so the reporting line published here conflicts with ash.jk.gov.in."
+  },
+  {
+   "name": "Directorate of Sericulture Development Department, J&K",
+   "type": "directorate",
+   "role": "COULD NOT CONFIRM a role from an official page - no live official site was located. District NIC portals state their sericulture pages are 'Maintained by Directorate of Sericulture Dev. Department J&K' and that district offices are headed by a District Sericulture Officer. HADP project 7 is 'Technological interventions to strengthen Sericulture in J&K'.",
+   "jurisdiction": "whole UT (office stated in secondary sources as Sericulture Complex, B.C. Road, Jammu)",
+   "relation_to_skuast": null,
+   "url": null,
+   "checked": "2026-12-26",
+   "confidence": "unverified",
+   "note": "No URL given: india.gov.in lists a 'Website of Department of Sericulture of Jammu and Kashmir' but the search result did not expose the target URL, and no sericulture subdomain under jk.gov.in or nic.in resolved on test. I did not guess one. Note that sericulture EDUCATION and research in Kashmir sits with SKUAST-K's College of Temperate Sericulture, Mirgund (reported as a transfer of units from the development department to the university) - that transfer itself is unverified here."
+  },
+  {
+   "name": "Registrar Cooperative Societies (Cooperative Department), J&K",
+   "type": "department",
+   "role": "Registers and regulates cooperative societies. Its own site's 'From Desk RCS' states the department's 'first and foremost objective' is to 'create awareness amongst people' about the cooperative sector's potential to provide employment to youth through commercial activities, and that it has taken up modernisation of Cooperative Super Bazars. Registration is under the J&K Cooperative Societies Act 1989 and the Self Reliant Cooperatives Act 1999, with separate Additional Registrars for the Kashmir and Jammu divisions and district Deputy Registrars.",
+   "jurisdiction": "whole UT, with separate Kashmir and Jammu divisional registrars",
+   "relation_to_skuast": null,
+   "url": "https://rcsjk.nic.in/",
+   "checked": "2026-12-26",
+   "confidence": "verified",
+   "note": "Site is heavily stale: the homepage simultaneously displays several different past and present office-holders (Yasha Mudgul IAS, Mohammad Akbar Wani IAS, Shafqat Iqbal KAS, Mohammad Shafiq Chak JKAS; Farooq Khan and Rajiv Rai Bhatnagar as Advisor to the Lt Governor - a post that no longer exists in the same form), with commented-out HTML left in place. The current RCS is given as Mohammad Shafiq Chak, JKAS. Minimum membership thresholds (100 for Primary Agriculture Societies, 50 for non-agriculture primaries) and the count of registered societies appear on subpages I did not load."
+  },
+  {
+   "name": "J&K Agriculture / Agricultural Produce Marketing Board",
+   "type": "programme unit",
+   "role": "COULD NOT CONFIRM. No official page for a J&K Agriculture Marketing Board was found.",
+   "jurisdiction": "whole UT (claimed)",
+   "relation_to_skuast": null,
+   "url": null,
+   "checked": "2026-12-26",
+   "confidence": "unverified",
+   "note": "REORGANISATION FINDING: secondary reporting states the J&K Agriculture Produce and Market Committee (APMC) Act ceased to have effect following the Jammu and Kashmir Reorganisation Act 2019, and that on 2 December 2022 the Administrative Council approved fresh regulations for the functioning of agriculture markets, creating a Board to manage and regulate mandis and empowering the Director Horticulture (Planning & Marketing) to declare stores, cold stores, warehouses above 3 t and cooperative store centres as mandi sub-yards. I could NOT verify the regulations text, the Board's official name, its constitution or any website against a government source. Treat the existence and form of a statutory marketing board in J&K as unresolved; any description of a pre-2019 APMC structure as current is obsolete."
+  },
+  {
+   "name": "Command Area Development (CAD), Kashmir",
+   "type": "department",
+   "role": "Its own site states CAD Kashmir was 'set-up in year 1980-81' under the Command Area Development Programme initiated by the Government of India in 1974, with the objective of bridging the gap between irrigation potential created and that utilised, through micro-level infrastructure and efficient farm water management - field channels, field drains and flumes, avoiding over/under irrigation, controlled surface water use, and inculcating the habit of warabandi. It executes centrally sponsored CAD&WM programmes on a 50:40:10 Centre:State:Farmer cost-sharing basis.",
+   "jurisdiction": "Kashmir division",
+   "relation_to_skuast": null,
+   "url": "https://cadkashmir.jk.gov.in/",
+   "checked": "2026-12-26",
+   "confidence": "verified",
+   "note": "One of only four agriculture-sector subordinate bodies linked from the APD site. Hosted by NIC J&K."
+  },
+  {
+   "name": "Command Area Development (CAD), Jammu",
+   "type": "department",
+   "role": "COULD NOT CONFIRM - its site did not respond. Counterpart to CAD Kashmir; by the CAD Kashmir description, these bodies execute centrally sponsored Command Area Development & Water Management programmes for efficient use of created irrigation potential.",
+   "jurisdiction": "Jammu division",
+   "relation_to_skuast": null,
+   "url": "https://cadjmu.jk.gov.in",
+   "checked": "2026-12-26",
+   "confidence": "unverified",
+   "note": "cadjmu.jk.gov.in is published as a link on apd.jk.gov.in but returned no HTTP response at all on 2026-12-26."
+  },
+  {
+   "name": "Soil & Water Conservation, J&K",
+   "type": "directorate",
+   "role": "COULD NOT CONFIRM. No J&K directorate of Soil & Water Conservation with its own official page was located. Soil-related functions that ARE evidenced sit elsewhere: soil maps and soil health cards are delivered by the Directorate of Agriculture Kashmir, a 'Soil Testing Officer' sits on HADP District Level Executive Committees, and HADP project 19 is a 'J&K soil & land resource information system'.",
+   "jurisdiction": "unconfirmed",
+   "relation_to_skuast": null,
+   "url": null,
+   "checked": "2026-12-26",
+   "confidence": "unverified",
+   "note": "I could not establish whether a separate Soil & Water Conservation directorate still exists as a distinct body in the UT, or whether its functions have been absorbed into the Agriculture directorates. No URL is asserted. This is the single body in the brief for which I found no institutional trace at all."
+  },
+  {
+   "name": "Holistic Agriculture Development Programme (HADP) - Mission Directorate",
+   "type": "programme unit",
+   "role": "Its own portal describes HADP as 'an ambitious initiative of the Agriculture Production Department, Government of Jammu & Kashmir' comprising '29 integrated projects spanning horticulture, crop, and livestock husbandry' and offering 'access to 171+ schemes and activities', delivered through financial incentives, skilling, infrastructure and market linkages to farmers, agri-entrepreneurs and rural youth. The portal names a Mission Director, HADP (Shri Faz Lul Haseeb, IAS) and carries farmer tools (Credit Scheme Advisor, DPR Generator, Skilling Portal, Kisan Khidmat Ghar app) plus grievance lodging and applicant/CSC/department logins.",
+   "jurisdiction": "whole UT",
+   "relation_to_skuast": "The HADP portal itself does not mention SKUAST. However, the implementation guidelines PDF it publishes (hadp.jk.gov.in/pdfs/ig.pdf, issued by APD) names SKUAST-K and SKUAST-J as collaborating or lead agencies across many of the 29 projects, allocates R&D budget directly to SKUAST-K for market intelligence, places SKUAST scientists on project management teams (e.g. the oilseeds Project Management Team chaired by Dr Zahoor A. Dar, ADR-DARS Rangreth, SKUAST Kashmir, with member secretary Dr A. P. Singh, ACRA SKUAST Jammu), and envisages renovation of existing facilities and a model floriculture farm at SKUAST-K.",
+   "url": "https://hadp.jk.gov.in/",
+   "checked": "2026-12-26",
+   "confidence": "verified",
+   "note": "Most numeric targets on the portal render as placeholders/zeros. The 29-project implementation guidelines PDF is the single most useful primary document for the J&K agriculture institutional layer and was downloaded and read directly (HTTP 200, ~2 MB). HADP is itself the main post-2019 reorganisation of programme delivery: it supersedes an older scheme-by-scheme structure, so any mapping that omits the Mission Directorate, Kisan Sathi, Daksh Kisan and the Kisan Khidmat Ghars is out of date."
+  },
+  {
+   "name": "Competitiveness Improvement of Agriculture & Allied Sectors Project in Jammu & Kashmir (JKCIP) - Project Management Unit",
+   "type": "programme unit",
+   "role": "IFAD-financed project. The IFAD factsheet gives the full name as above, duration 'June 2024- June 2031', total cost US$217 million with IFAD financing US$100 million, national government US$26.40 million and 'Beneficiary & private sector: US$ 66.4 million'; outreach of 300,000 households (1.5 million individuals), 47% women, 30% youth, 10% vulnerable communities. Components: A Climate-smart and market-led production (FPO promotion, niche crops, horticulture); B Agri-Business Ecosystem Development (enterprise and market promotion, incubation and startup support); C Support to vulnerable communities including pastoralists; D Project Management, Knowledge Management, M&E and Policy Engagement, including 'the establishment of a M&E unit within PMU'. Coverage: 'all 20 districts of UTJ&K' and 90 blocks, excluding border-adjacent and ecologically sensitive areas.",
+   "jurisdiction": "whole UT - all 20 districts, 90 blocks",
+   "relation_to_skuast": null,
+   "url": "https://www.ifad.org/documents/48415603/51523241/JKCIP.pdf",
+   "checked": "2026-12-26",
+   "confidence": "partial",
+   "note": "The Government of J&K's own JKCIP site, jkcip.jk.gov.in, returns HTTP 200 but serves an empty shell containing only the string 'JKCIP' - no content at all. The project is therefore described from IFAD's factsheet (dated December 2025), not from the PMU's own page. The IFAD factsheet does NOT name a lead implementing agency and does NOT mention SKUAST anywhere in its retrievable text, so relation_to_skuast is left null. Secondary summaries of the IFAD project design report state that lead parties include the Directorates of Agriculture and Horticulture and the SKUAST universities under the Agriculture Production Department, and that JKCIP complements HADP - I did NOT load the design report and do not assert this. One concrete implementation trace was verified: hortijmu.jk.gov.in publishes JKCIP selection lists, so the Directorate of Horticulture Jammu is operationally involved. PMU addresses are reported as Rajbagh Srinagar and Narwal Jammu, shared with the HADP Mission Directorate - unverified."
+  },
+  {
+   "name": "Agricultural Technology Management Agency (ATMA), J&K",
+   "type": "programme unit",
+   "role": "District-level agricultural extension agency under the Government of India's extension reforms / Sub-Mission on Agricultural Extension. Role in J&K is evidenced in the APD HADP implementation guidelines, which repeatedly route training, capacity development, exhibitions, conferences, farmer exposure visits and extension activity through 'Agriculture Extension (ATMA)' and state that 'ATMA guidelines shall be followed' for human resource development components. The guidelines also state that FPO/producer linkage 'will be the ATMA pattern of extension'.",
+   "jurisdiction": "district level across the UT (ATMA is constituted district-wise)",
+   "relation_to_skuast": "The HADP guidelines place ATMA alongside SAUs and KVKs in district and block coordination structures, and specify that exhibitions 'shall be organized by the Department with the support of KVK/SKUAST and other stake holders' under the ATMA head. SAMETI-Jammu, which trains ATMA functionaries, sits inside SKUAST-Jammu's Directorate of Extension.",
+   "url": "https://hadp.jk.gov.in/pdfs/ig.pdf",
+   "checked": "2026-12-26",
+   "confidence": "partial",
+   "note": "No J&K-specific ATMA website, governing-board composition, or district ATMA roster could be loaded. The URL given is the APD document in which ATMA's J&K role is described, not an ATMA page - J&K ATMA appears to have no web presence of its own. The number of ATMA districts in J&K and the identity of the State Nodal Officer could not be confirmed."
+  },
+  {
+   "name": "State Agricultural Management and Extension Training Institute, Jammu (SAMETI-J)",
+   "type": "programme unit",
+   "role": "Its own page describes SAMETI-J as 'a state level institute, set up in 2009' and 'an autonomous institution with greater flexibility in structural and operational aspects', which must 'function under the technical guidance of the National Institute of Agricultural Extension Management' (MANAGE, Hyderabad). It trains in-service officers across Agriculture, Horticulture, Animal Husbandry, Sheep Husbandry, Floriculture, Sericulture, Social Forestry and Fisheries plus extension staff, NGOs and input dealers; 'provides induction training to ATMA functionaries and refresher training to all ATMA functionaries minus BTMs and SMSs'; and runs the one-year PGDAEM and the DAESI diploma 'in collaboration with MANAGE, Hyderabad, Government of India'. GoI has sanctioned six faculty positions.",
+   "jurisdiction": "whole UT ('need based and location specific training for ATMA districts in the state')",
+   "relation_to_skuast": "SAMETI-J is hosted INSIDE SKUAST-Jammu - it is published within the university's Directorate of Extension section and draws on 'Faculty of Agriculture, Faculty of Horticulture and Forestry, Faculty of Engineering, Faculty of Veterinary Sciences & A.H., Faculty of Basic Sciences of SKUAST-Jammu, KVK's, CSIR and other institutes'. It is therefore attached to SKUAST-JAMMU, not SKUAST-Kashmir. No SAMETI-Kashmir was found.",
+   "url": "https://skuastjammu.ac.in/newsite/smaeti.php",
+   "checked": "2026-12-26",
+   "confidence": "verified",
+   "note": "Note the URL slug is 'smaeti' while the institute is SAMETI. Director given as Dr Amrish Vaid. No equivalent institute under SKUAST-Kashmir was located, which means extension-management training for the whole UT appears to run through the Jammu university - worth confirming before relying on it."
+  },
+  {
+   "name": "Kisan Khidmat Ghars (KKGs)",
+   "type": "programme unit",
+   "role": "Panchayat-level one-stop agriculture service centres. The APD HADP implementation guidelines, under project 20 'Innovative Approaches in Agriculture Extension', state that 'The Kissan Khidmat Ghar shall be created at panchayat' and that 'Efforts shall be made to give due cover to ST/SC and women beneficiaries as facilitators at KKGs'. The HADP portal carries a 'Kisan Khidmat Ghar app' link and the Kisan Sathi platform.",
+   "jurisdiction": "panchayat level across the UT",
+   "relation_to_skuast": null,
+   "url": "https://hadp.jk.gov.in/pdfs/ig.pdf",
+   "checked": "2026-12-26",
+   "confidence": "partial",
+   "note": "Verified from the APD's own guidelines document only; no dedicated KKG page on a government site was loaded. Figures circulating in press reporting (2,000 planned KKGs, Rs 463 crore, 1,309 operational, 8.02 lakh farmers registered on Kisan Sathi) are NOT verified here and are not asserted. The operating model (franchise-based Krishi Udyamis with CSC IDs, POS machines) likewise comes from press reporting only."
+  },
+  {
+   "name": "Daksh Kisan - HADP Learning Management System",
+   "type": "programme unit",
+   "role": "Live Moodle-based learning platform branded 'Daksh Kisan | Agriculture Production Department J&K', offering certificate courses in four languages for farmers and agri-preneurs (the site states over 171 certificate courses), plus SMS-based advisory registration for seasonal, disease/pest, scheme and event advisories from the Agriculture Production Department.",
+   "jurisdiction": "whole UT",
+   "relation_to_skuast": "DIRECT AND VERIFIED: the platform's top-level course categories are literally 'SKUAST Kashmir' and 'SKUAST Jammu'. Courses such as 'Certified Seed Producer Field Crops, Vegetable Crops & Hybrids-SKUAST (K)' and 'Seed Processing Unit -SKUAST (K)' are taught by named SKUAST faculty (e.g. Dr Gowhar, Dr Muneer Ahmed, Dr Latif Ahmed, Dr Z. A. Dar, Dr N. R. Sofi). SKUAST-Kashmir is a content provider to an APD programme platform.",
+   "url": "https://dakshkisan.jk.gov.in/",
+   "checked": "2026-12-26",
+   "confidence": "verified",
+   "note": "This is the clearest machine-readable evidence of an operational SKUAST-K / APD relationship found in this sweep, and it is published by the department rather than the university."
+  },
+  {
+   "name": "Krishi Vigyan Kendra (KVK) network in J&K",
+   "type": "programme unit",
+   "role": "District-level farm science centres. The APD HADP implementation guidelines treat KVKs as frontline delivery partners - 'produced at concerned KVKs of SKUAST- J & K for which funds are earmarked in Action plan', training by 'Field staff of Agriculture Department/ KVK/ Resource person of SKUAST/NBHM', exhibitions 'with the support of KVK/SKUAST', and 'In charge KVKs' seated on district coordination structures alongside SAUs and ATMA. District Level Executive Committees under HADP include a 'Representative from KVKs/ SAUs'.",
+   "jurisdiction": "district level across the UT; nationally administered under ICAR, zonally through ICAR-ATARI Zone-I, Ludhiana",
+   "relation_to_skuast": "ADMINISTERED BY THE UNIVERSITIES: the APD HADP guidelines refer to 'KVKs of SKUAST- J & K' and to the departments being 'technically supported by SKUAST-Jammu, SKUAST-Kashmir and their respective KVKs'. SKUAST-Kashmir's own site carries a 'KVKs' item under its Directorate of Extension. Separately, ICAR-CITH Srinagar lists 'KVK Baramulla' among its own units - so not every KVK in the Kashmir valley is hosted by SKUAST-K; at least one is hosted by ICAR-CITH.",
+   "url": "https://skuastkashmir.ac.in/DisplayDivisionPageInformation.aspx?id=513",
+   "checked": "2026-12-26",
+   "confidence": "partial",
+   "note": "COULD NOT ENUMERATE the J&K KVKs from an official source. SKUAST-Kashmir's own KVK page returns only a navigation shell with no page body. ICAR's KVK portal (kvk.icar.gov.in) and ATARI Zone-I (atari1.icar.gov.in) did not resolve from this network at all - in fact no *.icar.gov.in hostname resolved, including cith.icar.gov.in. Search-engine snippets of the ICAR Telephone Directory 2026 indicate 20 KVKs in J&K (plus 4 in Ladakh) within ATARI Zone-I's 72, split between SKUAST-J and SKUAST-K hosts, but I could not load that directory and do not assert the count or the split."
+  },
+  {
+   "name": "Kisan Sathi portal",
+   "type": "programme unit",
+   "role": "Digital governance / application platform of HADP, surfaced through the HADP portal's applicant, CSC and department logins and farmer tools (Credit Scheme Advisor, DPR Generator, grievance lodging and tracking). Farmers apply to HADP schemes through it.",
+   "jurisdiction": "whole UT",
+   "relation_to_skuast": null,
+   "url": "https://hadp.jk.gov.in/",
+   "checked": "2026-12-26",
+   "confidence": "partial",
+   "note": "Confirmed only as a component surfaced on the HADP portal; I did not load a standalone Kisan Sathi page or verify its registration figures."
+  },
+  {
+   "name": "ICAR - Central Institute of Temperate Horticulture (CITH), Srinagar",
+   "type": "national institute",
+   "role": "ICAR institute at K.D. Farm, Old Air Field, PO Rangreth-191132, Srinagar. Stated mandate: 'To act as national repository of germplasm & scientific information on temperate horticultural crops', with research, technology development and capacity building for sustainable temperate horticulture across 'the Himalayan and hill regions of the country'. Units: Regional Stations at Mukteshwar (Uttarakhand) and Dirang (Arunachal Pradesh), KVK Baramulla, Clean Plant Centers at Srinagar and Mukteshwar, and Post-Entry Quarantine facilities at Srinagar, Mukteshwar and Dirang.",
+   "jurisdiction": "national (HQ in Srinagar; mandate across the Himalayan and hill regions)",
+   "relation_to_skuast": "Published in the APD HADP implementation guidelines: applications for fruit nurseries, rootstock banks, mother orchards and protected cultivation 'shall be scrutinized by a Technical Committee having members from the Department of Horticulture, Jammu/Kashmir, SKUAST, Jammu/Kashmir and CITH, Kashmir (for Kashmir Division)', and eligible rootstock may be sourced 'From Department of Horticulture/SKUAST-JK/CITH-K' or 'CITH/SKUAST'. This is a standing joint statutory-committee relationship under a J&K government programme, NOT an MoU.",
+   "url": "https://icarcith.org.in/",
+   "checked": "2026-12-26",
+   "confidence": "verified",
+   "note": "Its primary ICAR domain cith.icar.gov.in did NOT resolve from this network (as with all *.icar.gov.in hosts tested); the parallel site icarcith.org.in served the content. CITH's own site contains no mention of SKUAST-Kashmir or any MoU with it - it notes only that CITH 'provided critical technical inputs' toward a horticulture development roadmap for J&K without naming a partner. Director: Dr M. K. Verma. CITH also operates a KVK (Baramulla) in the Kashmir valley, which matters for any claim that SKUAST-K hosts all valley KVKs."
+  },
+  {
+   "name": "CSIR - Indian Institute of Integrative Medicine (IIIM), Jammu (with Srinagar branch)",
+   "type": "national institute",
+   "role": "CSIR national laboratory under the Ministry of Science & Technology. Stated aim: to be an 'internationally competitive centre of excellence in all facets of natural products research and technology' - discovery of pharmacologically active natural products from plants and microbes and their conversion into drug leads, preclinical/clinical validation of drugs from Indian systems of medicine, and 'agro-technologies and commercial cultivation of high-value medicinal and aromatic plants' with out-licensing to industry. Divisions: Natural Products and Medicinal Chemistry; Fermentation and Microbial Biotechnology; Plant Sciences and Agrotechnology. Runs the CSIR Aroma Mission (Phase III and 'Aroma Mission 4.0'), the lavender programme and a Lavender Festival, and hosts an Atal Incubation Centre under the AIC-IIIM Bio-Innovation Foundation.",
+   "jurisdiction": "national (CSIR laboratory); cultivation work focused on the Western Himalayas including the Kashmir Valley and Ladakh. Main institute Jammu, branch laboratory Srinagar.",
+   "relation_to_skuast": null,
+   "url": "https://iiim.res.in/",
+   "checked": "2026-12-26",
+   "confidence": "verified",
+   "note": "No mention of SKUAST-Kashmir or any MoU with it anywhere on the site, so relation is null despite obvious thematic overlap with HADP project 5 (medicinal/aromatic plants on a commercial basis), under which the APD guidelines name SKUAST and SKUAST-Jammu for site suitability, facility renovation at SKUAST-K and nursery value-chain work - CSIR-IIIM is not named in those clauses. Director: Dr Zabeer Ahmed. Note SAMETI-J lists 'CSIR' generically among institutes it draws faculty from."
+  },
+  {
+   "name": "Central Silk Board - Central Sericultural Research & Training Institute (CSRTI), Pampore",
+   "type": "national institute",
+   "role": "CSRTI Pampore, Srinagar (192121) under the Central Silk Board, Ministry of Textiles. Its site records that the Central Silk Board set up 'a central Silkworm Seed Station at Pampore Kashmir' in 1958 to maintain foreign and native univoltine/bivoltine silkworm races; its vision is 'to emerge as a premier sericulture research institute of excellence in Northern India' and its mission is promoting 'professionalism in sericulture research, training and extension activities' to raise output, productivity and bivoltine silk quality. Divisions: Silkworm, Host Plant, Biotechnology, SEEM, Training, PMCE, Computer, Administration. Units: RSRS Jammu (J&K), RSRS Gonda (UP), RSRS Sahaspur (Uttarakhand), REC Lamberi (J&K), REC Ghumarwin (HP), REC Basti (UP), and P4 BSF Manasbal (J&K).",
+   "jurisdiction": "national body; this institute's operational area spans J&K, UP, Uttarakhand and HP, with four units inside J&K (Pampore, RSRS Jammu, REC Lamberi, P4 BSF Manasbal)",
+   "relation_to_skuast": "ALREADY A NAMED SKUAST-K PARTNER: Central Silk Board appears among the 87 partners on SKUAST-Kashmir's own collaborations page (held separately). CSRTI Pampore's own site, however, contains no mention of SKUAST-Kashmir, so the specific institute-level relationship is not corroborated here.",
+   "url": "https://csrtipam.co.in/",
+   "checked": "2026-12-26",
+   "confidence": "verified",
+   "note": "Note the institute's site is on a .co.in domain, not a gov domain. The Central Silk Board's own corporate site was not loaded. HADP project 7 'Technological interventions to strengthen Sericulture in J&K' exists but I did not confirm CSB/CSRTI as its implementing partner."
+  },
+  {
+   "name": "National Bee Board (NBB) / National Beekeeping & Honey Mission (NBHM)",
+   "type": "national institute",
+   "role": "COULD NOT CONFIRM a mandate from the Board's own site. Its role in J&K IS verified from the APD HADP implementation guidelines, project 6 'Promotion of Bee Keeping': NBHM is the named funding/guideline head for bee-keeping equipment with DBT, for honey collection/storage/marketing/information and technical centres at 50%, and for a Centre of Excellence - 'CoE shall be established in Jammu District by the Agriculture Department in collaboration with SKUAST-J/K and NBHM' (100%). Beekeeper training is to be delivered by 'Field staff of Agriculture Department/ KVK/ Resource person of SKUAST/NBHM'.",
+   "jurisdiction": "national; operating in J&K through HADP project 6",
+   "relation_to_skuast": "Published in the APD HADP implementation guidelines: the bee-keeping Centre of Excellence in Jammu district is to be established 'by the Agriculture Department in collaboration with SKUAST-J/K and NBHM', and SKUAST resource persons are named alongside NBHM for beekeeper training. Also 'SKUAST/NBHM' appears for per-person training resource costs.",
+   "url": "https://nbb.gov.in/",
+   "checked": "2026-12-26",
+   "confidence": "partial",
+   "note": "nbb.gov.in returns HTTP 200 but is a client-side-rendered single-page app that serves only the literal string 'NBB' to any non-JavaScript fetch; /AboutUs.aspx and /about-us behave identically. The Board's official name, parent ministry and mandate could NOT be confirmed from it. Everything stated above about NBHM's J&K role comes from the APD guidelines PDF, which is a government source but not the Board's."
+  },
+  {
+   "name": "Sher-i-Kashmir Institute of Medical Sciences (SKIMS), Soura, Srinagar",
+   "type": "national institute",
+   "role": "COULD NOT CONFIRM - the site refused automated access.",
+   "jurisdiction": "whole UT (tertiary medical institute, Srinagar)",
+   "relation_to_skuast": "ALREADY A NAMED SKUAST-K PARTNER: 'SKIMS Soura' appears among the 87 partners on SKUAST-Kashmir's own collaborations page (held separately). No corroborating statement was obtained from SKIMS's own site in this sweep.",
+   "url": "https://www.skims.ac.in/",
+   "checked": "2026-12-26",
+   "confidence": "unverified",
+   "note": "www.skims.ac.in returns HTTP 403 Forbidden to automated requests ('You don't have permission to access this resource'), so neither its official name nor its mandate could be read. SKIMS is an autonomous medical institute, not an agriculture body; its relevance here is as an existing SKUAST-K collaborator (likely nutrition/food-safety/one-health), which I could not characterise from a primary source."
+  },
+  {
+   "name": "National Institute of Technology (NIT) Srinagar",
+   "type": "national institute",
+   "role": "Centrally funded technical institute at Srinagar, governed by a Board of Governors, Finance Committee and Senate, with eleven engineering and science departments (Chemical, Mechanical, Civil, Computer Science, Electrical, E&C, Metallurgical, IT, Mathematics, Physics, Chemistry, HSS&M), a Water Resources Centre, a Central Research Facility, and an Innovation & Entrepreneurship cell.",
+   "jurisdiction": "national institute located in Kashmir",
+   "relation_to_skuast": null,
+   "url": "https://nitsri.ac.in/",
+   "checked": "2026-12-26",
+   "confidence": "partial",
+   "note": "Verified as an institution and for its departmental structure, but NO agriculture mandate and NO SKUAST-Kashmir relationship appears on its homepage. Its Water Resources Centre and UBA (Unnat Bharat Abhiyan) activity are the plausible points of contact with the agriculture ecosystem; I did not confirm either. Included because the brief asked for it, not because an agriculture role was established."
+  },
+  {
+   "name": "University of Kashmir",
+   "type": "national institute",
+   "role": "General state university founded as the University of Jammu and Kashmir in 1948 and bifurcated in 1969 into the University of Kashmir (Srinagar, Hazratbal, 247-acre main campus) and the University of Jammu. Organised into Schools, Campuses, Research Centres and Directorates, with affiliated colleges across the Kashmir division.",
+   "jurisdiction": "Kashmir division (plus affiliated colleges)",
+   "relation_to_skuast": null,
+   "url": "https://www.kashmiruniversity.net/",
+   "checked": "2026-12-26",
+   "confidence": "partial",
+   "note": "Verified as an institution and for its founding/bifurcation history from its own About text. I did NOT identify which of its departments or research centres (e.g. Botany, Environmental Science, Earth Sciences, Centre of Research for Development) carry an agriculture-relevant mandate, and no SKUAST-Kashmir relationship is stated on the homepage. The brief asked for 'its relevant departments' - that remains unconfirmed."
+  },
+  {
+   "name": "Indian Institute of Technology (IIT) Jammu",
+   "type": "national institute",
+   "role": "NOT RESEARCHED in this sweep.",
+   "jurisdiction": "national institute located in Jammu",
+   "relation_to_skuast": null,
+   "url": null,
+   "checked": "2026-12-26",
+   "confidence": "unverified",
+   "note": "Deprioritised against the coordinator's stated ordering (J&K departments first, then programme bodies, then national institutes with a J&K presence) and not reached. No URL asserted. Note that SKUAST-Kashmir's collaborations page names IIT KANPUR, not IIT Jammu, among its 87 partners - so an IIT Jammu relationship should not be assumed."
+  },
+  {
+   "name": "Sher-e-Kashmir University of Agricultural Sciences and Technology of Jammu (SKUAST-Jammu)",
+   "type": "national institute",
+   "role": "The sister State Agricultural University, with campuses including Chatha (main), Rakh Dhiansar (ACRA) and RARS Rajouri, and a Directorate of Extension that hosts SAMETI-Jammu and a KVK network (KVK Jammu at R.S. Pura, with Samba, Kathua and Rajouri described in Zone-I documents as cluster KVKs).",
+   "jurisdiction": "Jammu division",
+   "relation_to_skuast": "HOW IT DIFFERS FROM SKUAST-K, per the APD HADP guidelines: the two universities are treated as a matched pair ('SKUAST-J/K', 'the twin Universities') for most capacity-building and technical-backstopping roles, but the guidelines assign them different leads. SKUAST-JAMMU leads integrated farming systems - 'selected beneficiaries shall be done at the two farm universities. SKUAST-Jammu may take lead in this regard, as the live IFS model proposed for adoption exists at Chatha campus of SKUAST-Jammu.' SKUAST-KASHMIR leads market intelligence (receiving the project's R&D budget in annual instalments) and hosts the model floriculture farm. SAMETI, the UT's extension-management training institute, sits inside SKUAST-JAMMU, not SKUAST-K. The oilseeds Project Management Team is chaired by a SKUAST-Kashmir scientist with a SKUAST-Jammu member secretary and a majority of SKUAST-J members.",
+   "url": "https://skuastjammu.ac.in/",
+   "checked": "2026-12-26",
+   "confidence": "verified",
+   "note": "Verified via its own SAMETI page on that domain. Geographic and agro-climatic split is the substantive difference: SKUAST-J covers subtropical Jammu division, SKUAST-K temperate Kashmir. Both are separately named throughout APD/HADP documents; neither substitutes for the other."
+  },
+  {
+   "name": "Food Safety and Standards Authority of India (FSSAI)",
+   "type": "regulator",
+   "role": "COULD NOT CONFIRM - site unreachable.",
+   "jurisdiction": "national",
+   "relation_to_skuast": null,
+   "url": "https://www.fssai.gov.in/",
+   "checked": "2026-12-26",
+   "confidence": "unverified",
+   "note": "www.fssai.gov.in returned HTTP 502 Bad Gateway on 2026-12-26. I did not load any FSSAI page and will not describe its role or its J&K state-level food safety machinery from memory. What a J&K Commissioner of Food Safety does, and whether any SKUAST-K laboratory is an FSSAI-notified referral or recognised lab, is unconfirmed."
+  },
+  {
+   "name": "Agricultural and Processed Food Products Export Development Authority (APEDA)",
+   "type": "regulator",
+   "role": "COULD NOT CONFIRM a role from an APEDA page. Site is reachable (HTTP 200) but was not loaded in this sweep.",
+   "jurisdiction": "national, with a regional office reported at Srinagar",
+   "relation_to_skuast": null,
+   "url": "https://apeda.gov.in/",
+   "checked": "2026-12-26",
+   "confidence": "unverified",
+   "note": "Secondary reporting (not loaded as a primary source) states APEDA opened a Srinagar Regional Office in 2021, that its Agri Export Plan for J&K identifies apple, cherry, walnut, honey, saffron, rice and gucchi, and that it has supported buyer-seller meets, packhouse assistance and GI applications for Baramulla apples and walnuts. None of this is verified. Separately, horticulture.jk.gov.in does reference an 'Agri Export Zone for Apple & Walnut' and carries 'AEZ Information' - that much is from a government page."
+  },
+  {
+   "name": "Protection of Plant Varieties and Farmers' Rights Authority (PPV&FRA)",
+   "type": "regulator",
+   "role": "COULD NOT CONFIRM - site unreachable.",
+   "jurisdiction": "national",
+   "relation_to_skuast": null,
+   "url": "https://ppvfra.gov.in/",
+   "checked": "2026-12-26",
+   "confidence": "unverified",
+   "note": "ppvfra.gov.in returned no HTTP response at all from this network on 2026-12-26. I did not verify its mandate, nor whether any SKUAST-Kashmir variety is registered with it. HADP's seed chain project references the 'Indian seed certification working manual-2021' and a 'Seed Certification Agency' rather than PPV&FRA; the identity of J&K's seed certification agency was not established."
+  },
+  {
+   "name": "Plant Quarantine / Directorate of Plant Protection, Quarantine & Storage (DPPQS)",
+   "type": "regulator",
+   "role": "COULD NOT CONFIRM from the regulator's own site. One concrete J&K trace IS verified: ICAR-CITH Srinagar lists Post-Entry Quarantine (PEQ) facilities at Srinagar (alongside Mukteshwar and Dirang) and Clean Plant Centers at Srinagar - these are the facilities through which imported temperate fruit planting material and rootstock enter J&K.",
+   "jurisdiction": "national; PEQ facility at Srinagar hosted by ICAR-CITH",
+   "relation_to_skuast": null,
+   "url": "https://icarcith.org.in/",
+   "checked": "2026-12-26",
+   "confidence": "partial",
+   "note": "plantquarantineindia.nic.in returned no HTTP response from this network. The URL given is ICAR-CITH's site, which is where the Srinagar PEQ facility is evidenced, NOT a DPPQS page. Whether a DPPQS Plant Quarantine Station exists at Srinagar airport as a distinct office, and who issues phytosanitary certificates in J&K, is unconfirmed."
+  },
+  {
+   "name": "Spices Board India - Regional Office, Srinagar (saffron)",
+   "type": "regulator",
+   "role": "COULD NOT CONFIRM a role from a loaded Spices Board page. Site indianspices.com is reachable (HTTP 200) but was not loaded.",
+   "jurisdiction": "national board (HQ Kochi) with a regional office reported at Srinagar covering J&K saffron",
+   "relation_to_skuast": null,
+   "url": "https://www.indianspices.com/",
+   "checked": "2026-12-26",
+   "confidence": "unverified",
+   "note": "Secondary reporting (not loaded) states the Government of India established the Saffron Production and Export Development Agency (SPEDA) at Srinagar, that the Spices Board opened a Srinagar Regional Office in 2015 to facilitate SPEDA, with the office at Tiny Hearts Building, Jawahar Nagar, Srinagar, and that Kashmir saffron received a GI tag in 2020. None of this is verified against a Board page. What IS verified from a government source: the Directorate of Agriculture Kashmir runs a saffron mission and publishes 'Good Practices for Saffron Production in Kashmir', and references the India International Kashmir Saffron Trading Centre (IIKSTC)."
+  },
+  {
+   "name": "NABARD - Jammu & Kashmir Regional Office",
+   "type": "financial",
+   "role": "COULD NOT CONFIRM - nabard.org did not respond from this network.",
+   "jurisdiction": "whole UT (regional office)",
+   "relation_to_skuast": null,
+   "url": null,
+   "checked": "2026-12-26",
+   "confidence": "unverified",
+   "note": "nabard.org returned no HTTP response at all on 2026-12-26, so no NABARD page was loaded and no URL for the J&K Regional Office is asserted (I will not guess a content.aspx id). Secondary reporting describes the Rural Business Incubation Centre (RBIC) at SKUAST-Kashmir, Srinagar as a NABARD-sponsored incubation centre, and an RBIC/ISAP India Foundation MoU - this is a plausible and important SKUAST-K relationship but it is UNVERIFIED and relation_to_skuast is therefore left null. NABARD's J&K State Focus Paper / credit potential estimates were not retrieved."
+  },
+  {
+   "name": "Jammu & Kashmir Bank Ltd.",
+   "type": "financial",
+   "role": "Lead bank and the credit arm of HADP. Its own HADP scheme page states the aim of 'transforming the agricultural economy of J&K putting it on a new trajectory of growth' and sets terms: loan up to 90% of project cost, minimum 10% borrower margin, repayment up to 8 years including a moratorium of up to 2 years, interest up to Rs 15 lakh at 1-year MCLR + 1.50% (larger loans per internal rating), NIL processing charges, hypothecation of assets financed, no collateral below Rs 1.60 lakh, two guarantors with ENW 150% between Rs 1.60-10 lakh, and mortgage at 1.25x or credit guarantee cover above Rs 10 lakh. Government subsidy is back-ended, routed via DBT where no credit is taken or released after the first tranche, with a lock-in until the outstanding equals the subsidy released. The page lists the 29 HADP project areas it finances.",
+   "jurisdiction": "whole UT (and beyond)",
+   "relation_to_skuast": null,
+   "url": "https://jkb.bank.in/jk-bank-holistic-agriculture-development-program-hadp",
+   "checked": "2026-12-26",
+   "confidence": "verified",
+   "note": "Neither the Agriculture Production Department nor SKUAST is mentioned on this page - the only government references are generic ('the Government', 'the respective Head of Department') plus a pointer to the HADP portal. Eligibility and per-project maximum costs are deferred to an 'Annexure-A' which I did not load. Note the bank's current domain is jkb.bank.in; the older www.jkbank.com root still resolves but /aboutus/agriculture.php returns 404."
+  },
+  {
+   "name": "J&K State Cooperative Bank and the district/central cooperative banks",
+   "type": "financial",
+   "role": "COULD NOT CONFIRM roles from the banks' own pages. The Registrar Cooperative Societies J&K site carries a 'society_bank.html' page listing cooperative banks, and search snippets of that page indicate nine cooperative banks including the J&K State Cooperative Bank and the Jammu Central, Baramulla Central and Anantnag Central Cooperative Banks, registered under the J&K Cooperative Societies Act 1989.",
+   "jurisdiction": "whole UT (apex) and district level (central cooperative banks)",
+   "relation_to_skuast": null,
+   "url": "https://rcsjk.nic.in/society_bank.html",
+   "checked": "2026-12-26",
+   "confidence": "partial",
+   "note": "The parent regulator's site (rcsjk.nic.in) was loaded and verified, but I did not load the society_bank.html subpage itself, so the count of nine banks and their names are from search snippets of that page rather than a direct read. No individual cooperative bank website was loaded. Their agriculture lending role (PACS, KCC refinance) is NOT described here because I could not source it."
+  }
+ ],
+ "dead_ends": [
+  {
+   "url": "https://hortikashmir.gov.in/",
+   "status": "no response - connection timeout, no HTTP status (tested repeatedly, incl. /About%20Us.html)",
+   "note": "This is the URL the J&K Horticulture Department itself publishes for the Directorate of Horticulture, Kashmir. The directorate serving the entire Kashmir valley has no reachable official website. Its role had to be reconstructed from the parent department's site and the APD HADP guidelines."
+  },
+  {
+   "url": "https://www.jkdhpm.in/",
+   "status": "HTTP 410 Gone (also jkdhpm.in, /notices.aspx, /pdf/CitizensCharter.pdf)",
+   "note": "Site of the Directorate of Horticulture (Planning & Marketing) - the UT's agri-marketing directorate and the HADP market-infrastructure implementing agency. 410 is a deliberate 'permanently removed' status, not a transient outage, yet horticulture.jk.gov.in still links it. Any citation of a jkdhpm.in Citizens Charter as a live source is now invalid."
+  },
+  {
+   "url": "https://jkhpmc.jk.gov.in/",
+   "status": "NXDOMAIN - DNS resolution fails entirely (also /Organization/About, /Contact)",
+   "note": "Site of the J&K Horticultural Produce Marketing & Processing Corporation. Still indexed by search engines with page titles and contact details, so it existed recently; the hostname no longer resolves. A UT public-sector corporation is therefore undocumented online."
+  },
+  {
+   "url": "https://horticulture.jk.gov.in/organisationChart.html",
+   "status": "HTTP 404 - 'File or directory not found'",
+   "note": "Indexed by search engines and linked from the department's own navigation, but missing. This was the page that would have given the authoritative organisation chart for the Horticulture Department."
+  },
+  {
+   "url": "https://kashmirhorticulture.com/",
+   "status": "HTTP 404 at root (serves /Documents/* PDFs)",
+   "note": "A third Kashmir horticulture domain which serves documents (e.g. JKCIP procurement notices) but has no homepage. Together with hortikashmir.gov.in and jkhorticulture.in, this makes three competing domains for one directorate, none of them fully working."
+  },
+  {
+   "url": "https://fisheries.jk.gov.in/",
+   "status": "HTTP 200 but TLS certificate expired 19 Oct 2026 (CN=fisheries.jk.gov.in, notBefore 21 Jul 2026)",
+   "note": "The Directorate of Fisheries site is up but unreachable by any client that validates certificates, including ordinary browsers and standard fetch tools. Readable only with verification disabled. A 90-day certificate was allowed to lapse."
+  },
+  {
+   "url": "https://cadjmu.jk.gov.in",
+   "status": "no HTTP response",
+   "note": "Command Area Development Jammu. Published as a link on apd.jk.gov.in; its Kashmir counterpart (cadkashmir.jk.gov.in) works."
+  },
+  {
+   "url": "https://jkcip.jk.gov.in/",
+   "status": "HTTP 200 but serves an empty shell containing only the string 'JKCIP'",
+   "note": "The Government of J&K's portal for a US$217 million, seven-year IFAD-financed project covering all 20 districts has no content whatsoever. The project had to be documented from IFAD's own factsheet instead."
+  },
+  {
+   "url": "https://nbb.gov.in/",
+   "status": "HTTP 200 but client-side-rendered SPA serving only the string 'NBB' (also /AboutUs.aspx, /about-us)",
+   "note": "National Bee Board. Unreadable without a JavaScript runtime; its official name, parent ministry and mandate could not be confirmed. NBHM's J&K role was recovered from the APD HADP guidelines instead."
+  },
+  {
+   "url": "https://www.fssai.gov.in/",
+   "status": "HTTP 502 Bad Gateway",
+   "note": "FSSAI. No page loaded; its role and any J&K food-safety machinery left undescribed rather than written from memory."
+  },
+  {
+   "url": "https://ppvfra.gov.in/",
+   "status": "no HTTP response",
+   "note": "Protection of Plant Varieties and Farmers' Rights Authority. Unreachable from this network."
+  },
+  {
+   "url": "https://plantquarantineindia.nic.in/",
+   "status": "no HTTP response",
+   "note": "Directorate of Plant Protection, Quarantine & Storage. Unreachable; the only verified J&K quarantine trace is the PEQ facility listed by ICAR-CITH Srinagar."
+  },
+  {
+   "url": "https://www.nabard.org/",
+   "status": "no HTTP response (also /content.aspx?id=511)",
+   "note": "NABARD. Unreachable from this network, so the J&K Regional Office could not be documented and the reported NABARD sponsorship of SKUAST-K's Rural Business Incubation Centre could not be verified."
+  },
+  {
+   "url": "https://www.skims.ac.in/",
+   "status": "HTTP 403 Forbidden - 'You don't have permission to access this resource'",
+   "note": "SKIMS Soura blocks automated clients. It is a named SKUAST-K partner but nothing could be read from its own site."
+  },
+  {
+   "url": "https://cith.icar.gov.in/",
+   "status": "DNS does not resolve (as with every *.icar.gov.in hostname tested, incl. kvk.icar.gov.in and atari1.icar.gov.in)",
+   "note": "ICAR's whole gov.in subdomain tree was unreachable from this network, which blocked the authoritative KVK roster for J&K and ATARI Zone-I. ICAR-CITH itself was recovered via its parallel domain icarcith.org.in. This looks like a network-side resolution problem rather than ICAR being down, so it should be retried from a different network before concluding anything about ICAR."
+  },
+  {
+   "url": "https://skuastkashmir.ac.in/DisplayDivisionPageInformation.aspx?id=513",
+   "status": "HTTP 200 but navigation shell only - no page body",
+   "note": "SKUAST-Kashmir's own KVKs page. The university's KVK list could not be enumerated from the university itself; its MoU logo strip on the homepage is also unlabelled ('MOU1'..'MOU13')."
+  },
+  {
+   "url": "https://jk.gov.in/jammukashmir/?q=departments",
+   "status": "no response within 30s",
+   "note": "The UT's own departments directory, which would have given the authoritative current list of administrative departments and their URLs post-reorganisation."
+  },
+  {
+   "url": "https://hortijmu.jk.gov.in/aboutus.php",
+   "status": "HTTP 200 with zero-length body (also /about.php)",
+   "note": "Minor: the working About content for Horticulture Jammu is at /AboutUs.html instead."
+  },
+  {
+   "url": "https://hadp.jk.gov.in/pdfs/ig.pdf",
+   "status": "WebFetch failed with ECONNRESET; succeeded via direct download (HTTP 200, 2,016,334 bytes)",
+   "note": "Recorded because the single most valuable primary document in this sweep is not reliably retrievable through ordinary fetch tooling - it needed a direct download and local text extraction."
+  }
+ ]
+}

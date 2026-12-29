@@ -1,0 +1,471 @@
+[
+ {
+  "spray": "I",
+  "stage": "Delayed dormancy",
+  "timing": "Do not spray beyond green tip stage",
+  "oil": [
+   {
+    "product": "Horticulture Mineral Oil",
+    "dose": "2 litres"
+   }
+  ]
+ },
+ {
+  "spray": "II",
+  "stage": "Green tip",
+  "fungicide": [
+   {
+    "product": "Mancozeb 75 WP",
+    "dose": "300 g"
+   },
+   {
+    "product": "Captan 50 WP",
+    "dose": "300 g"
+   },
+   {
+    "product": "Propineb 70 WP",
+    "dose": "300 g"
+   },
+   {
+    "product": "Zineb 75 WP",
+    "dose": "300 g"
+   },
+   {
+    "product": "Metiram 70 WG",
+    "dose": "300 g"
+   }
+  ]
+ },
+ {
+  "spray": "III",
+  "stage": "Pink bud",
+  "timing": "10-14 days after spray II",
+  "fungicide": [
+   {
+    "product": "Metiram 55% + Pyraclostrobin 5% 60 WG",
+    "dose": "100 g"
+   },
+   {
+    "product": "Zineb 68% + Hexaconazole 4% 72 WP",
+    "dose": "100 g"
+   },
+   {
+    "product": "Dodine 65 WP",
+    "dose": "60 g"
+   },
+   {
+    "product": "Dodine 40 SC",
+    "dose": "90 ml"
+   },
+   {
+    "product": "Tebuconazole 6.7% + Captan 26.9% 33.6 SC",
+    "dose": "250 ml"
+   }
+  ],
+  "insecticide": [
+   {
+    "product": "Dimethoate 30 EC",
+    "dose": "100 ml"
+   },
+   {
+    "product": "Thiacloprid 21.7 SC",
+    "dose": "40 ml"
+   }
+  ],
+  "insect_rule": "Dimethoate only if the mineral oil spray was missed; Thiacloprid for blossom thrips when 2 or more thrips per flower are seen"
+ },
+ {
+  "spray": "IV",
+  "stage": "Petal fall",
+  "timing": "When 60-70 per cent petal fall occurs",
+  "fungicide": [
+   {
+    "product": "Difenoconazole 25 EC",
+    "dose": "30 ml"
+   },
+   {
+    "product": "Flusilazole 40 EC",
+    "dose": "20 ml"
+   },
+   {
+    "product": "Trifloxystrobin 25% + Tebuconazole 50% 75 WG",
+    "dose": "40 g"
+   },
+   {
+    "product": "Fluopyram 17.7% + Tebuconazole 17.7% 400 SC",
+    "dose": "50 ml"
+   }
+  ],
+  "insecticide": [
+   {
+    "product": "Dimethoate 30 EC",
+    "dose": "100 ml"
+   },
+   {
+    "product": "Quinalphos 25 EC",
+    "dose": "100 ml"
+   },
+   {
+    "product": "Neem oil 1500 ppm",
+    "dose": "300 ml"
+   }
+  ],
+  "insect_rule": "Need based. Neem oil is to be followed by Lecanicillium lecanii 1.0% WP 500 g or Metarhizium anisopliae 1.0% WP 500 g after a gap of 4 days",
+  "acaricide": [
+   {
+    "product": "Hexythiazox 5.45 EC",
+    "dose": "40 ml"
+   },
+   {
+    "product": "Spiromesifen 22.9 SC",
+    "dose": "40 ml"
+   },
+   {
+    "product": "Fenazaquin 10 EC",
+    "dose": "40 ml"
+   },
+   {
+    "product": "Cyenopyrafen 30 SC",
+    "dose": "30 ml"
+   }
+  ],
+  "mite_rule": "When 4-5 mites per leaf are observed"
+ },
+ {
+  "spray": "V",
+  "stage": "Fruitlet (pea size)",
+  "timing": "10-14 days after spray IV",
+  "fungicide": [
+   {
+    "product": "Zineb 68% + Hexaconazole 4% 72 WP",
+    "dose": "100 g"
+   },
+   {
+    "product": "Dodine 65 WP",
+    "dose": "60 g"
+   },
+   {
+    "product": "Dodine 40 SC",
+    "dose": "90 ml"
+   },
+   {
+    "product": "Fluxapyroxad 250 g/l + Pyraclostrobin 250 g/l 500 SC",
+    "dose": "20 ml"
+   },
+   {
+    "product": "Tebuconazole 6.7% + Captan 26.9% 33.6 SC",
+    "dose": "250 ml"
+   }
+  ],
+  "insecticide": [
+   {
+    "product": "Chlorpyriphos 20 EC",
+    "dose": "100 ml"
+   },
+   {
+    "product": "Dimethoate 30 EC",
+    "dose": "100 ml"
+   },
+   {
+    "product": "Thiacloprid 21.7 SC",
+    "dose": "40 ml"
+   }
+  ],
+  "insect_rule": "For insects",
+  "acaricide": [
+   {
+    "product": "Hexythiazox 5.45 EC",
+    "dose": "40 ml"
+   },
+   {
+    "product": "Spiromesifen 22.9 SC",
+    "dose": "40 ml"
+   }
+  ],
+  "mite_rule": "When more than 5 mites per leaf are observed"
+ },
+ {
+  "spray": "VI",
+  "stage": "Fruit development I",
+  "timing": "12-15 days after spray V",
+  "fungicide": [
+   {
+    "product": "Mancozeb 75 WP",
+    "dose": "300 g"
+   },
+   {
+    "product": "Captan 50 WP",
+    "dose": "300 g"
+   },
+   {
+    "product": "Propineb 70 WP",
+    "dose": "300 g"
+   },
+   {
+    "product": "Zineb 75 WP",
+    "dose": "300 g"
+   },
+   {
+    "product": "Metiram 70 WG",
+    "dose": "300 g"
+   },
+   {
+    "product": "Ziram 80 WP",
+    "dose": "200 g"
+   }
+  ],
+  "insecticide": [
+   {
+    "product": "Chlorpyriphos 20 EC",
+    "dose": "100 ml"
+   },
+   {
+    "product": "Quinalphos 25 EC",
+    "dose": "100 ml"
+   },
+   {
+    "product": "Neem oil 1500 ppm",
+    "dose": "300 ml"
+   }
+  ],
+  "insect_rule": "Need based. Neem oil is to be followed by Lecanicillium lecanii 1.0% WP 500 g",
+  "acaricide": [
+   {
+    "product": "Hexythiazox 5.45 EC",
+    "dose": "40 ml"
+   },
+   {
+    "product": "Spiromesifen 22.9 SC",
+    "dose": "40 ml"
+   }
+  ],
+  "mite_rule": "When population is more than 10 mites per leaf"
+ },
+ {
+  "spray": "VII",
+  "stage": "Fruit development II",
+  "timing": "12-15 days after spray VI",
+  "fungicide": [
+   {
+    "product": "Difenoconazole 25 EC",
+    "dose": "30 ml"
+   },
+   {
+    "product": "Flusilazole 40 EC",
+    "dose": "20 ml"
+   },
+   {
+    "product": "Trifloxystrobin 25% + Tebuconazole 50% 75 WG",
+    "dose": "40 g"
+   },
+   {
+    "product": "Fluxapyroxad 250 g/l + Pyraclostrobin 250 g/l 500 SC",
+    "dose": "20 ml"
+   }
+  ],
+  "insecticide": [
+   {
+    "product": "Dimethoate 30 EC",
+    "dose": "100 ml"
+   },
+   {
+    "product": "Chlorpyriphos 20 EC",
+    "dose": "100 ml"
+   },
+   {
+    "product": "Quinalphos 25 EC",
+    "dose": "100 ml"
+   },
+   {
+    "product": "Thiacloprid 21.7 SC",
+    "dose": "40 ml"
+   }
+  ],
+  "insect_rule": "For insects",
+  "acaricide": [
+   {
+    "product": "Hexythiazox 5.45 EC",
+    "dose": "40 ml"
+   },
+   {
+    "product": "Spiromesifen 22.9 SC",
+    "dose": "40 ml"
+   },
+   {
+    "product": "Fenazaquin 10 EC",
+    "dose": "40 ml"
+   },
+   {
+    "product": "Summer spray Oil",
+    "dose": "750 ml"
+   }
+  ],
+  "mite_rule": "For mites"
+ },
+ {
+  "spray": "VIII",
+  "stage": "Fruit development III",
+  "timing": "12-15 days after spray VII",
+  "fungicide": [
+   {
+    "product": "Mancozeb 75 WP",
+    "dose": "300 g"
+   },
+   {
+    "product": "Zineb 75 WP",
+    "dose": "300 g"
+   },
+   {
+    "product": "Ziram 80 WP",
+    "dose": "200 g"
+   },
+   {
+    "product": "Ziram 27 SC",
+    "dose": "600 ml"
+   },
+   {
+    "product": "Chlorothalonil 75 WP",
+    "dose": "150 g"
+   }
+  ],
+  "insecticide": [
+   {
+    "product": "Chlorpyriphos 20 EC",
+    "dose": "100 ml"
+   },
+   {
+    "product": "Dimethoate 30 EC",
+    "dose": "100 ml"
+   },
+   {
+    "product": "Quinalphos 25 EC",
+    "dose": "100 ml"
+   },
+   {
+    "product": "Thiacloprid 21.7 SC",
+    "dose": "40 ml"
+   },
+   {
+    "product": "Neem oil 1500 ppm",
+    "dose": "300 ml"
+   }
+  ],
+  "insect_rule": "Need based. Neem oil is to be followed by Lecanicillium lecanii 1.0% WP 500 g or Metarhizium anisopliae 1.0% WP 500 g after a gap of 4 days",
+  "acaricide": [
+   {
+    "product": "Fenazaquin 10 EC",
+    "dose": "40 ml"
+   },
+   {
+    "product": "Spiromesifen 22.9 SC",
+    "dose": "40 ml"
+   },
+   {
+    "product": "Cyenopyrafen 30 SC",
+    "dose": "30 ml"
+   }
+  ],
+  "mite_rule": "If population is more than 10 mites per leaf"
+ },
+ {
+  "spray": "IX(a)",
+  "stage": "Fruit development IV",
+  "timing": "12-18 days after spray VIII",
+  "target": "Alternaria leaf blotch and scab",
+  "fungicide": [
+   {
+    "product": "Zineb 68% + Hexaconazole 4% 72 WP",
+    "dose": "100 g"
+   },
+   {
+    "product": "Hexaconazole 5 EC",
+    "dose": "50 ml"
+   },
+   {
+    "product": "Myclobutanil 10 WP",
+    "dose": "70 g"
+   },
+   {
+    "product": "Metiram 55% + Pyraclostrobin 5% 60 WG",
+    "dose": "100 g"
+   }
+  ]
+ },
+ {
+  "spray": "IX(b)",
+  "stage": "Fruit development IV",
+  "timing": "12-18 days after spray VIII",
+  "target": "Marssonina leaf blotch, sooty blotch and flyspeck",
+  "fungicide": [
+   {
+    "product": "Mancozeb 75 WP",
+    "dose": "300 g"
+   },
+   {
+    "product": "Ziram 27 SC",
+    "dose": "600 ml"
+   },
+   {
+    "product": "Propineb 70 WP",
+    "dose": "300 g"
+   },
+   {
+    "product": "Ziram 80 WP",
+    "dose": "200 g"
+   },
+   {
+    "product": "Metiram 70 WG",
+    "dose": "300 g"
+   }
+  ]
+ },
+ {
+  "spray": "X",
+  "stage": "Pre-harvest",
+  "timing": "20-25 days before harvest; need based, for long term storage",
+  "fungicide": [
+   {
+    "product": "Mancozeb 75 WP",
+    "dose": "300 g"
+   },
+   {
+    "product": "Captan 50 WP",
+    "dose": "300 g"
+   },
+   {
+    "product": "Ziram 80 WP",
+    "dose": "200 g"
+   },
+   {
+    "product": "Zineb 75 WP",
+    "dose": "300 g"
+   },
+   {
+    "product": "Metiram 70 WG",
+    "dose": "300 g"
+   }
+  ]
+ },
+ {
+  "spray": "XII",
+  "stage": "Post-harvest",
+  "insecticide": [
+   {
+    "product": "Chlorpyriphos 20 EC",
+    "dose": "100 ml"
+   },
+   {
+    "product": "Quinalphos 25 EC",
+    "dose": "100 ml"
+   }
+  ],
+  "insect_rule": "Chlorpyriphos need based; Quinalphos where apple blotch leaf miner is a problem",
+  "acaricide": [
+   {
+    "product": "Fenazaquin 10 EC",
+    "dose": "40 ml"
+   }
+  ],
+  "mite_rule": "If population is more than 20 mites per leaf"
+ }
+]

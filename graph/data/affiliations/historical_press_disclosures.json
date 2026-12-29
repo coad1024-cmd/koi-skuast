@@ -1,0 +1,2332 @@
+[
+  {
+    "name": "Jammu and Kashmir Science, Technology and Innovation Council (JKSTIC)",
+    "type": "government",
+    "relationship": "Joint summit collaborator",
+    "description": "Official DIPR Jammu and Kashmir press release PR121026D0003 states that the 13th Sustainable Mountain Development Summit at SKUAST-K Shalimar was jointly organised by SKUAST-Kashmir and the Integrated Mountain Initiative in collaboration with the Jammu and Kashmir Science, Technology and Innovation Council (JKSTIC).",
+    "url": "https://dipr.jk.gov.in/Prnv?n=26316",
+    "locator": "DIPR J&K press release PR121026D0003, paragraph 2",
+    "date": "2026-10-12",
+    "status": "Documented",
+    "aliases": [
+      "JKSTIC"
+    ],
+    "category": "press_disclosure",
+    "sub_units": [
+      {
+        "name": "SKUAST-K Shalimar Campus",
+        "kind": "other",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. Nazir Ahmed Ganai",
+        "role": "Vice-Chancellor",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "programme",
+        "title": "13th Sustainable Mountain Development Summit",
+        "reference": "PR121026D0003",
+        "url": "https://dipr.jk.gov.in/Prnv?n=26316"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-10-12",
+      "end_date": "2026-10-14",
+      "status": "historical"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "soil-water",
+        "orchard-health"
+      ],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Integrated Mountain Initiative (IMI)",
+    "type": "nonprofit",
+    "relationship": "Joint summit organizer",
+    "description": "Official DIPR Jammu and Kashmir press release PR121026D0003 corroborates that the 13th Sustainable Mountain Development Summit at SKUAST-K Shalimar (12–14 October 2026) was jointly organised by SKUAST-Kashmir and the Integrated Mountain Initiative, inaugurated by Chief Minister Omar Abdullah.",
+    "url": "https://dipr.jk.gov.in/Prnv?n=26316",
+    "locator": "DIPR J&K press release PR121026D0003, opening paragraphs",
+    "date": "2026-10-12",
+    "status": "Documented",
+    "category": "press_disclosure",
+    "sub_units": [
+      {
+        "name": "SKUAST-K Shalimar Campus",
+        "kind": "other",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. Nazir Ahmed Ganai",
+        "role": "Vice-Chancellor",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "programme",
+        "title": "13th Sustainable Mountain Development Summit",
+        "reference": "PR121026D0003",
+        "url": "https://dipr.jk.gov.in/Prnv?n=26316"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-10-12",
+      "end_date": "2026-10-14",
+      "status": "historical"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "soil-water"
+      ],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "International Fund for Agricultural Development (IFAD)",
+    "type": "international organization",
+    "relationship": "Joint programme supervision review",
+    "description": "Official DIPR Jammu and Kashmir press release PR231226D0004 records that IFAD's Partial Supervision Mission (15–23 December 2026) for the US$217.18M (Rs 1,800 crore, 2024–2031) JKCIP project reviewed SKUAST-Kashmir's work on FPOs, incubation, start-ups, and Centres of Excellence, and released two SKUAST-K JKCIP publications.",
+    "url": "https://dipr.jk.gov.in/Prnv?n=26726",
+    "locator": "DIPR J&K press release PR231226D0004, Mission review and publications paragraphs",
+    "date": "2026-12-23",
+    "status": "Documented",
+    "category": "international_body",
+    "people": [
+      {
+        "name": "Shreekantha Shetty",
+        "role": "Mission Leader",
+        "affiliation": "partner"
+      },
+      {
+        "name": "Meera Mishra",
+        "role": "IFAD Country Director, India",
+        "affiliation": "partner"
+      },
+      {
+        "name": "Marc de Sousa Shields",
+        "role": "Country Coordinator",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "programme",
+        "title": "Jammu and Kashmir Competitiveness Improvement of Agriculture and Allied Sectors Project (JKCIP)",
+        "reference": "PR231226D0004",
+        "url": "https://dipr.jk.gov.in/Prnv?n=26726"
+      },
+      {
+        "kind": "publication",
+        "title": "Farmer Collectives, Opportunities and Growth of New FPOs in Kashmir",
+        "reference": null,
+        "url": null
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2024-06-20",
+      "end_date": "2031",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "finance-risk",
+        "market-compliance",
+        "postharvest"
+      ],
+      "works": [
+        "fpo-formation",
+        "market-linkage"
+      ],
+      "districts": []
+    }
+  },
+  {
+    "name": "Agricultural and Processed Food Products Export Development Authority (APEDA)",
+    "type": "government",
+    "relationship": "Signed MoU and export capacity building",
+    "description": "PIB release PRID 1762138 reports that APEDA signed an MoU with SKUAST for technical support and promotional activities for J&K and Ladakh agricultural exports, sensitized SKUAST officials on NPOP organic and ISO-17056 standards, and held a capacity-building programme at SKUAST-K Srinagar on 23 September 2021.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1762138&reg=48&lang=2",
+    "locator": "PIB PRID 1762138, paragraphs on MoUs and Vanijya Saptah capacity building",
+    "date": "2021-10-08",
+    "status": "Documented",
+    "category": "press_disclosure",
+    "instruments": [
+      {
+        "kind": "MoU",
+        "title": "APEDA–SKUAST technical support and export promotion MoU",
+        "reference": "PRID=1762138",
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1762138&reg=48&lang=2"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2021-09-23",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "market-compliance",
+        "postharvest"
+      ],
+      "works": [
+        "apeda-registration",
+        "organic-certification",
+        "gi-certification",
+        "saffron-processing"
+      ],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Agricultural and Processed Food Products Export Development Authority (APEDA)",
+    "type": "government",
+    "relationship": "Laboratory upgradation financial assistance",
+    "description": "Press disclosure reports that APEDA provided financial assistance for the upgradation of the food testing laboratory at SKUAST-Kashmir to meet importing countries' regulatory and quality assurance requirements.",
+    "url": "https://brighterkashmir.com/apeda-strengthens-jks-agri-export-ecosystem",
+    "locator": "APEDA Strengthens J&K's Agri Export Ecosystem, paragraph 5",
+    "date": "2026-01-15",
+    "status": "Documented",
+    "category": "press_disclosure",
+    "sub_units": [
+      {
+        "name": "Food Testing Laboratory, SKUAST-K",
+        "kind": "centre",
+        "district": "srinagar"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-15",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "market-compliance",
+        "soil-water"
+      ],
+      "works": [
+        "apeda-registration",
+        "residue-testing"
+      ],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Ladakh Autonomous Hill Development Council (LAHDC), Kargil",
+    "type": "government",
+    "relationship": "Joint Kisan Mela extension event",
+    "description": "Official UT Ladakh Administration release records that Chairman/CEC LAHDC Kargil Feroz Ahmad Khan and Executive Councillors inaugurated and co-hosted a mega Kisan Mela organized by SKUAST-Kashmir at Indoor Stadium, Kargil, featuring stalls from SKUAST-K KVKs (Srinagar, Shopian, Ganderbal, Bandipora) alongside Leh and Kargil KVKs.",
+    "url": "https://ladakh.gov.in/skuast-kashmir-organizes-kisan-mela-in-kargil/",
+    "locator": "Administration of UT of Ladakh release, Kargil, 24 September 2022",
+    "date": "2022-09-24",
+    "status": "Documented",
+    "aliases": [
+      "LAHDC Kargil"
+    ],
+    "category": "government_extension",
+    "sub_units": [
+      {
+        "name": "Directorate of Extension",
+        "kind": "directorate",
+        "district": "srinagar"
+      },
+      {
+        "name": "KVK Srinagar",
+        "kind": "kvk",
+        "district": "srinagar"
+      },
+      {
+        "name": "KVK Shopian",
+        "kind": "kvk",
+        "district": "shopian"
+      },
+      {
+        "name": "KVK Ganderbal",
+        "kind": "kvk",
+        "district": "ganderbal"
+      },
+      {
+        "name": "KVK Bandipora",
+        "kind": "kvk",
+        "district": "bandipora"
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. Dil Mohd Maqdoomi",
+        "role": "Director Extension",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Feroz Ahmad Khan",
+        "role": "Chairman/CEC",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "programme",
+        "title": "Mega Kisan Mela, Kargil",
+        "reference": null,
+        "url": "https://ladakh.gov.in/skuast-kashmir-organizes-kisan-mela-in-kargil/"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2022-09-24",
+      "end_date": "2022-09-24",
+      "status": "historical"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "planting-material",
+        "postharvest"
+      ],
+      "works": [
+        "seed-supply",
+        "cold-storage"
+      ],
+      "districts": [
+        "kargil"
+      ]
+    }
+  },
+  {
+    "name": "Ladakh Autonomous Hill Development Council (LAHDC), Kargil",
+    "type": "government",
+    "relationship": "Joint innovation orientation programme",
+    "description": "Official UT Ladakh Administration release records that SKIIE Centre, SKUAST-K and KVK Kargil (University of Ladakh) organised a one-day BIRAC E-YUVA Orientation Programme at KVK Kargil, with LAHDC Kargil Councillor Manzoor Hussain participating as Chief Guest.",
+    "url": "https://ladakh.gov.in/e-yuva-orientation-programme-organised-at-kvk-kargil-to-promote-innovation-and-entrepreneurship-among-students/",
+    "locator": "Administration of UT of Ladakh release, Kargil, 24 September 2026",
+    "date": "2026-09-24",
+    "status": "Documented",
+    "category": "government_extension",
+    "sub_units": [
+      {
+        "name": "SKUAST-K Innovation, Incubation and Entrepreneurship (SKIIE) Centre",
+        "kind": "centre",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Dr. Naveed Hamid",
+        "role": "Chief Coordinator-cum-CEO, SKIIE",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Dr. Rizwan Jeelani",
+        "role": "E-YUVA Coordinator",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Manzoor Hussain",
+        "role": "Hon'ble Councillor",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "programme",
+        "title": "BIRAC E-YUVA Orientation Programme at KVK Kargil",
+        "reference": null,
+        "url": "https://ladakh.gov.in/e-yuva-orientation-programme-organised-at-kvk-kargil-to-promote-innovation-and-entrepreneurship-among-students/"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-09-24",
+      "end_date": "2026-09-24",
+      "status": "historical"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "finance-risk"
+      ],
+      "works": [],
+      "districts": [
+        "kargil"
+      ]
+    }
+  },
+  {
+    "name": "University of Ladakh",
+    "type": "university",
+    "relationship": "Joint KVK innovation programme",
+    "description": "Official UT Ladakh Administration release documents that SKUAST-K Innovation, Incubation and Entrepreneurship Centre (SKIIE) and KVK Kargil (University of Ladakh) jointly organised the one-day E-YUVA Orientation Programme on 24 September 2026 at KVK Kargil.",
+    "url": "https://ladakh.gov.in/e-yuva-orientation-programme-organised-at-kvk-kargil-to-promote-innovation-and-entrepreneurship-among-students/",
+    "locator": "Administration of UT of Ladakh release, Kargil, 24 September 2026",
+    "date": "2026-09-24",
+    "status": "Documented",
+    "category": "academic_mou",
+    "sub_units": [
+      {
+        "name": "SKUAST-K Innovation, Incubation and Entrepreneurship (SKIIE) Centre",
+        "kind": "centre",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Dr. Naveed Hamid",
+        "role": "Chief Coordinator-cum-CEO, SKIIE",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Dr. Nasreen Fatima",
+        "role": "Head, KVK Kargil",
+        "affiliation": "partner"
+      },
+      {
+        "name": "Dr. Mansoor Hussain",
+        "role": "Scientist (Agricultural Economics), KVK Kargil",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "programme",
+        "title": "E-YUVA Orientation Programme at KVK Kargil",
+        "reference": null,
+        "url": "https://ladakh.gov.in/e-yuva-orientation-programme-organised-at-kvk-kargil-to-promote-innovation-and-entrepreneurship-among-students/"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-09-24",
+      "end_date": "2026-09-24",
+      "status": "historical"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "orchard-health"
+      ],
+      "works": [],
+      "districts": [
+        "kargil"
+      ]
+    }
+  },
+  {
+    "name": "Department of Agriculture, Nyoma (Leh)",
+    "type": "government",
+    "relationship": "Joint farmer extension programme",
+    "description": "Official District Leh NIC portal records that Krishi Vigyan Kendra, SKUAST-K Nyoma, in collaboration with the Department of Agriculture, Nyoma, organized a PM-KISAN 17th instalment live screening, farmer interaction, and on-spot e-KYC camp at KVK Nyoma on 18 June 2024.",
+    "url": "https://leh.nic.in/krishi-vigyan-kendra-skuast-k-nyoma-in-collaboration-with-department-of-agriculture-nyoma-organized-live-screening-regarding-release-of-17th-instalment-of-pm-kisan-at-kvk-nyoma-on-18th-of-june-2024/",
+    "locator": "District Leh NIC event release, 18 June 2024",
+    "date": "2024-06-18",
+    "status": "Documented",
+    "category": "government_extension",
+    "sub_units": [
+      {
+        "name": "KVK Nyoma",
+        "kind": "kvk",
+        "district": "leh"
+      }
+    ],
+    "people": [
+      {
+        "name": "Dr. Phuntsog Tundup",
+        "role": "Head, KVK Nyoma",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Dr. Tashi Dolkar",
+        "role": "Subject Matter Specialist (Home Science)",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Tsering Dolker",
+        "role": "Agriculture Extension Officer, Nyoma",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "scheme",
+        "title": "PM-KISAN 17th Instalment Farmer Outreach and e-KYC",
+        "reference": null,
+        "url": "https://leh.nic.in/krishi-vigyan-kendra-skuast-k-nyoma-in-collaboration-with-department-of-agriculture-nyoma-organized-live-screening-regarding-release-of-17th-instalment-of-pm-kisan-at-kvk-nyoma-on-18th-of-june-2024/"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2024-06-18",
+      "end_date": "2024-06-18",
+      "status": "historical"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "finance-risk"
+      ],
+      "works": [
+        "subsidy-application"
+      ],
+      "districts": [
+        "leh"
+      ]
+    }
+  },
+  {
+    "name": "Mission YUVA, Government of Jammu and Kashmir",
+    "type": "government",
+    "relationship": "Signed tripartite MoU",
+    "description": "Press disclosure reports that SKUAST-K, Mission YUVA (Government of Jammu and Kashmir), and IIM Jammu signed a tripartite MoU on 19 August 2026 to mentor, evaluate, finance, and incubate youth-led neo-innovative startups across J&K through SKUAST-K's SKIIE Centre.",
+    "url": "https://brighterkashmir.com/skuast-k-mission-yuva-iim-jammu-join-hands",
+    "locator": "SKUAST-K, Mission YUVA, IIM Jammu join hands, 19 August 2026",
+    "date": "2026-08-19",
+    "status": "Documented",
+    "aliases": [
+      "Mission YUVA",
+      "Mission Youth, Jammu and Kashmir"
+    ],
+    "category": "press_disclosure",
+    "sub_units": [
+      {
+        "name": "SKUAST-K Innovation, Incubation and Entrepreneurship (SKIIE) Centre",
+        "kind": "centre",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. Nazir Ahmad Ganai",
+        "role": "Vice-Chancellor",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Dr. Naveed Hamid",
+        "role": "CEO, SKIIE Centre",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Waseem Raja",
+        "role": "Joint Director, Mission YUVA",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "MoU",
+        "title": "Tripartite MoU between SKUAST-K, Mission YUVA, and IIM Jammu",
+        "reference": null,
+        "url": "https://brighterkashmir.com/skuast-k-mission-yuva-iim-jammu-join-hands"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-08-19",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "finance-risk"
+      ],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Indian Institute of Management Jammu",
+    "type": "university",
+    "relationship": "Signed tripartite MoU",
+    "description": "Press disclosure reports that IIM Jammu's Mission YUVA vertical signed a tripartite MoU with SKUAST-K and Mission YUVA on 19 August 2026 to provide selection, evaluation, and incubation mentorship for youth-led startups.",
+    "url": "https://brighterkashmir.com/skuast-k-mission-yuva-iim-jammu-join-hands",
+    "locator": "SKUAST-K, Mission YUVA, IIM Jammu join hands, 19 August 2026",
+    "date": "2026-08-19",
+    "status": "Documented",
+    "category": "academic_mou",
+    "sub_units": [
+      {
+        "name": "SKUAST-K Innovation, Incubation and Entrepreneurship (SKIIE) Centre",
+        "kind": "centre",
+        "district": "srinagar"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "MoU",
+        "title": "Tripartite MoU between SKUAST-K, Mission YUVA, and IIM Jammu",
+        "reference": null,
+        "url": "https://brighterkashmir.com/skuast-k-mission-yuva-iim-jammu-join-hands"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-08-19",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "finance-risk"
+      ],
+      "works": [],
+      "districts": [
+        "srinagar",
+        "jammu"
+      ]
+    }
+  },
+  {
+    "name": "Noorsa Innovations Private Limited",
+    "type": "company",
+    "relationship": "Incubated startup agreement",
+    "description": "Press disclosure reports that SKUAST-K's SKIIE Centre signed an incubation agreement with Noorsa Innovations Pvt. Ltd. on 19 August 2026 as immediate implementation of the SKUAST-K, Mission YUVA, and IIM Jammu tripartite MoU.",
+    "url": "https://brighterkashmir.com/skuast-k-mission-yuva-iim-jammu-join-hands",
+    "locator": "SKUAST-K, Mission YUVA, IIM Jammu join hands, paragraph 3",
+    "date": "2026-08-19",
+    "status": "Documented",
+    "category": "industry_licensing",
+    "sub_units": [
+      {
+        "name": "SKUAST-K Innovation, Incubation and Entrepreneurship (SKIIE) Centre",
+        "kind": "centre",
+        "district": "srinagar"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "agreement",
+        "title": "SKIIE Incubation Agreement with Noorsa Innovations Pvt. Ltd.",
+        "reference": null,
+        "url": "https://brighterkashmir.com/skuast-k-mission-yuva-iim-jammu-join-hands"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-08-19",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "FarmHealth Innovations Private Limited",
+    "type": "company",
+    "relationship": "Incubated startup agreement",
+    "description": "Press disclosure reports that SKUAST-K's SKIIE Centre signed an incubation agreement with FarmHealth Innovations Private Limited on 19 August 2026 as immediate implementation of the SKUAST-K, Mission YUVA, and IIM Jammu tripartite MoU.",
+    "url": "https://brighterkashmir.com/skuast-k-mission-yuva-iim-jammu-join-hands",
+    "locator": "SKUAST-K, Mission YUVA, IIM Jammu join hands, paragraph 3",
+    "date": "2026-08-19",
+    "status": "Documented",
+    "category": "industry_licensing",
+    "sub_units": [
+      {
+        "name": "SKUAST-K Innovation, Incubation and Entrepreneurship (SKIIE) Centre",
+        "kind": "centre",
+        "district": "srinagar"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "agreement",
+        "title": "SKIIE Incubation Agreement with FarmHealth Innovations Private Limited",
+        "reference": null,
+        "url": "https://brighterkashmir.com/skuast-k-mission-yuva-iim-jammu-join-hands"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-08-19",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "National Institute of Fashion Technology (NIFT), Srinagar",
+    "type": "university",
+    "relationship": "Signed MoU",
+    "description": "SKUAST-K and NIFT Srinagar signed an MoU at Shalimar on 14 August 2026 to combine SKUAST-K's scientific expertise with NIFT Srinagar's design and fashion technology capabilities for value addition in wool, pashmina, and silk products.",
+    "url": "https://www.dailyexcelsior.com/skuast-k-nift-srinagar-sign-mou-for-collaboration/",
+    "locator": "Daily Excelsior report, 15 August 2026",
+    "date": "2026-08-14",
+    "status": "Documented",
+    "aliases": [
+      "NIFT Srinagar"
+    ],
+    "category": "academic_mou",
+    "sub_units": [
+      {
+        "name": "Division of Livestock Products Technology (LPT)",
+        "kind": "division",
+        "district": "ganderbal"
+      },
+      {
+        "name": "SKUAST-K Innovation, Incubation and Entrepreneurship (SKIIE) Centre",
+        "kind": "centre",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. Nazir Ahmad Ganai",
+        "role": "Vice-Chancellor",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Dr. Asif Hassan",
+        "role": "Head, Division of Livestock Products Technology",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Dr. Naveed Hamid",
+        "role": "CEO, SKIIE Centre",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Monica Gupta",
+        "role": "Director, NIFT Srinagar",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "MoU",
+        "title": "SKUAST-K and NIFT Srinagar Collaboration MoU",
+        "reference": null,
+        "url": "https://www.dailyexcelsior.com/skuast-k-nift-srinagar-sign-mou-for-collaboration/"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-08-14",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "livestock-fibre",
+        "market-compliance"
+      ],
+      "works": [
+        "wool-grading"
+      ],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Al-Shanara Private Limited",
+    "type": "company",
+    "relationship": "Signed MoU",
+    "description": "SKUAST-K's Research Centre for Residue and Quality Analysis (RCRQA) signed an MoU with Al-Shanara Pvt. Ltd., Anantnag on 16 October 2026 to expand food safety, pesticide residue, contaminant, soil, and water analytical testing services for farmers, FPOs, processors, and exporters.",
+    "url": "https://www.greaterkashmir.com/business/skuast-k-partners-with-al-shanara-to-expand-food-safety-testing-analytical-services-12683507",
+    "locator": "Greater Kashmir report, 17 October 2026",
+    "date": "2026-10-16",
+    "status": "Documented",
+    "aliases": [
+      "Al-Shanara Pvt. Ltd., Anantnag"
+    ],
+    "category": "industry_licensing",
+    "sub_units": [
+      {
+        "name": "RCRQA — Residue Control and Quality Assurance Centre",
+        "kind": "centre",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. Nazir Ahmad Ganai",
+        "role": "Vice-Chancellor",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Syed Zameer Hussain",
+        "role": "Director Research",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Malik Mukhtar",
+        "role": "Professor and Head, RCRQA",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "MoU",
+        "title": "RCRQA SKUAST-K and Al-Shanara Pvt. Ltd. Analytical Testing MoU",
+        "reference": null,
+        "url": "https://www.greaterkashmir.com/business/skuast-k-partners-with-al-shanara-to-expand-food-safety-testing-analytical-services-12683507"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-10-16",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "soil-water",
+        "market-compliance"
+      ],
+      "works": [
+        "residue-testing",
+        "soil-testing",
+        "water-testing",
+        "fssai-licensing"
+      ],
+      "districts": [
+        "srinagar",
+        "anantnag"
+      ]
+    }
+  },
+  {
+    "name": "Employability.life",
+    "type": "company",
+    "relationship": "Signed agreement",
+    "description": "SKUAST-K signed an agreement with Employability.life (a wholly owned subsidiary of Federation University Australia) on 13 November 2025 to establish a Future of Work Lab providing XPro work-simulated projects across agriculture, food technology, biotechnology, cybersecurity, and AI.",
+    "url": "https://www.greaterkashmir.com/kashmir/skuast-k-signs-agreement-with-employability-life-to-establish-global-future-of-work-lab/",
+    "locator": "Greater Kashmir report, 14 November 2025",
+    "date": "2025-11-13",
+    "status": "Documented",
+    "category": "press_disclosure",
+    "instruments": [
+      {
+        "kind": "agreement",
+        "title": "SKUAST-K and Employability.life Future of Work Lab Agreement",
+        "reference": null,
+        "url": "https://www.greaterkashmir.com/kashmir/skuast-k-signs-agreement-with-employability-life-to-establish-global-future-of-work-lab/"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2025-11-13",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Federation University Australia",
+    "type": "university",
+    "relationship": "Micro-credential issuing partner",
+    "description": "Parent university of Employability.life; under the 13 November 2025 Future of Work Lab agreement with SKUAST-K, SKUAST-K learners receive internationally recognized micro-credentials from Federation University Australia.",
+    "url": "https://www.greaterkashmir.com/kashmir/skuast-k-signs-agreement-with-employability-life-to-establish-global-future-of-work-lab/",
+    "locator": "Greater Kashmir report, 14 November 2025",
+    "date": "2025-11-13",
+    "status": "Documented",
+    "category": "academic_mou",
+    "instruments": [
+      {
+        "kind": "agreement",
+        "title": "Future of Work Lab micro-credential framework",
+        "reference": null,
+        "url": "https://www.greaterkashmir.com/kashmir/skuast-k-signs-agreement-with-employability-life-to-establish-global-future-of-work-lab/"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2025-11-13",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": []
+    }
+  },
+  {
+    "name": "ICAR–National Research Centre for Makhana (ICAR-NRCM)",
+    "type": "research institute",
+    "relationship": "Signed MoU",
+    "description": "SKUAST-K and ICAR–National Research Centre for Makhana, Darbhanga signed an MoU on 8 October 2025 for joint research on aquatic crops including makhana, lotus, and water chestnut, signed by VC Prof. Nazir Ahmad Ganai and ICAR-NRCM Director Dr. Nachiket Kotwaliwale.",
+    "url": "https://brighterkashmir.com/news/skuast-k-icar-nrcm-sign-mou-to-boost-aquatic-crop-research-79449.html",
+    "locator": "Brighter Kashmir report, 8 October 2025",
+    "date": "2025-10-08",
+    "status": "Documented",
+    "aliases": [
+      "ICAR-NRCM",
+      "National Research Centre for Makhana"
+    ],
+    "category": "academic_mou",
+    "people": [
+      {
+        "name": "Prof. Nazir Ahmad Ganai",
+        "role": "Vice-Chancellor",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Dr. Nachiket Kotwaliwale",
+        "role": "Director, ICAR-NRCM",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "MoU",
+        "title": "SKUAST-K and ICAR-NRCM Aquatic Crop Research MoU",
+        "reference": null,
+        "url": "https://brighterkashmir.com/news/skuast-k-icar-nrcm-sign-mou-to-boost-aquatic-crop-research-79449.html"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2025-10-08",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "planting-material"
+      ],
+      "works": [
+        "seed-supply"
+      ],
+      "districts": []
+    }
+  },
+  {
+    "name": "Indian Institute of Technology Bombay",
+    "type": "university",
+    "relationship": "Signed MoU",
+    "description": "SKUAST-Kashmir and IIT Bombay signed an institutional MoU in March 2025 for interdisciplinary research in sustainable agriculture, remote sensing, GIS, digital agriculture, and a collaboration agreement with IIT Bombay's Rural Data Research and Analysis (RuDRA) Lab.",
+    "url": "https://brighterkashmir.com/news/skuast-kashmir-iit-mumbai-sign-mou",
+    "locator": "Brighter Kashmir report, 8 March 2025",
+    "date": "2025-03-08",
+    "status": "Documented",
+    "aliases": [
+      "IIT Mumbai"
+    ],
+    "category": "academic_mou",
+    "people": [
+      {
+        "name": "Prof. Nazir Ahmad Ganai",
+        "role": "Vice-Chancellor",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "MoU",
+        "title": "SKUAST-Kashmir and IIT Bombay MoU and RuDRA Lab Agreement",
+        "reference": null,
+        "url": "https://brighterkashmir.com/news/skuast-kashmir-iit-mumbai-sign-mou"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2025-03-08",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "soil-water"
+      ],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Department of Floriculture, Gardens and Parks, Government of Jammu and Kashmir",
+    "type": "government",
+    "relationship": "Joint capacity-building programme",
+    "description": "SKUAST-K's Division of Floriculture and Landscaping (Faculty of Horticulture) and the Department of Floriculture, Gardens and Parks, Government of J&K jointly organized a capacity-building training programme for floriculture growers on 4 August 2026.",
+    "url": "https://brighterkashmir.com/skuast-k-trains-floriculture-growers",
+    "locator": "Brighter Kashmir report, 5 August 2026",
+    "date": "2026-08-04",
+    "status": "Documented",
+    "category": "government_extension",
+    "sub_units": [
+      {
+        "name": "Division of Floriculture and Landscaping",
+        "kind": "division",
+        "district": "srinagar"
+      },
+      {
+        "name": "Faculty Of Horticulture",
+        "kind": "faculty",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. Raihana Habib Kanth",
+        "role": "Director Extension and Dean, Faculty of Horticulture",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. F.U. Khan",
+        "role": "Faculty member",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Shaik Rasool",
+        "role": "Deputy Director",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "programme",
+        "title": "Floriculture Growers Capacity-Building Training Programme",
+        "reference": null,
+        "url": "https://brighterkashmir.com/skuast-k-trains-floriculture-growers"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-08-04",
+      "end_date": "2026-08-04",
+      "status": "historical"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "planting-material",
+        "market-compliance"
+      ],
+      "works": [
+        "nursery-plants",
+        "market-linkage"
+      ],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "ARJ Innovations",
+    "type": "company",
+    "relationship": "SKUAST-K student startup / joint event participant",
+    "description": "Named as one of three SKUAST-K student startups (founded by Urbina Jain) interacting with growers and sharing venture experience during the 4 August 2026 SKUAST-K and Department of Floriculture training programme.",
+    "url": "https://brighterkashmir.com/skuast-k-trains-floriculture-growers",
+    "locator": "Brighter Kashmir report, 5 August 2026, paragraph 5",
+    "date": "2026-08-04",
+    "status": "Documented",
+    "category": "industry_licensing",
+    "sub_units": [
+      {
+        "name": "Division of Floriculture and Landscaping",
+        "kind": "division",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Urbina Jain",
+        "role": "Founder",
+        "affiliation": "partner"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-08-04",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "planting-material"
+      ],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Gul Poosh",
+    "type": "company",
+    "relationship": "SKUAST-K student startup / joint event participant",
+    "description": "Named as one of three SKUAST-K student startups (founded by Tooba) interacting with growers and sharing venture experience during the 4 August 2026 SKUAST-K and Department of Floriculture training programme.",
+    "url": "https://brighterkashmir.com/skuast-k-trains-floriculture-growers",
+    "locator": "Brighter Kashmir report, 5 August 2026, paragraph 5",
+    "date": "2026-08-04",
+    "status": "Documented",
+    "category": "industry_licensing",
+    "sub_units": [
+      {
+        "name": "Division of Floriculture and Landscaping",
+        "kind": "division",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Tooba",
+        "role": "Founder",
+        "affiliation": "partner"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-08-04",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "planting-material"
+      ],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Florenza",
+    "type": "company",
+    "relationship": "SKUAST-K student startup / joint event participant",
+    "description": "Named as one of three SKUAST-K student startups (founded by Sobia) interacting with growers and sharing venture experience during the 4 August 2026 SKUAST-K and Department of Floriculture training programme.",
+    "url": "https://brighterkashmir.com/skuast-k-trains-floriculture-growers",
+    "locator": "Brighter Kashmir report, 5 August 2026, paragraph 5",
+    "date": "2026-08-04",
+    "status": "Documented",
+    "category": "industry_licensing",
+    "sub_units": [
+      {
+        "name": "Division of Floriculture and Landscaping",
+        "kind": "division",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Sobia",
+        "role": "Founder",
+        "affiliation": "partner"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-08-04",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "planting-material"
+      ],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Department of Social Welfare, Government of Jammu and Kashmir",
+    "type": "government",
+    "relationship": "Joint training programme",
+    "description": "SKUAST-K's College of Temperate Sericulture (CoTS), Mirgund conducted a two-day training programme on 'Economic Viability of Sericulture Enterprise' in collaboration with the Department of Social Welfare, J&K.",
+    "url": "https://kashmirreader.com/2023/09/27/skuast-k-holds-five-day-training-program-on-sericulture-based-farming-system-on-entrepreneurship-development/",
+    "locator": "Kashmir Reader report, 27 September 2023, paragraph 2",
+    "date": "2023-09-27",
+    "status": "Documented",
+    "category": "government_extension",
+    "sub_units": [
+      {
+        "name": "College Of Temperate Sericulture",
+        "kind": "college",
+        "district": "baramulla"
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. M.F. Baqual",
+        "role": "Associate Dean, CoTS",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. K.A. Sahaf",
+        "role": "Head, Division of Silk Product Science",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Dr. Nisar Ahmad Ganie",
+        "role": "Head, Division of Cocoon Crop Production",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "programme",
+        "title": "Training Programme on Economic Viability of Sericulture Enterprise",
+        "reference": null,
+        "url": "https://kashmirreader.com/2023/09/27/skuast-k-holds-five-day-training-program-on-sericulture-based-farming-system-on-entrepreneurship-development/"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2023-09-27",
+      "end_date": "2023-09-27",
+      "status": "historical"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "livestock-fibre"
+      ],
+      "works": [],
+      "districts": [
+        "baramulla"
+      ]
+    }
+  },
+  {
+    "name": "Sericulture Development Department, Jammu and Kashmir",
+    "type": "government",
+    "relationship": "Joint policy expert committee",
+    "description": "SKUAST-K constituted a core expert committee on 30 November 2026 chaired by VC Prof. Nazir Ahmad Ganai with Director General, Sericulture Development Department, J&K (Aijaz Ahmad Bhat) and CSR&TI Pampore (Central Silk Board) to prepare a silk industry revival policy roadmap for the J&K Government.",
+    "url": "https://www.greaterkashmir.com/business/skuast-k-forms-expert-panel-to-prepare-roadmap-for-silk-industry-revival-12854755",
+    "locator": "Greater Kashmir report, 30 November 2026",
+    "date": "2026-11-30",
+    "status": "Documented",
+    "category": "government_extension",
+    "sub_units": [
+      {
+        "name": "College Of Temperate Sericulture",
+        "kind": "college",
+        "district": "baramulla"
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. Nazir Ahmad Ganai",
+        "role": "Vice-Chancellor and Committee Chair",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Mushtaq Rasool Mir",
+        "role": "Associate Dean, CoTS and Committee Convenor",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Aijaz Ahmad Bhat",
+        "role": "Director General, Sericulture Development Department, J&K",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "order",
+        "title": "Core Expert Committee for Silk Industry Revival Roadmap",
+        "reference": null,
+        "url": "https://www.greaterkashmir.com/business/skuast-k-forms-expert-panel-to-prepare-roadmap-for-silk-industry-revival-12854755"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-11-30",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "livestock-fibre",
+        "market-compliance"
+      ],
+      "works": [],
+      "districts": [
+        "baramulla",
+        "pulwama"
+      ]
+    }
+  },
+  {
+    "name": "Central Silk Board",
+    "type": "government",
+    "relationship": "Joint policy expert committee",
+    "description": "Dr. N. Sakthivel, Director, Central Sericultural Research and Training Institute (CSR&TI), Pampore under the Central Silk Board serves on SKUAST-K's 30 November 2026 core expert committee preparing a policy roadmap for revival of J&K's silk industry.",
+    "url": "https://www.greaterkashmir.com/business/skuast-k-forms-expert-panel-to-prepare-roadmap-for-silk-industry-revival-12854755",
+    "locator": "Greater Kashmir report, 30 November 2026, paragraph 5",
+    "date": "2026-11-30",
+    "status": "Documented",
+    "category": "government_extension",
+    "sub_units": [
+      {
+        "name": "College Of Temperate Sericulture",
+        "kind": "college",
+        "district": "baramulla"
+      }
+    ],
+    "people": [
+      {
+        "name": "Dr. N. Sakthivel",
+        "role": "Director, CSR&TI Pampore",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "order",
+        "title": "Core Expert Committee for Silk Industry Revival Roadmap",
+        "reference": null,
+        "url": "https://www.greaterkashmir.com/business/skuast-k-forms-expert-panel-to-prepare-roadmap-for-silk-industry-revival-12854755"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-11-30",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "livestock-fibre"
+      ],
+      "works": [],
+      "districts": [
+        "pulwama",
+        "baramulla"
+      ]
+    }
+  },
+  {
+    "name": "Jain Irrigation Systems Limited",
+    "type": "company",
+    "relationship": "Signed MoU",
+    "description": "SKUAST-Kashmir and Jain Irrigation Systems Limited signed a strategic MoU on 9 September 2024 at Jalgaon for precision farming, micro-irrigation, and smart agricultural solutions in Jammu and Kashmir, signed by VC Prof. Nazir Ahmad Ganai and Joint MD Ajit Jain.",
+    "url": "https://www.greaterkashmir.com/business/skuast-k-jain-irrigations-sign-mou/",
+    "locator": "Greater Kashmir report, 12 September 2024",
+    "date": "2024-09-09",
+    "status": "Documented",
+    "category": "industry_licensing",
+    "people": [
+      {
+        "name": "Prof. Nazir Ahmad Ganai",
+        "role": "Vice-Chancellor",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Ajit Jain",
+        "role": "Joint Managing Director",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "MoU",
+        "title": "SKUAST-Kashmir and Jain Irrigation Systems Limited Precision Farming MoU",
+        "reference": null,
+        "url": "https://www.greaterkashmir.com/business/skuast-k-jain-irrigations-sign-mou/"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2024-09-09",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "soil-water"
+      ],
+      "works": [
+        "micro-irrigation"
+      ],
+      "districts": []
+    }
+  },
+  {
+    "name": "Brooke India",
+    "type": "nonprofit",
+    "relationship": "Signed MoU",
+    "description": "SKUAST-K (Faculty of Veterinary Sciences and Animal Husbandry, Shuhama) signed an MoU with Brooke Hospitals for Animals in India (Brooke India) on 13 November 2024 for equine welfare and care, signed by Dean FVSc & AH Prof. Shayib A. Kamil and Brooke India CEO Brig. J.S. Dharmadheeran (Retd.).",
+    "url": "https://www.greaterkashmir.com/kashmir/skuast-k-inks-mou-with-brooke-india/",
+    "locator": "Greater Kashmir report, 14 November 2024",
+    "date": "2024-11-13",
+    "status": "Documented",
+    "aliases": [
+      "Brooke Hospitals for Animals in India"
+    ],
+    "category": "civic_outreach",
+    "sub_units": [
+      {
+        "name": "Faculty Of Veterinary Sciences & Animal Husbandry",
+        "kind": "faculty",
+        "district": "ganderbal"
+      },
+      {
+        "name": "Division of Veterinary Physiology",
+        "kind": "division",
+        "district": "ganderbal"
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. Nazir Ahmad Ganai",
+        "role": "Vice-Chancellor",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Shayib A. Kamil",
+        "role": "Dean, FVSc & AH",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Azmat Alam Khan",
+        "role": "Associate Director Research and OSD to VC",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Z.A. Pampori",
+        "role": "Head, Division of Veterinary Physiology",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Brig. J.S. Dharmadheeran (Retd.)",
+        "role": "CEO, Brooke India",
+        "affiliation": "partner"
+      },
+      {
+        "name": "Dr. Dinesh Kumar Gupta",
+        "role": "Senior Programme Leader",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "MoU",
+        "title": "SKUAST-K and Brooke India Equine Welfare MoU",
+        "reference": null,
+        "url": "https://www.greaterkashmir.com/kashmir/skuast-k-inks-mou-with-brooke-india/"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2024-11-13",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "livestock-fibre"
+      ],
+      "works": [
+        "vet-service"
+      ],
+      "districts": [
+        "ganderbal"
+      ]
+    }
+  },
+  {
+    "name": "Warehousing Development and Regulatory Authority (WDRA)",
+    "type": "government",
+    "relationship": "Signed MoU",
+    "description": "SKUAST-K and WDRA, New Delhi signed an MoU on 23 November 2023 to conduct stakeholder awareness and training on scientific storage, CA store management, grading, assaying, and e-NWR pledge finance under the W(D&R) Act.",
+    "url": "https://www.greaterkashmir.com/business/skuast-k-wdra-ink-mou/",
+    "locator": "Greater Kashmir report, 24 November 2023",
+    "date": "2023-11-23",
+    "status": "Documented",
+    "aliases": [
+      "WDRA"
+    ],
+    "category": "press_disclosure",
+    "people": [
+      {
+        "name": "Prof. Nazir Ahmad Ganai",
+        "role": "Vice-Chancellor",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Haroon R. Naik",
+        "role": "Director Research",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "T.K. Manoj Kumar",
+        "role": "Chairman, WDRA",
+        "affiliation": "partner"
+      },
+      {
+        "name": "U.K. Dabas",
+        "role": "Under Secretary, WDRA",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "MoU",
+        "title": "SKUAST-K and WDRA Scientific Storage and e-NWR Awareness MoU",
+        "reference": null,
+        "url": "https://www.greaterkashmir.com/business/skuast-k-wdra-ink-mou/"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2023-11-23",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "postharvest",
+        "finance-risk"
+      ],
+      "works": [
+        "ca-storage",
+        "cold-storage",
+        "grading-packing",
+        "loan-dpr"
+      ],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Mission Directorate Poshan, Jammu and Kashmir",
+    "type": "government",
+    "relationship": "Signed MoU",
+    "description": "SKUAST-K and Mission Directorate Poshan, Jammu and Kashmir signed a three-year MoU (reported 15 September 2026) to establish Poshan Vatikas at Anganwadi Centres and build capacity in nutrition-sensitive agriculture under Mission Poshan 2.0.",
+    "url": "https://www.greaterkashmir.com/business/skuast-k-mission-poshan-sign-mou-to-boost-nutrition-through-poshan-vatika-12533223",
+    "locator": "Greater Kashmir report, 15 September 2026",
+    "date": "2026-09-15",
+    "status": "Documented",
+    "aliases": [
+      "Mission Poshan J&K"
+    ],
+    "category": "government_extension",
+    "sub_units": [
+      {
+        "name": "Directorate of Extension",
+        "kind": "directorate",
+        "district": "srinagar"
+      },
+      {
+        "name": "Division of Community Science",
+        "kind": "division",
+        "district": "srinagar"
+      },
+      {
+        "name": "Division of Vegetable Science",
+        "kind": "division",
+        "district": "srinagar"
+      },
+      {
+        "name": "Division of Food Science and Technology",
+        "kind": "division",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. Nazir Ahmad Ganai",
+        "role": "Vice-Chancellor",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Raihana Habib Kanth",
+        "role": "Director Extension",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Massarat Shafi",
+        "role": "Head, Community Science",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Ishfaq Abidi",
+        "role": "Head, Vegetable Sciences",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Dr. Sajad Bhat",
+        "role": "Head, Food Science and Technology",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Sajad Hussain",
+        "role": "Mission Director, Poshan/ICDS",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "MoU",
+        "title": "Three-year SKUAST-K and Mission Directorate Poshan MoU (Poshan Vatika)",
+        "reference": null,
+        "url": "https://www.greaterkashmir.com/business/skuast-k-mission-poshan-sign-mou-to-boost-nutrition-through-poshan-vatika-12533223"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-09-15",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "planting-material"
+      ],
+      "works": [
+        "seed-supply",
+        "nursery-plants"
+      ],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "KIIT-Technology Business Incubator (KIIT-TBI), Bhubaneswar",
+    "type": "association",
+    "relationship": "Signed MoU",
+    "description": "SKUAST-K's SKIIE Centre signed an MoU with KIIT-TBI, KIIT University, Bhubaneswar on 29 April 2024 during a Faculty Development Programme at Shalimar to foster innovation and incubation.",
+    "url": "https://risingkashmir.com/skuast-k-joins-hands-with-kiit-tbi-bhubaneswar-icar-nbagr-karnal/",
+    "locator": "Rising Kashmir report, 29 April 2024",
+    "date": "2024-04-29",
+    "status": "Documented",
+    "aliases": [
+      "KIIT-TBI Bhubaneswar"
+    ],
+    "category": "academic_mou",
+    "sub_units": [
+      {
+        "name": "SKUAST-K Innovation, Incubation and Entrepreneurship (SKIIE) Centre",
+        "kind": "centre",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. Nazir Ahmad Ganai",
+        "role": "Vice-Chancellor",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Dr. Mrutyunjay Saur",
+        "role": "DG R&D and Innovation & CEO KIIT-TBI",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "MoU",
+        "title": "SKIIE SKUAST-K and KIIT-TBI Bhubaneswar Incubation MoU",
+        "reference": null,
+        "url": "https://risingkashmir.com/skuast-k-joins-hands-with-kiit-tbi-bhubaneswar-icar-nbagr-karnal/"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2024-04-29",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "finance-risk"
+      ],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Indian Space Research Organisation (ISRO)",
+    "type": "government",
+    "relationship": "Student research internship",
+    "description": "Press disclosure reports that four SKUAST-K postgraduate and PhD students from the Division of Agrometeorology, Faculty of Horticulture were selected for a three-month research internship at ISRO, Bengaluru (1 January to 31 March 2027) on satellite remote sensing and geospatial crop monitoring.",
+    "url": "https://kashmirlife.net/four-skuast-k-students-selected-for-three-month-isro-internship-465607/",
+    "locator": "Kashmir Life report, 16 December 2026",
+    "date": "2026-12-16",
+    "status": "Documented",
+    "aliases": [
+      "ISRO"
+    ],
+    "category": "press_disclosure",
+    "sub_units": [
+      {
+        "name": "Division of Agrometeorology",
+        "kind": "division",
+        "district": "srinagar"
+      },
+      {
+        "name": "Faculty Of Horticulture",
+        "kind": "faculty",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. Ashaq Pandit",
+        "role": "Dean, Faculty of Horticulture",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Dr. Sameera Qayoom",
+        "role": "Supervisor, Division of Agrometeorology",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "programme",
+        "title": "Three-Month ISRO Remote Sensing Research Internship",
+        "reference": null,
+        "url": "https://kashmirlife.net/four-skuast-k-students-selected-for-three-month-isro-internship-465607/"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2027-01-01",
+      "end_date": "2027-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "orchard-health",
+        "soil-water"
+      ],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Jammu and Kashmir Bank",
+    "type": "company",
+    "relationship": "Signed MoU (preferred banker)",
+    "description": "J&K Bank and SKUAST-K signed an MoU on 16 April 2022 at Shalimar Campus designating J&K Bank as preferred banker for SKUAST employees, granting most-favoured client credit facilities, and assuring startup credit support for SKUAST agripreneurs. Corroborates the baseline Listed record.",
+    "url": "https://www.knskashmir.com/j-k-bank-ties-up-with-skuast-131028",
+    "locator": "Kashmir News Service report, 16 April 2022",
+    "date": "2022-04-16",
+    "status": "Documented",
+    "category": "banking_finance",
+    "sub_units": [
+      {
+        "name": "SKUAST-K Shalimar Campus",
+        "kind": "other",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. Nazir Ahmad Ganai",
+        "role": "Vice-Chancellor",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Dr. Sarfaraz Ahmad",
+        "role": "Director Research",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Dr. Haroon Naik",
+        "role": "Director Planning",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Dr. D.M. Maqdoomi",
+        "role": "Director Extension",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Baldev Prakash",
+        "role": "MD & CEO, J&K Bank",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "MoU",
+        "title": "SKUAST-K and J&K Bank Preferred Banker and Agripreneur Credit MoU",
+        "reference": null,
+        "url": "https://www.knskashmir.com/j-k-bank-ties-up-with-skuast-131028"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2022-04-16",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "finance-risk"
+      ],
+      "works": [
+        "loan-dpr"
+      ],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "National Institute of Engineering, Mysore",
+    "type": "university",
+    "relationship": "Signed MoU",
+    "description": "NIE Mysuru signed an implementation agreement with SKUAST-K's College of Temperate Sericulture (CoTS), Mirgund extending the NIE–CoTS MoU executed on 17 November 2021 to promote temperate sericulture engineering and non-textile silk research. Corroborates the baseline Listed record.",
+    "url": "https://starofmysore.com/nie-signs-mou-to-promote-temperate-sericulture-related-research/",
+    "locator": "Star of Mysore report, 22 January 2022",
+    "date": "2021-11-17",
+    "status": "Documented",
+    "aliases": [
+      "NIE Mysuru"
+    ],
+    "category": "academic_mou",
+    "sub_units": [
+      {
+        "name": "College Of Temperate Sericulture",
+        "kind": "college",
+        "district": "baramulla"
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. M.F. Baqual",
+        "role": "Associate Dean, CoTS Mirgund",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Dr. N.V. Raghavendra",
+        "role": "Principal, NIE Mysuru",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "MoU",
+        "title": "NIE Mysuru and CoTS SKUAST-K Temperate Sericulture Research MoU",
+        "reference": null,
+        "url": "https://starofmysore.com/nie-signs-mou-to-promote-temperate-sericulture-related-research/"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2021-11-17",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "livestock-fibre"
+      ],
+      "works": [],
+      "districts": [
+        "baramulla"
+      ]
+    }
+  },
+  {
+    "name": "Vytautas Magnus University",
+    "type": "university",
+    "relationship": "Signed MoU and joint capsule courses",
+    "description": "Faculty of Forestry, SKUAST-K and Vytautas Magnus University (VMU), Lithuania inaugurated one-month NAHEP-IDP capsule courses on Forest Ecosystem Services and Forest Policy & Governance on 15 June 2021 under their signed MoU covering staff exchange and dual-degree cooperation. Corroborates the baseline Listed record.",
+    "url": "https://www.greaterkashmir.com/uncategorized/skuast-k-vmu-lithuania-organise-course-on-forest-ecosystem-services/",
+    "locator": "Greater Kashmir report, 15 June 2021",
+    "date": "2021-06-15",
+    "status": "Documented",
+    "category": "academic_mou",
+    "sub_units": [
+      {
+        "name": "Faculty Of Forestry",
+        "kind": "faculty",
+        "district": "ganderbal"
+      },
+      {
+        "name": "Division of Silviculture & Agroforestry",
+        "kind": "division",
+        "district": "ganderbal"
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. J.P. Sharma",
+        "role": "Vice-Chancellor",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Nazir Ahmad Ganai",
+        "role": "Director (P&M) and PI, NAHEP",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Masoodi",
+        "role": "Dean, Faculty of Forestry",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Astrida Miceikiene",
+        "role": "Chancellor, VMU",
+        "affiliation": "partner"
+      },
+      {
+        "name": "Prof. Vilma Bijeikiene",
+        "role": "Prorector, VMU",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "MoU",
+        "title": "SKUAST-K and Vytautas Magnus University MoU and NAHEP-IDP Capsule Courses",
+        "reference": null,
+        "url": "https://www.greaterkashmir.com/uncategorized/skuast-k-vmu-lithuania-organise-course-on-forest-ecosystem-services/"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2020-06-27",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "soil-water"
+      ],
+      "works": [],
+      "districts": [
+        "ganderbal"
+      ]
+    }
+  },
+  {
+    "name": "Livestock Development Board Kashmir",
+    "type": "government",
+    "relationship": "Joint veterinary extension training",
+    "description": "Rising Kashmir reports that Dr. Balbir Singh, CEO of Livestock Development Board Kashmir, joined SKUAST-K's Directorate of Extension and NDDB for the A-Help Pashu Sakhi training programmes (Batches 9 & 10) concluded on 28 August 2023. Corroborates the baseline Listed record.",
+    "url": "https://risingkashmir.com/2-training-programs-for-batch-910-of-pashu-sakhis-concluded-at-skuast-k/",
+    "locator": "Rising Kashmir report, 28 August 2023",
+    "date": "2023-08-28",
+    "status": "Documented",
+    "category": "government_extension",
+    "sub_units": [
+      {
+        "name": "Directorate of Extension",
+        "kind": "directorate",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. Dil Mohammad Makhdoomi",
+        "role": "Director Extension",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Dr. Balbir Singh",
+        "role": "CEO, Livestock Development Board Kashmir",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "programme",
+        "title": "A-Help Pashu Sakhi Training Programme (Batches 9 & 10)",
+        "reference": null,
+        "url": "https://risingkashmir.com/2-training-programs-for-batch-910-of-pashu-sakhis-concluded-at-skuast-k/"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2023-08-28",
+      "end_date": "2023-08-28",
+      "status": "historical"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "livestock-fibre"
+      ],
+      "works": [
+        "vet-service"
+      ],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "University of Buffalo, USA",
+    "type": "university",
+    "relationship": "Joint food-systems research and outreach",
+    "description": "Kashmir Observer reports that University at Buffalo's Food Systems Planning and Healthy Communities Lab (UB Food Lab) is collaborating with SKUAST-Kashmir's research team led by Dr. Khalid Masoodi to document and study antioxidant and nutritional properties of indigenous Kashmiri haak. Corroborates the baseline Listed record.",
+    "url": "https://kashmirobserver.net/2024/07/27/from-kashmir-to-world-stage-haak-gets-a-global-boost/",
+    "locator": "Kashmir Observer report, 27 July 2024",
+    "date": "2024-07-27",
+    "status": "Documented",
+    "aliases": [
+      "University at Buffalo"
+    ],
+    "category": "academic_mou",
+    "people": [
+      {
+        "name": "Dr. Khalid Zaffar Masoodi",
+        "role": "Research Team Lead",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Samina Raja",
+        "role": "UB Food Lab Lead",
+        "affiliation": "partner"
+      },
+      {
+        "name": "Alex Judelsohn",
+        "role": "UB Food Lab Researcher",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "programme",
+        "title": "UB Food Lab and SKUAST-K Indigenous Kashmiri Haak Food Systems Collaboration",
+        "reference": null,
+        "url": "https://kashmirobserver.net/2024/07/27/from-kashmir-to-world-stage-haak-gets-a-global-boost/"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2024-07-27",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "planting-material"
+      ],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "National Bureau of Animal Genetic Resources",
+    "type": "research institute",
+    "relationship": "Signed MoU",
+    "description": "SKUAST-K and ICAR-National Bureau of Animal Genetic Resources (ICAR-NBAGR), Karnal signed an MoU on 29 April 2024 for student training and postgraduate research, signed by VC Prof. Nazir Ahmad Ganai and NBAGR Director Dr. Gayandera Mishra.",
+    "url": "https://risingkashmir.com/skuast-k-joins-hands-with-kiit-tbi-bhubaneswar-icar-nbagr-karnal/",
+    "locator": "Rising Kashmir report, 29 April 2024",
+    "date": "2024-04-29",
+    "status": "Documented",
+    "aliases": [
+      "ICAR-NBAGR",
+      "ICAR–National Bureau of Animal Genetic Resources"
+    ],
+    "category": "academic_mou",
+    "people": [
+      {
+        "name": "Prof. Nazir Ahmad Ganai",
+        "role": "Vice-Chancellor",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Dr. Gayandera Mishra",
+        "role": "Director, ICAR-NBAGR",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "MoU",
+        "title": "SKUAST-K and ICAR-NBAGR Student Training and Postgraduate Research MoU",
+        "reference": null,
+        "url": "https://risingkashmir.com/skuast-k-joins-hands-with-kiit-tbi-bhubaneswar-icar-nbagr-karnal/"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2024-04-29",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "livestock-fibre"
+      ],
+      "works": [
+        "ai-breeding"
+      ],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Indian Grassland and Fodder Research Institute",
+    "type": "research institute",
+    "relationship": "Signed MoU",
+    "description": "ICAR-IGFRI, Jhansi and SKUAST-K signed an MoU on 4 June 2024 covering conservation of forage genetic resources, fodder-based agroforestry, hortipastoral development, and grassland rejuvenation, signed by Director Research Prof. Haroon R. Naik and IGFRI Director Dr. Pankaj Kaushal.",
+    "url": "https://www.greaterkashmir.com/education/skuast-k-inks-mou-with-icar-igfri/",
+    "locator": "Greater Kashmir report, 4 June 2024",
+    "date": "2024-06-04",
+    "status": "Documented",
+    "aliases": [
+      "ICAR-IGFRI",
+      "ICAR–Indian Grassland and Fodder Research Institute"
+    ],
+    "category": "academic_mou",
+    "sub_units": [
+      {
+        "name": "Dryland (Karewa) Agriculture Research Station, Budgam",
+        "kind": "station",
+        "district": "budgam"
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. Haroon R. Naik",
+        "role": "Director Research",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Nazir Ahmad Ganai",
+        "role": "Vice-Chancellor",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Dr. Zahoor Ahmad Dar",
+        "role": "Head, DARS Budgam",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Dr. Pankaj Kaushal",
+        "role": "Director, ICAR-IGFRI",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "MoU",
+        "title": "SKUAST-K and ICAR-IGFRI Forage and Grassland Research MoU",
+        "reference": null,
+        "url": "https://www.greaterkashmir.com/education/skuast-k-inks-mou-with-icar-igfri/"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2024-06-04",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "livestock-fibre",
+        "planting-material"
+      ],
+      "works": [
+        "feed-supply",
+        "seed-supply"
+      ],
+      "districts": [
+        "budgam",
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Assam Agricultural University",
+    "type": "university",
+    "relationship": "Signed MoU",
+    "description": "SKUAST-K and Assam Agricultural University (AAU), Jorhat signed an MoU on 13 May 2023 at SKUAST-K Shalimar on the sidelines of the ICAR-World Bank IDP-NAHEP annual review meeting for joint sandwich/twinning postgraduate programmes and faculty exchange.",
+    "url": "https://kashmirreader.com/2023/05/14/skuast-k-sings-mous-with-tnau-aau-for-joint-research-academic-exchange/",
+    "locator": "Kashmir Reader report, 14 May 2023",
+    "date": "2023-05-13",
+    "status": "Documented",
+    "aliases": [
+      "AAU Jorhat"
+    ],
+    "category": "academic_mou",
+    "sub_units": [
+      {
+        "name": "SKUAST-K Shalimar Campus",
+        "kind": "other",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. Nazir Ahmad Ganai",
+        "role": "Vice-Chancellor",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Bidyut Chandan Deka",
+        "role": "Vice-Chancellor, AAU Jorhat",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "MoU",
+        "title": "SKUAST-K and Assam Agricultural University Academic Exchange MoU",
+        "reference": null,
+        "url": "https://kashmirreader.com/2023/05/14/skuast-k-sings-mous-with-tnau-aau-for-joint-research-academic-exchange/"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2023-05-13",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Chaudhary Sarwan Kumar Himachal Pradesh Krishi Vishvavidyalaya",
+    "type": "university",
+    "relationship": "Signed MoU",
+    "description": "SKUAST-K and CSKHPKV, Palampur entered an MoU on 12 September 2022 at SKUAST-K Vice Chancellors' Secretariat for academic and research collaboration, signed by VC Prof. Nazir Ahmad Ganai and CSKHPKV VC Prof. H.K. Chaudhary.",
+    "url": "https://www.greaterkashmir.com/uncategorized/skuast-k-signs-mou/",
+    "locator": "Greater Kashmir report, 12 September 2022",
+    "date": "2022-09-12",
+    "status": "Documented",
+    "aliases": [
+      "CSKHPKV Palampur"
+    ],
+    "category": "academic_mou",
+    "people": [
+      {
+        "name": "Prof. Nazir Ahmad Ganai",
+        "role": "Vice-Chancellor",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Sarfaraz Ahmad Wani",
+        "role": "Director Research",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. M.N. Khan",
+        "role": "Director Education",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. H.K. Chaudhary",
+        "role": "Vice-Chancellor, CSKHPKV",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "MoU",
+        "title": "SKUAST-K and CSKHPKV Palampur Academic and Research MoU",
+        "reference": null,
+        "url": "https://www.greaterkashmir.com/uncategorized/skuast-k-signs-mou/"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2022-09-12",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "National Bank for Agriculture and Rural Development (NABARD)",
+    "type": "government",
+    "relationship": "Funded training centre",
+    "description": "SKUAST-K inaugurated a NABARD-funded Facilitation-cum-Training Centre under the Directorate of Extension / SAMETI on 19 December 2025 alongside graduation of DAESI Batches 5 and 6 in collaboration with MANAGE Hyderabad.",
+    "url": "https://brighterkashmir.com/skuast-k-inaugurates-nabard-training-centre",
+    "locator": "Brighter Kashmir report, 20 December 2025",
+    "date": "2025-12-19",
+    "status": "Documented",
+    "category": "press_disclosure",
+    "sub_units": [
+      {
+        "name": "Directorate of Extension",
+        "kind": "directorate",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. Nazir Ahmad Ganai",
+        "role": "Vice-Chancellor",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "programme",
+        "title": "NABARD-funded Facilitation-cum-Training Centre (SAMETI / DAESI)",
+        "reference": null,
+        "url": "https://brighterkashmir.com/skuast-k-inaugurates-nabard-training-centre"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2025-12-19",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "finance-risk"
+      ],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "National Institute of Agricultural Extension Management (MANAGE)",
+    "type": "research institute",
+    "relationship": "Joint diploma programme",
+    "description": "SKUAST-K's Directorate of Extension celebrated the graduation of its 5th and 6th DAESI diploma batches on 19 December 2025 in collaboration with MANAGE, Hyderabad.",
+    "url": "https://brighterkashmir.com/skuast-k-inaugurates-nabard-training-centre",
+    "locator": "Brighter Kashmir report, 20 December 2025, paragraphs 4–6",
+    "date": "2025-12-19",
+    "status": "Documented",
+    "category": "government_extension",
+    "sub_units": [
+      {
+        "name": "Directorate of Extension",
+        "kind": "directorate",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. Nazir Ahmad Ganai",
+        "role": "Vice-Chancellor",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "programme",
+        "title": "Diploma in Agricultural Extension Services for Input Dealers (DAESI Batches 5 & 6)",
+        "reference": null,
+        "url": "https://brighterkashmir.com/skuast-k-inaugurates-nabard-training-centre"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2025-12-19",
+      "end_date": "2025-12-19",
+      "status": "historical"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "orchard-health",
+        "planting-material"
+      ],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  }
+]

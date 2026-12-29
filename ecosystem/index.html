@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SKUAST-Kashmir research ecosystem map</title>
+<meta name="claude:search" content="An interactive map of the research ecosystem around Sher-e-Kashmir University of Agricultural Sciences and Technology, Kashmir. Four columns run left to right: the money and the rules that create demand, the institutions and centres, the named scientists, and the outputs. Clicking any node shows its figures and the page they were read from. A second half lists the gaps, the published spray economics, and the method. It resembles a provider graph or a funding flow diagram, drawn in a restrained editorial style.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme: light;
+  --plane:#f9f9f9; --surface:#ffffff;
+  --ink:#191919; --ink2:#666666; --ink3:#9c9c9c;
+  --rule:#e7e7e7; --axis:#c2c2c2;
+  --accent:#257de0; --critical:#dc3c3d;
+  --ring:rgba(11,11,11,.10);
+  --sans:"Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif:"Instrument Serif", Georgia, serif;
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --plane:#0b0b0b; --surface:#191919;
+  --ink:#efefef; --ink2:#9c9c9c; --ink3:#666666;
+  --rule:#303030; --axis:#474747;
+  --accent:#338ced; --critical:#dc3c3d;
+  --ring:rgba(255,255,255,.10);
+}
+@media (prefers-color-scheme: dark){
+  :root:where(:not([data-theme="light"])){
+    color-scheme: dark;
+    --plane:#0b0b0b; --surface:#191919;
+    --ink:#efefef; --ink2:#9c9c9c; --ink3:#666666;
+    --rule:#303030; --axis:#474747;
+    --accent:#338ced; --critical:#dc3c3d;
+    --ring:rgba(255,255,255,.10);
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--plane);color:var(--ink);font-family:var(--sans);
+     font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1360px;margin:0 auto;padding:28px 24px 80px}
+header{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap}
+.eyebrow{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);margin:0 0 10px}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(34px,5.2vw,62px);line-height:1.02;
+   letter-spacing:-.01em;margin:0 0 14px;max-width:16ch}
+.lede{max-width:62ch;color:var(--ink);margin:0 0 4px}
+.sub{max-width:68ch;color:var(--ink2);font-size:14px;margin:10px 0 0}
+button.theme{background:var(--surface);border:1px solid var(--ring);color:var(--ink);
+  border-radius:999px;padding:8px 14px;font:inherit;font-size:13px;cursor:pointer}
+button.theme:hover{border-color:var(--axis)}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;
+  background:var(--rule);border:1px solid var(--rule);border-radius:12px;overflow:hidden;margin:34px 0 10px}
+.stat{background:var(--surface);padding:16px 18px}
+.stat .n{font-size:26px;font-weight:500;letter-spacing:-.02em;display:block}
+.stat .l{font-size:12.5px;color:var(--ink2);display:block;margin-top:3px;line-height:1.35}
+
+.panelwrap{display:grid;grid-template-columns:minmax(0,1fr) 332px;gap:18px;margin-top:26px;align-items:start}
+@media (max-width:980px){.panelwrap{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--surface);border:1px solid var(--ring);border-radius:14px}
+.maphead{display:flex;justify-content:space-between;align-items:center;gap:14px;
+  padding:14px 18px;border-bottom:1px solid var(--rule);flex-wrap:wrap}
+.maphead h2{font-size:14px;font-weight:600;margin:0;letter-spacing:-.01em}
+.hint{font-size:12.5px;color:var(--ink2)}
+#map{display:block;width:100%;height:auto}
+.colhead{font-size:11px;letter-spacing:.1em;text-transform:uppercase;fill:var(--ink2)}
+.nodebox{fill:var(--surface);stroke:var(--ring);stroke-width:1}
+.node.on .nodebox{stroke:var(--accent);stroke-width:1.6}
+.node.gap .nodebox{stroke:var(--critical);stroke-dasharray:3 2.5}
+.node.dim{opacity:.26}
+.nodelabel{font-size:12.2px;fill:var(--ink);font-family:var(--sans)}
+.nodemeta{font-size:10.8px;fill:var(--ink2)}
+.node{cursor:pointer}
+.node:focus{outline:none}
+.node:focus-visible .nodebox{stroke:var(--accent);stroke-width:2}
+.link{fill:none;stroke:var(--axis);stroke-width:1;opacity:.5}
+.link.on{stroke:var(--accent);stroke-width:1.8;opacity:1}
+.link.missing{stroke:var(--critical);stroke-dasharray:4 3;opacity:.65}
+.link.dim{opacity:.1}
+.dot{fill:var(--accent)}
+.dot.gapdot{fill:var(--critical)}
+
+aside .card{padding:18px}
+aside h3{margin:0 0 4px;font-size:16px;font-weight:600;letter-spacing:-.01em}
+aside .role{font-size:12.5px;color:var(--ink2);margin:0 0 12px}
+aside dl{margin:0;font-size:13.2px}
+aside dt{font-size:10.8px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink2);margin-top:12px}
+aside dd{margin:3px 0 0}
+aside .src{margin-top:16px;padding-top:12px;border-top:1px solid var(--rule);
+  font-size:11.8px;color:var(--ink2);word-break:break-word}
+aside .src a{color:var(--accent)}
+.placeholder{color:var(--ink2);font-size:13.5px}
+
+section.block{margin-top:52px}
+section.block h2{font-family:var(--serif);font-weight:400;font-size:clamp(24px,3vw,34px);
+  margin:0 0 6px;letter-spacing:-.01em}
+section.block p.intro{color:var(--ink2);max-width:70ch;margin:0 0 20px;font-size:14.5px}
+.gapgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
+.gap{background:var(--surface);border:1px solid var(--ring);border-left:3px solid var(--critical);
+  border-radius:12px;padding:16px 18px}
+.gap h4{margin:0 0 8px;font-size:14.5px;font-weight:600;letter-spacing:-.01em;display:flex;gap:8px;align-items:baseline}
+.gap h4 .mk{color:var(--critical);font-size:12px;font-weight:600;flex:none}
+.gap p{margin:0;font-size:13.3px;color:var(--ink2)}
+
+table{width:100%;border-collapse:collapse;font-size:13.4px;background:var(--surface);
+  border:1px solid var(--ring);border-radius:12px;overflow:hidden}
+th{text-align:left;font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink2);
+  font-weight:500;padding:11px 16px;border-bottom:1px solid var(--rule)}
+td{padding:11px 16px;border-bottom:1px solid var(--rule);vertical-align:top}
+tr:last-child td{border-bottom:none}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+td.src{color:var(--ink2);font-size:12.3px}
+
+.barwrap{background:var(--surface);border:1px solid var(--ring);border-radius:12px;padding:18px 20px 12px}
+.barwrap h4{margin:0 0 2px;font-size:14px;font-weight:600}
+.barwrap p{margin:0 0 16px;font-size:12.8px;color:var(--ink2)}
+.bars{display:flex;align-items:flex-end;gap:10px;height:130px}
+.bar{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;position:relative}
+.bar .fill{width:100%;background:var(--accent);border-radius:4px 4px 0 0;min-height:2px;transition:opacity .12s}
+.bar .v{font-size:11.5px;color:var(--ink);font-variant-numeric:tabular-nums;margin-bottom:4px}
+.bar .y{font-size:11px;color:var(--ink2);margin-top:7px;font-variant-numeric:tabular-nums;
+  border-top:1px solid var(--axis);width:100%;text-align:center;padding-top:6px}
+.bar:hover .fill{opacity:.72}
+
+footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--rule);
+  font-size:12.6px;color:var(--ink2);max-width:80ch}
+footer a{color:var(--accent)}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.2px;
+  background:var(--plane);border:1px solid var(--rule);border-radius:4px;padding:1px 5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div>
+    <p class="eyebrow">SKUAST-Kashmir · research ecosystem</p>
+    <h1>Who does the work, and who pays for it.</h1>
+    <p class="lede">Four columns, left to right: the money and the obligation behind it, the institutions that hold the capability, the people whose names are on the evidence, and what comes out. Every figure was read off a primary page on 25 December 2026, and every node carries the page it came from.</p>
+    <p class="sub">Built as the counterpart to a provider graph. There, firms are ranked against demand that regulation creates. Here the demand is created by government programmes, the providers are divisions, stations and named scientists, and the ranking evidence is patents, publications and prior sanctioned grants. The layer that is missing in this one is the same layer that is illustrative in that one: price, and loss.</p>
+  </div>
+  <button class="theme" id="themeBtn" type="button">Dark</button>
+</header>
+
+<div class="stats" id="stats"></div>
+
+<div class="panelwrap">
+  <div class="card">
+    <div class="maphead">
+      <h2>The map</h2>
+      <span class="hint">Click a node for its figures and source. Dashed red marks something unfunded, unpublished or unverified.</span>
+    </div>
+    <svg id="map" viewBox="0 0 1000 980" role="img" aria-label="Node-link map of the SKUAST-Kashmir research ecosystem"></svg>
+  </div>
+  <aside>
+    <div class="card" id="detail">
+      <h3>Nothing selected</h3>
+      <p class="role">Pick any node in the map.</p>
+      <p class="placeholder">Funders sit in the first column, institutions in the second, people in the third, outputs in the fourth. Hovering highlights what connects to what; a dashed red link means no published connection could be found between the two.</p>
+    </div>
+  </aside>
+</div>
+
+<section class="block">
+  <h2>Six holes in the map</h2>
+  <p class="intro">These are not criticisms of anyone's research. They are places where the public record stops, and therefore where an outside contribution has somewhere to land.</p>
+  <div class="gapgrid" id="gaps"></div>
+</section>
+
+<section class="block">
+  <h2>What spraying costs, where anyone has measured it</h2>
+  <p class="intro">The only part of the economics that exists in the literature. All per hectare, from published Kashmir surveys. Nothing here prices the loss that spraying is meant to prevent — that is gap two.</p>
+  <table>
+    <thead><tr><th>Measure</th><th>Value</th><th>Source</th></tr></thead>
+    <tbody id="econ"></tbody>
+  </table>
+</section>
+
+<section class="block">
+  <h2>The patent step change</h2>
+  <div class="barwrap">
+    <h4>Granted patents on the SKUAST-K register, by grant year</h4>
+    <p>86 patents, all granted, 63 distinct inventors. 71 of the 86 — 83 per cent — were granted in 2024 and 2025. Patent count is an institutional ranking metric, which is the likeliest explanation for a step of this shape.</p>
+    <div class="bars" id="bars"></div>
+  </div>
+</section>
+
+<footer>
+  <strong>Method.</strong> Pages were fetched on 25 December 2026 from
+  <code>skuastkashmir.ac.in</code>, <code>caiml.skuastk.org</code>,
+  <code>hadp.jk.gov.in</code> and <code>jkcip.jk.gov.in</code>. The university's
+  ASP.NET pages return HTTP 500 without a session cookie, so they were crawled in a
+  browser context that held one; <code>caiml.skuastk.org/faculty.php</code> refuses
+  plain command-line clients with a 406 and was read the same way. Figures are quoted
+  from those pages rather than inferred, and where two official sources disagree —
+  as they do on the size of the MeitY grant — both are shown. The Internet Archive
+  was offline at the time of building, so no page could be checked against an earlier
+  capture. Nothing on this page is modelled, simulated or estimated.
+</footer>
+
+</div>
+
+<script>
+const DATA = {
+  stats: [
+    ["7", "faculties and colleges"],
+    ["13", "research stations"],
+    ["12", "Krishi Vigyan Kendras"],
+    ["86", "granted patents"],
+    ["101", "high-impact papers listed"],
+    ["19", "technologies released"],
+    ["2", "projects in the public registry, both test records"]
+  ],
+  cols: ["Money and obligation", "Institution", "People and capability", "Output"],
+  nodes: [
+    // col 0 — funders
+    {id:"hadp", c:0, t:"HADP", m:"₹5,013 cr · 29 projects",
+     h:"Holistic Agriculture Development Programme",
+     r:"Agriculture Production Department, UT of J&K",
+     f:[["Scale","29 integrated projects, 171+ schemes and activities, 20 districts"],
+        ["Five-year targets","287,910 jobs · 18,861 enterprises · 1,300,000 families' livelihoods · ₹28,142 cr/yr added to SGDP · 250,000 persons skilled"],
+        ["Reaches SKUAST-K as","HADP-17, Sensor-Based Smart Agriculture, ₹200 lakh, 2025-27, at CAIML"],
+        ["Note","The ₹5,013 cr figure describes the whole J&K programme, not the university's share."]],
+     s:"hadp.jk.gov.in · caiml.skuastk.org/projects.php"},
+    {id:"jkcip", c:0, t:"JKCIP", m:"₹1,803 cr · IFAD",
+     h:"J&K Competitiveness Improvement in Agriculture and Allied Sectors",
+     r:"IFAD and the Government of J&K",
+     f:[["Scale","₹1,803 crore over seven years, 2024-25 to 2030-31"],
+        ["Split","IFAD ₹832 cr (46%) · GoJK ₹219 cr (12%) · beneficiary contribution ₹379 cr (21%) · convergence ₹28 cr (1.6%) · private sector ₹172 cr (9.5%) · banks ₹173 cr (9.6%)"],
+        ["Reach","1.5 million individuals across 300,000 households, all 20 districts, 90 blocks. Women 47% · youth 30% · vulnerable communities 10%. 87 business-led enterprises mentoring 1,117 individual enterprises."],
+        ["Launched","20 June 2024, by the Prime Minister"],
+        ["Link to SKUAST-K","None published. This is the largest single pot of agricultural money in the territory and the university's site does not mention it."]],
+     s:"jkcip.jk.gov.in/about/"},
+    {id:"meity", c:0, t:"MeitY", m:"₹42 cr or ₹4.21 cr", gap:true,
+     h:"Ministry of Electronics and IT",
+     r:"Agri-Excellence programme · sanction order 26(1)/2024-ESDA, 17-03-2025",
+     f:[["Project","Application of Electronics & ICT in Himalayan Region Crop Management"],
+        ["Investigators","Prof Syed Zameer Hussain, Prof J N Khan, Dr Showkat Rasool"],
+        ["The discrepancy","Press reporting says ₹42 crore over four years across six institutions. CAIML's own projects page, same title and same PI, says 'Sanctioned Grant: 421 Lakhs' for 2023-2025. MeitY's Annual Report 2025-26 §5.3.2.8.1 describes the programme and states no amount."],
+        ["Posts","16 advertised 28/04/2025 (AU/FST/MeiTY/2025/198), re-advertised 27/04/2026 at ₹49,560 SRF, ₹43,660 JRF, ₹23,600 and ₹21,240 a month"]],
+     s:"caiml.skuastk.org/projects.php · MeitY Annual Report 2025-26"},
+    {id:"dst", c:0, t:"DST", m:"₹52.09 L + ₹60 L",
+     h:"Department of Science and Technology",
+     r:"Government of India",
+     f:[["Completed","Development of an intelligent sprayer for precision spraying in high-density orchards, ₹52.09 lakh, 2022-25. Patented."],
+        ["Ongoing","Deep learning for automated post-harvest saffron processing, grading and sorting, ₹60 lakh, 2025-27, PI Dr Showkat Rasool"]],
+     s:"caiml.skuastk.org/projects.php"},
+    {id:"anrf", c:0, t:"ANRF", m:"₹55 L + ₹68.6 L",
+     h:"Anusandhan National Research Foundation",
+     r:"Government of India",
+     f:[["Ongoing","₹55 lakh, 2025-27"],
+        ["Ongoing","Advanced AI for animal identification, behaviour analysis and welfare assessment, ₹68.6 lakh, 2025-27, PI Dr Ambreen Hamadani"]],
+     s:"caiml.skuastk.org/projects.php"},
+    {id:"icar", c:0, t:"ICAR", m:"KVKs 100% GoI-funded",
+     h:"Indian Council of Agricultural Research",
+     r:"Government of India",
+     f:[["Funds","The KVK scheme in full, plus AICRP projects, NAHEP/IDP, the National Seed Project, and ATIC under the National Agricultural Technology Project"],
+        ["Note","SKUAST-K's research registry lists AICRP, State-funded and GoI-sponsored headings and publishes no records under any of them."]],
+     s:"skuastkashmir.ac.in · DisplayDivisionPageInformation id=503"},
+    {id:"insure", c:0, t:"Insurance and loss pricing", m:"no programme", gap:true,
+     h:"Crop insurance and loss pricing",
+     r:"Unfilled",
+     f:[["Status","No sanctioned programme found at the university or in either territory programme."],
+        ["Why it matters","Without a per-hectare loss figure there is no premium, no spray-economics threshold and no payout trigger that can be calibrated on local evidence."]],
+     s:"gap — nothing found"},
+    // col 1 — institutions
+    {id:"skuastk", c:1, t:"SKUAST-Kashmir", m:"Shalimar, Srinagar 190025",
+     h:"Sher-e-Kashmir University of Agricultural Sciences and Technology, Kashmir",
+     r:"Prof. Nazir Ahmad Ganai, Vice Chancellor",
+     f:[["Structure","7 faculties and colleges, 13 research stations, 12 KVKs, 4 named research centres, plus ATIC and the Farm Machinery Testing Centre"],
+        ["Libraries","24 libraries, 79,639 accessions"]],
+     s:"skuastkashmir.ac.in · caiml.skuastk.org/faculty.php"},
+    {id:"dor", c:1, t:"Directorate of Research", m:"Director Research",
+     h:"Directorate of Research",
+     r:"Dr. Syed Zameer Hussain, Director Research",
+     f:[["Also","Chief Principal Investigator of the MeitY Agri-Excellence programme"],
+        ["Signature","Programme notices are signed 'ADR, SKUAST-K Shalimar'; CAIML's faculty page gives the title as Director Research."]],
+     s:"caiml.skuastk.org/faculty.php"},
+    {id:"caiml", c:1, t:"CAIML", m:"6 projects · about ₹8.57 cr",
+     h:"Centre for Artificial Intelligence & Machine Learning",
+     r:"Dr. Showkat Rasool, Incharge and Head · Discovery Building, Shalimar Campus",
+     f:[["Teaching","B.Tech in AI in Agriculture, short-term courses, an industry-oriented programme, skill trainings, an LMS"],
+        ["Research","MeitY ₹421 L · HADP-17 ₹200 L · ANRF ₹68.6 L · DST saffron ₹60 L · ANRF ₹55 L · DST sprayer ₹52.09 L (completed)"],
+        ["Fields on staff","Precision agriculture and robotics, ML and big data, bioinformatics, animal modelling, 5G/6G security, CAD and machinery design"],
+        ["Contact","caiml@skuastk.org · s.rasool@skuastkashmir.ac.in · 0194-2461271"]],
+     s:"caiml.skuastk.org"},
+    {id:"foh", c:1, t:"Faculty of Horticulture", m:"Shalimar · est. 2007",
+     h:"Faculty of Horticulture", r:"Shalimar campus",
+     f:[["Established","2007, fully operational April 2014, ICAR accreditation 2009"],
+        ["Relevance","The apple work sits here and in Plant Pathology."]],
+     s:"skuastkashmir.ac.in · DisplayFaculty id=3"},
+    {id:"foa", c:1, t:"Faculty of Agriculture", m:"Wadura, Sopore · est. 1960",
+     h:"Faculty of Agriculture", r:"Wadura, Sopore — 92 hectares",
+     f:[["Established","1960, as the Government Agriculture College; a constituent unit from 1982"],
+        ["Alumni","About 6,000 graduates and postgraduates"]],
+     s:"skuastkashmir.ac.in · DisplayFaculty id=1"},
+    {id:"coaet", c:1, t:"Agricultural Engineering", m:"Shalimar",
+     h:"College of Agricultural Engineering and Technology", r:"Shalimar campus",
+     f:[["Relevance","Sprayer design, sensors and farm machinery; the engineering half of every precision-agriculture project."]],
+     s:"skuastkashmir.ac.in · DisplayFaculty id=6"},
+    {id:"fvsc", c:1, t:"Veterinary Sciences", m:"Shuhama, Ganderbal",
+     h:"Faculty of Veterinary Sciences & Animal Husbandry", r:"Shuhama, Ganderbal",
+     f:[["Relevance","Livestock AI work, and a large share of the biotechnology patents."]],
+     s:"skuastkashmir.ac.in · DisplayFaculty id=2"},
+    {id:"others", c:1, t:"Fisheries · Forestry · Sericulture", m:"Rangil · Benhama · Mirgund",
+     h:"The three remaining faculties", r:"Rangil, Benhama and Mirgund",
+     f:[["Fisheries","Rangil, Ganderbal, established 2005-06"],
+        ["Forestry","Benhama, Ganderbal, established 1987. Holds the AI volume-prediction and forest-fire vulnerability models."],
+        ["Temperate Sericulture","Mirgund"]],
+     s:"skuastkashmir.ac.in · DisplayFaculty id=4,5,7"},
+    {id:"rcrqa", c:1, t:"RCRQA residue centre", m:"pesticide residues",
+     h:"RCRQA — Residual Control Centre", r:"One of four named research centres",
+     f:[["Work","Pesticide residue analysis"],
+        ["Why it matters here","The natural home for an evidence trail on spray reduction: it is the only unit set up to measure what is left on the fruit."],
+        ["Siblings","RTCPPPM pollination centre · National Seed Project · Urban Technology Park"]],
+     s:"skuastkashmir.ac.in · DisplayDivisionPageInformation id=504"},
+    {id:"stations", c:1, t:"13 research stations", m:"Ambri Apple · Saffron · more",
+     h:"The research station network", r:"Thirteen stations from Balpora to Nyoma",
+     f:[["Apple and fruit","Ambri Apple Research Centre, Balpora · Kargil Apricot Research Centre"],
+        ["Saffron","Saffron Research Station, Pampore"],
+        ["Field and dryland","Dryland (Karewa) Agriculture Research Station, Budgam · Mountain Research Centre for Field Crops, Khudwani · Mountain Crop Research Stations at Larnoo and Sagam"],
+        ["High altitude","Highland stations at Zanaskar and Nyoma · Mountain stations at Gurez and Kargil"],
+        ["Livestock","Mountain Livestock Research Institute, Manasbal · Mountain Research Centre for Sheep and Goat, Shuhama"]],
+     s:"skuastkashmir.ac.in · DisplayDivisionPageInformation id=501"},
+    {id:"kvk", c:1, t:"12 Krishi Vigyan Kendras", m:"the delivery edge",
+     h:"Krishi Vigyan Kendra network", r:"Twelve district farm science centres",
+     f:[["Districts","Srinagar · Ganderbal · Malangpora · Anantnag · Budgam · Shopian · Bandipora · Kupwara · Leh · Kulgam · Kargil · Nyoma"],
+        ["Funding","100 per cent Government of India, through ICAR"],
+        ["Why they matter","This is the only layer that touches growers directly and at district resolution — the place any spray-timing advisory would have to arrive."]],
+     s:"skuastkashmir.ac.in · DisplayDivisionPageInformation id=513"},
+    // col 2 — people
+    {id:"ganai", c:2, t:"Prof. Nazir Ahmad Ganai", m:"Vice Chancellor",
+     h:"Prof. Nazir Ahmad Ganai", r:"Vice Chancellor, SKUAST-K",
+     f:[["Listed on","CAIML's faculty page, as the centre's institutional head"]],
+     s:"caiml.skuastk.org/faculty.php"},
+    {id:"zameer", c:2, t:"Dr. Syed Zameer Hussain", m:"Director Research · MeitY chief PI",
+     h:"Dr. Syed Zameer Hussain", r:"Director Research · Chief PI, MeitY Agri-Excellence",
+     f:[["Field","Food science and post-harvest technology"],
+        ["Patents","In-shelled walnut processing system (471699, 2023) · improved walnut pre-conditioning for cracking (508996, 2024) · high-efficiency electric walnut grading machine (524816, 2024)"],
+        ["Technologies","Cherry grader · cherry pitter · saffron beverage · walnut shell valorisation"],
+        ["Reading","His own record is post-harvest, not disease. The scab work sits with Plant Pathology and Agrometeorology."]],
+     s:"caiml.skuastk.org/faculty.php · SKUAST-K patents register"},
+    {id:"rasool", c:2, t:"Dr. Showkat Rasool", m:"Head CAIML · robotics",
+     h:"Dr. Showkat Rasool", r:"Incharge and Head, CAIML · Assistant Professor cum Junior Scientist",
+     f:[["Field","Precision agriculture and agricultural robotics"],
+        ["Grants","Co-PI on the MeitY crop management project · PI on DST saffron grading, ₹60 lakh · co-PI on HADP-17, ₹200 lakh"],
+        ["Contact","s.rasool@skuastkashmir.ac.in · +91-9932001527"],
+        ["Reading","Operationally the busiest node in the AI half of the ecosystem: named on three of the six CAIML grants."]],
+     s:"caiml.skuastk.org"},
+    {id:"rohitashw", c:2, t:"Prof. Rohitashw Kumar", m:"HADP-17 PI · water",
+     h:"Prof. Rohitashw Kumar", r:"Associate Dean",
+     f:[["Field","Water and irrigation engineering"],
+        ["Grant","PI, HADP-17 Sensor-Based Smart Agriculture, ₹200 lakh, 2025-27 — the largest single territory-funded line at the centre"]],
+     s:"caiml.skuastk.org/projects.php"},
+    {id:"ambreen", c:2, t:"Dr. Ambreen Hamadani", m:"ANRF PI · animal modelling",
+     h:"Dr. Ambreen Hamadani", r:"Assistant Professor cum Junior Scientist, CAIML",
+     f:[["Field","Animal and plant modelling, AI, animal genetics and breeding"],
+        ["Grant","PI, ANRF ₹68.6 lakh, animal identification, behaviour and welfare, 2025-27"],
+        ["Patents","Portable solar brooder (446339-001, 2025) · load-carrying device (426229-001, 2024)"]],
+     s:"caiml.skuastk.org · patents register"},
+    {id:"caimlrest", c:2, t:"Khan · Bhat · Zahra · Nabi · Dar", m:"the rest of CAIML",
+     h:"The remaining CAIML staff", r:"Five more names on the centre's faculty page",
+     f:[["Dr. Ab Rouf Khan","Machine learning and big data modelling; Incharge Academics for the B.Tech in AI"],
+        ["Dr. Basharat A. Bhat","ML and bioinformatics"],
+        ["Dr. Syed Rameem Zahra","5G/6G security and AI/ML"],
+        ["Er. Shah Haris Nabi","Computer programmer, hardware and software"],
+        ["Er. Mohammad Saqib Dar","Project assistant, CAD/CAE, farm machinery design"],
+        ["Also","Dr. Tariq Ahmad, PhD mechanical engineering"]],
+     s:"caiml.skuastk.org/faculty.php"},
+    {id:"sdar", c:2, t:"Dr. Showkat Ahmed Dar", m:"9 patents · spray devices",
+     h:"Dr. Showkat Ahmed Dar", r:"The most prolific patentee on the register",
+     f:[["Count","9 granted patents"],
+        ["Devices","Bio-spray device for mildew control · solar-powered bio-pesticide sprayer for aphids · hemlock extract bio-pesticide dispenser · sod cutter"],
+        ["Reading","Hardware for putting less chemical on a plant already exists in-house. What is missing is the rule that says when to use it."]],
+     s:"skuastkashmir.ac.in/PatentsDisplay.aspx"},
+    {id:"masoodi", c:2, t:"Dr. Khalid Z. Masoodi", m:"6 patents · biotech",
+     h:"Dr. Khalid Z. Masoodi", r:"Biotechnology, transgenics, medicinal compounds",
+     f:[["Patents","Nucleotide sequences improving plant stress tolerance (484202, 2023) · pH indicator (545929, 2024) · benzothiazole-piperazine hybrids targeting castration-resistant prostate cancer (563922, 2025) · nutritional herbal extract (499495, 2024)"],
+        ["Note","Also named against a company entry, Cashmir Biotech Pvt Ltd, on the same register."]],
+     s:"skuastkashmir.ac.in/PatentsDisplay.aspx"},
+    {id:"pathology", c:2, t:"Mohiddin · Shahnaz · Mukhtar", m:"pathology and residues",
+     h:"The disease and residue names", r:"Three inventors whose work touches scab directly",
+     f:[["Dr. F. A. Mohiddin","The earliest patents on the register: a biopesticide composition (239609, 2010) and a US patent for commercial biopesticide production (US 7,815,903, 2010)"],
+        ["Dr. Efath Shahnaz","Low-cost gelatin-capsule Trichoderma production (567311, 2024)"],
+        ["Dr. Malik Mukhtar","Estimation of mineral oil residues in soil and apple fruit by GC-FID (380705, 2021) — the only apple residue measurement method on the register"],
+        ["Reading","These three are the closest the patent record comes to the scab problem."]],
+     s:"skuastkashmir.ac.in/PatentsDisplay.aspx"},
+    // col 3 — outputs
+    {id:"patents", c:3, t:"86 granted patents", m:"83% in 2024-25",
+     h:"The patent register", r:"86 patents, all granted, 63 distinct inventors",
+     f:[["By year","2010: 2 · 2019: 1 · 2020: 3 · 2021: 3 · 2022: 1 · 2023: 5 · 2024: 52 · 2025: 19"],
+        ["Reading","71 of 86 grants fall in two years. Patent count is an institutional ranking metric, which is the likeliest explanation."],
+        ["Data quality","Several rows have collided in the source table: dates and numbers from adjacent records run together in the technology name field."]],
+     s:"skuastkashmir.ac.in/PatentsDisplay.aspx"},
+    {id:"pubs", c:3, t:"101 high-impact papers", m:"ranked by journal rating",
+     h:"The publication list", r:"A high-impact selection, not the full record",
+     f:[["Top journals","Science of the Total Environment (15.80) · Technology in Society (15.20) · Critical Reviews in Biotechnology (15.06) · Oncogene (14.76)"],
+        ["Reading","The list is ranked by journal rating, so it shows where the university wants to be judged rather than what it mostly publishes."]],
+     s:"skuastkashmir.ac.in/PublicationDisplay.aspx"},
+    {id:"tech", c:3, t:"19 technologies", m:"4 of 8 shelves empty",
+     h:"Technologies developed", r:"Nineteen entries across eight categories",
+     f:[["Populated","Food Science 8 · Horticulture 6 · Forestry 4 · Animal/Fish 1"],
+        ["Empty","AI & ML 0 · Agri Engineering 0 · Biotechnology 0 · Sericulture 0"],
+        ["Reading","The empty shelves are exactly the areas where CAIML holds about ₹8.57 crore of funded work. The registry and the centre are not connected to each other."]],
+     s:"skuastkashmir.ac.in/TechnologiesDeveloped.aspx"},
+    {id:"btech", c:3, t:"B.Tech AI in Agriculture", m:"plus LMS and short courses",
+     h:"Teaching output", r:"CAIML's academic track",
+     f:[["Programmes","B.Tech in AI & ML in Agriculture · short-term courses · an industry-oriented programme · skill development trainings · online LMS courses"],
+        ["Reading","The only part of the AI investment with a visible, continuing output."]],
+     s:"caiml.skuastk.org"},
+    {id:"registry", c:3, t:"Project registry", m:"2 test records", gap:true,
+     h:"The public research-project registry", r:"ResearchProjects.aspx",
+     f:[["What it reports","'Total Research Projects: 2'"],
+        ["The two records","'Ttesting Title' by 'mmuneer', ₹5,500, Submitted — and 'Cyber Extension Hub' by 'Dr. Abc', ₹500,000, Approved"],
+        ["Filters offered","ICAR · DST · DBT · ICMR · SERB · ICFRI · J&K · Other. None returns anything."],
+        ["Consequence","There is no public, machine-readable list of what this university is funded to do. Every figure in this map had to be assembled from elsewhere."]],
+     s:"skuastkashmir.ac.in/ResearchProjects.aspx"},
+    {id:"loss", c:3, t:"Loss and price of work", m:"does not exist", gap:true,
+     h:"The missing layer", r:"No published figure",
+     f:[["Scab loss","No per-hectare loss figure exists for apple scab in Kashmir. The ₹3.91 lakh per hectare figure in circulation is from a study of apple scar skin viroid in one orchard at Chiyog, Theog, Himachal Pradesh — a different disease."],
+        ["Symptom data","The 2026 Scientific Reports validation of the PAT ascospore model at Shalimar states that symptom onset was not monitored. The inoculum curve exists; the damage curve does not."],
+        ["Price of work","Nothing published links a funded project to a cost, a place and a measured result."],
+        ["Why this is the whole point","A provider graph ranks on past work, place, price and results. Two of those four are absent from this ecosystem's public record."]],
+     s:"gap — nothing found"}
+  ],
+  links: [
+    ["hadp","caiml"],["meity","caiml"],["dst","caiml"],["anrf","caiml"],
+    ["hadp","skuastk"],["icar","kvk"],["icar","stations"],["icar","skuastk"],
+    ["jkcip","skuastk","missing"],["insure","loss","missing"],
+    ["skuastk","dor"],["skuastk","foh"],["skuastk","foa"],["skuastk","coaet"],
+    ["skuastk","fvsc"],["skuastk","others"],["skuastk","rcrqa"],["skuastk","stations"],["skuastk","kvk"],
+    ["dor","caiml"],
+    ["skuastk","ganai"],["dor","zameer"],["caiml","rasool"],["caiml","rohitashw"],
+    ["caiml","ambreen"],["caiml","caimlrest"],["coaet","sdar"],["fvsc","masoodi"],
+    ["foh","pathology"],["rcrqa","pathology"],
+    ["zameer","patents"],["sdar","patents"],["masoodi","patents"],["pathology","patents"],
+    ["ambreen","patents"],["caimlrest","btech"],["rasool","btech"],
+    ["skuastk","pubs"],["zameer","tech"],["skuastk","registry","missing"],
+    ["pathology","loss","missing"],["rasool","tech","missing"]
+  ],
+  gaps: [
+    ["1","The university's own project registry is a stub","ResearchProjects.aspx reports 'Total Research Projects: 2'. Both are test records — 'Ttesting Title' by 'mmuneer' at ₹5,500, and 'Cyber Extension Hub' by 'Dr. Abc' at ₹500,000. The funding-agency filter offers ICAR, DST, DBT, ICMR, SERB, ICFRI, J&K and Other, and none returns anything."],
+    ["2","No Kashmir apple scab loss figure exists","The ₹3.91 lakh per hectare, 72.68 per cent figure in circulation comes from a study of apple scar skin viroid in a single orchard at Chiyog, Theog, Himachal Pradesh. It is a different disease, misattributed. Without a local loss number, spray economics, insurance premiums and payout triggers have nothing to be calibrated against."],
+    ["3","Spore monitoring is not joined to damage","The 2026 Scientific Reports validation of the PAT ascospore maturation model ran at Shalimar from 2020 to 2025 with a Burkard trap. Its own authors state that symptom onset was not monitored. Six seasons of inoculum data exist with no matching record of what the inoculum did."],
+    ["4","The MeitY grant is contradicted by its host","Press reporting says ₹42 crore over four years across six institutions. CAIML's own projects page, same title and same principal investigator, says ₹421 lakh for 2023-2025. MeitY's own annual report describes the programme and gives no figure. A factor of ten sits unresolved on the implementing centre's public page."],
+    ["5","The technology shelves for AI and engineering are empty","Four of eight categories — AI & ML, Agri Engineering, Biotechnology, Sericulture — list zero technologies, while CAIML separately lists six funded projects worth about ₹8.57 crore in those exact areas."],
+    ["6","Nothing prices the work","A provider graph ranks on past work, place, price and results. This ecosystem publishes who exists and what they patented. It publishes no cost of work, no measured result, and no link from a funded project to an outcome at a place."]
+  ],
+  econ: [
+    ["Pesticide cost, growers not following the recommendation","₹69,543/ha","IJARIIE 2019, survey year 2017-18"],
+    ["Spray labour, same group","₹27,314/ha","IJARIIE 2019"],
+    ["Pesticide cost, growers following it","₹29,418/ha","IJARIIE 2019"],
+    ["Incremental net return from following it","₹157,906/ha","IJARIIE 2019"],
+    ["Plant protection, farmer's actual practice","₹69,164/ha","IJAE 2021, Wani et al."],
+    ["Plant protection, essential sprays only","₹30,809/ha","IJAE 2021"],
+    ["Saving from dropping to essential sprays","₹38,355/ha — about ₹555 crore valley-wide","IJAE 2021"],
+    ["Scab control in SKUAST-K trials, 2015-17","77.9–93.8% less leaf scab, with 8 sprays against 14–16","SKUAST-K fungicide trial"]
+  ],
+  patentYears: [["2010",2],["2019",1],["2020",3],["2021",3],["2022",1],["2023",5],["2024",52],["2025",19]]
+};
+
+/* ---------- theme ---------- */
+const btn = document.getElementById("themeBtn");
+function sysDark(){ return matchMedia("(prefers-color-scheme: dark)").matches; }
+function isDark(){ const t=document.documentElement.dataset.theme; return t? t==="dark" : sysDark(); }
+function syncBtn(){ btn.textContent = isDark() ? "Light" : "Dark"; }
+btn.addEventListener("click", ()=>{ document.documentElement.dataset.theme = isDark()?"light":"dark"; syncBtn(); });
+syncBtn();
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", syncBtn);
+
+/* ---------- stat row ---------- */
+document.getElementById("stats").innerHTML = DATA.stats
+  .map(([n,l])=>`<div class="stat"><span class="n">${n}</span><span class="l">${l}</span></div>`).join("");
+
+/* ---------- gaps ---------- */
+document.getElementById("gaps").innerHTML = DATA.gaps
+  .map(([n,t,d])=>`<div class="gap"><h4><span class="mk">${n}</span><span>${t}</span></h4><p>${d}</p></div>`).join("");
+
+/* ---------- economics ---------- */
+document.getElementById("econ").innerHTML = DATA.econ
+  .map(([m,v,s])=>`<tr><td>${m}</td><td class="num">${v}</td><td class="src">${s}</td></tr>`).join("");
+
+/* ---------- patents bar strip (single series, one hue) ---------- */
+const maxP = Math.max(...DATA.patentYears.map(d=>d[1]));
+document.getElementById("bars").innerHTML = DATA.patentYears.map(([y,v])=>{
+  const h = Math.max(2, Math.round(v/maxP*100));
+  return `<div class="bar" title="${v} granted in ${y}">
+    <span class="v">${v}</span>
+    <div class="fill" style="height:${h}%"></div>
+    <span class="y">${y}</span></div>`;
+}).join("");
+
+/* ---------- the map ---------- */
+const svg = document.getElementById("map");
+const SVGNS = "http://www.w3.org/2000/svg";
+const W = 1000, PAD_T = 54;
+const COLX = [26, 274, 522, 782];      // left edge of each column
+const COLW = [200, 200, 200, 192];
+const BOXH = 46, GAPY = 14;
+
+const byCol = [[],[],[],[]];
+DATA.nodes.forEach(n => byCol[n.c].push(n));
+
+// vertical layout: centre each column in the available height
+const colHeights = byCol.map(c => c.length*BOXH + (c.length-1)*GAPY);
+const H = Math.max(...colHeights) + PAD_T + 30;
+svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+
+const pos = {};
+byCol.forEach((col, ci) => {
+  const start = PAD_T + (H - PAD_T - 30 - colHeights[ci]) / 2;
+  col.forEach((n, i) => {
+    pos[n.id] = { x: COLX[ci], y: start + i*(BOXH+GAPY), w: COLW[ci], h: BOXH, c: ci };
+  });
+});
+
+function el(tag, attrs, parent){
+  const e = document.createElementNS(SVGNS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  (parent||svg).appendChild(e);
+  return e;
+}
+
+// column headings
+DATA.cols.forEach((label, i) => {
+  const t = el("text", {x: COLX[i], y: 26, class: "colhead"});
+  t.textContent = label;
+});
+
+// links behind nodes
+const linkG = el("g", {});
+const linkEls = [];
+DATA.links.forEach(([a,b,kind]) => {
+  const pa = pos[a], pb = pos[b];
+  if (!pa || !pb) return;
+  const x1 = pa.x + pa.w, y1 = pa.y + pa.h/2;
+  const x2 = pb.x,        y2 = pb.y + pb.h/2;
+  const mx = (x1 + x2) / 2;
+  const p = el("path", {
+    d: `M${x1},${y1} C${mx},${y1} ${mx},${y2} ${x2},${y2}`,
+    class: "link" + (kind === "missing" ? " missing" : "")
+  }, linkG);
+  linkEls.push({el: p, a, b});
+});
+
+// nodes
+const nodeEls = {};
+DATA.nodes.forEach(n => {
+  const p = pos[n.id];
+  const g = el("g", {class: "node" + (n.gap ? " gap" : ""), tabindex: "0",
+                     role: "button", "aria-label": n.h});
+  el("rect", {x: p.x, y: p.y, width: p.w, height: p.h, rx: 9, class: "nodebox"}, g);
+  el("circle", {cx: p.x + 13, cy: p.y + 17, r: 3.1,
+                class: "dot" + (n.gap ? " gapdot" : "")}, g);
+  const t1 = el("text", {x: p.x + 24, y: p.y + 21, class: "nodelabel"}, g);
+  t1.textContent = n.t;
+  const t2 = el("text", {x: p.x + 24, y: p.y + 36, class: "nodemeta"}, g);
+  t2.textContent = n.m;
+  nodeEls[n.id] = g;
+  const show = () => select(n.id);
+  g.addEventListener("click", show);
+  g.addEventListener("mouseenter", () => highlight(n.id));
+  g.addEventListener("mouseleave", () => { if (!selected) highlight(null); else highlight(selected); });
+  g.addEventListener("focus", show);
+  g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " "){ e.preventDefault(); show(); }});
+});
+
+function highlight(id){
+  if (!id){
+    linkEls.forEach(l => l.el.classList.remove("on","dim"));
+    Object.values(nodeEls).forEach(g => g.classList.remove("on","dim"));
+    return;
+  }
+  const near = new Set([id]);
+  linkEls.forEach(l => { if (l.a === id) near.add(l.b); if (l.b === id) near.add(l.a); });
+  linkEls.forEach(l => {
+    const on = (l.a === id || l.b === id);
+    l.el.classList.toggle("on", on);
+    l.el.classList.toggle("dim", !on);
+  });
+  for (const nid in nodeEls){
+    nodeEls[nid].classList.toggle("on", nid === id);
+    nodeEls[nid].classList.toggle("dim", !near.has(nid));
+  }
+}
+
+let selected = null;
+const detail = document.getElementById("detail");
+function select(id){
+  selected = id;
+  highlight(id);
+  const n = DATA.nodes.find(x => x.id === id);
+  detail.innerHTML =
+    `<h3>${n.h}</h3><p class="role">${n.r}</p><dl>` +
+    n.f.map(([k,v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("") +
+    `</dl><div class="src">Source — ${n.s}</div>`;
+  detail.scrollIntoView({block: "nearest", behavior: "smooth"});
+}
+</script>
+</body>
+</html>

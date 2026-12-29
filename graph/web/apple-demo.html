@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apple research and cold storage · SKUAST-Kashmir ecosystem map</title>
+<style>
+  :root {
+    color-scheme: light;
+    --ink: #1f2d24;
+    --muted: #4a5c50;
+    --green: #17563b;
+    --green-light: #e8f3eb;
+    --rust: #7c4321;
+    --rust-light: #fff1df;
+    --line: #cbd6cb;
+    --paper: #f6f7f1;
+    font: 16px/1.55 system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  a { color: var(--green); text-underline-offset: .2em; }
+  a:focus-visible, button:focus-visible, summary:focus-visible {
+    outline: 3px solid var(--green); outline-offset: 4px;
+  }
+  [hidden] { display: none !important; }
+  h1, h2, p { margin: 0; }
+  header, main, footer { width: min(100% - 2rem, 68rem); margin-inline: auto; }
+  header {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 1rem; padding: 1rem 0; border-bottom: 1px solid var(--line);
+    font-size: .9rem; font-weight: 650;
+  }
+  .controls { display: flex; align-items: center; flex-wrap: wrap; gap: .8rem; }
+  button {
+    font: inherit; color: var(--green); background: white;
+    border: 1px solid var(--line); border-radius: .5rem; padding: .4rem .7rem;
+    cursor: pointer;
+  }
+  .intro { padding: clamp(2rem, 6vw, 4.25rem) 0 1.65rem; }
+  h1, h2 { font-family: Georgia, serif; font-weight: 400; line-height: 1.06; }
+  h1 { font-size: clamp(2.5rem, 6vw, 4.4rem); letter-spacing: -.035em; max-width: 18ch; }
+  .intro p { margin-top: 1.1rem; max-width: 60ch; font-size: 1.12rem; color: var(--muted); }
+  nav {
+    position: sticky; top: 0; z-index: 1; background: var(--paper);
+    display: flex; flex-wrap: wrap; gap: .5rem; padding: .6rem 0 1rem;
+  }
+  nav a {
+    color: var(--green); background: white; padding: .45rem .75rem;
+    border: 1px solid var(--line); border-radius: .5rem; text-decoration: none;
+    font-weight: 650;
+  }
+  nav a:hover, button:hover { border-color: var(--green); }
+  nav a[aria-current="step"] { background: var(--green); color: white; border-color: var(--green); }
+  .chapter { border-top: 1px solid var(--line); padding: 1.35rem 0 2rem; scroll-margin-top: 4rem; }
+  h2 { font-size: clamp(1.75rem, 4vw, 2.65rem); margin-bottom: .75rem; }
+  .chapter > p { color: var(--muted); margin-bottom: 1rem; max-width: 70ch; }
+  .connections { display: grid; gap: .55rem; }
+  .connection { border: 1px solid var(--line); border-radius: .75rem; background: white; }
+  .connection[open] { border-color: var(--green); }
+  .connection.lead[open] { border-color: var(--rust); }
+  .connection summary {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr) minmax(0, 1fr) 1.25rem;
+    align-items: center; gap: .65rem; padding: .7rem .8rem; cursor: pointer;
+    list-style: none;
+  }
+  summary::-webkit-details-marker { display: none; }
+  .connection summary::after { content: "+"; color: var(--green); font-size: 1.2rem; text-align: center; }
+  .connection[open] summary::after { content: "−"; }
+  .node {
+    display: block; min-width: 0; background: var(--paper); border-radius: .45rem;
+    padding: .5rem .65rem; font-size: .96rem; font-weight: 650;
+  }
+  .kind { display: block; color: var(--muted); font-size: .72rem; font-weight: 500; }
+  .edge {
+    color: var(--green); text-align: center; font-size: .86rem;
+    display: flex; flex-direction: column; align-items: center; line-height: 1.3;
+  }
+  .edge::before, .edge::after {
+    content: ""; display: block; align-self: stretch; border-top: 1px solid currentColor;
+  }
+  .edge::before { margin-bottom: .25rem; }
+  .edge::after { margin-top: .25rem; }
+  .lead .edge { color: var(--rust); }
+  .lead .edge::before, .lead .edge::after { border-top-style: dashed; }
+  .status {
+    padding: .1rem .35rem; margin-bottom: .15rem; border-radius: .25rem;
+    background: var(--green-light); font-size: .68rem; font-weight: 700;
+  }
+  .lead .status { background: var(--rust-light); }
+  .evidence { margin: 0 .8rem; padding: .75rem .65rem .95rem; border-top: 1px solid var(--line); }
+  .evidence p { max-width: 80ch; margin-bottom: .55rem; }
+  .evidence p:last-child { margin-bottom: 0; }
+  .source { font-size: .9rem; overflow-wrap: anywhere; }
+  footer { border-top: 1px solid var(--line); padding: .9rem 0 2rem; color: var(--muted); font-size: .85rem; }
+  :fullscreen { overflow: auto; }
+  @media (max-width: 36rem) {
+    .chapter { scroll-margin-top: 7rem; }
+    .connection summary { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 1rem; gap: .45rem; }
+    .from { grid-column: 1; grid-row: 1; }
+    .to { grid-column: 2; grid-row: 1; }
+    .edge { grid-column: 1 / 3; grid-row: 2; }
+    .connection summary::after { grid-column: 3; grid-row: 1 / 3; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <span>SKUAST-Kashmir ecosystem map</span>
+  <div class="controls">
+    <a id="back" href="/" hidden>Full map</a>
+    <a id="directory" href="/affiliations.html" hidden>Institutional connections</a>
+    <button type="button" id="fullscreen" hidden>Fullscreen</button>
+  </div>
+</header>
+
+<main>
+  <div class="intro">
+    <h1>From apple research to cold storage</h1>
+    <p>What has SKUAST-K learned about keeping apples longer, and what do the records tell us about getting that work into cold stores?</p>
+  </div>
+
+  <nav aria-label="Demo chapters">
+    <a href="#research">Research and extension</a>
+    <a href="#industry">Industry and funding</a>
+    <a href="#follow-up">Leads for investigation</a>
+  </nav>
+
+  <section id="research" class="chapter" aria-labelledby="research-title">
+    <h2 id="research-title" tabindex="-1">From minutes to published work</h2>
+    <p>Open a connection to see the record and its source.</p>
+    <div class="connections">
+      <details class="connection" open>
+        <summary>
+          <span class="node from"><span class="kind">University minutes · 2019</span>Research Council</span>
+          <span class="edge"><span class="status">Documented link</span>Asked for harvest dates to be shared</span>
+          <span class="node to"><span class="kind">Intended recipients</span>Cold-store operators</span>
+        </summary>
+        <div class="evidence">
+          <p>In the section for the Division of Food Science and Technology, the minutes record the Vice Chancellor asking for expected harvest dates for apple varieties to be passed to cold-store operators to improve storage. The minutes record the request. Delivery would require a follow-up record.</p>
+          <p class="source"><a href="https://skuastkashmir.ac.in/frmPDF.aspx?FN=57th+Research+Council+Meeting+2019.pdf#page=17">57th Research Council minutes, p. 17</a></p>
+        </div>
+      </details>
+      <details class="connection">
+        <summary>
+          <span class="node from"><span class="kind">University unit</span>Directorate of Research</span>
+          <span class="edge"><span class="status">Documented link</span>Credited in technology register</span>
+          <span class="node to"><span class="kind">Technology listing · 2024</span>Harvest timing for long-term storage</span>
+        </summary>
+        <div class="evidence">
+          <p>The register credits the Directorate of Research with work on optimal harvest dates for exotic apple varieties for fresh use and long-term storage. SKUAST-K gives the technology a readiness rating of TRL 5.</p>
+          <p class="source"><a href="https://www.skuastkashmir.ac.in/TechnologiesDeveloped.aspx?id=Food+Science">SKUAST-K technology register, Food Science table</a></p>
+        </div>
+      </details>
+      <details class="connection">
+        <summary>
+          <span class="node from"><span class="kind">SKUAST-K researcher</span>Mushtaq Ahmad Beigh</span>
+          <span class="edge"><span class="status">Documented link</span>Credited and co-authored research</span>
+          <span class="node to"><span class="kind">Technology listing and study · 2024</span>1-MCP for apple shelf life</span>
+        </summary>
+        <div class="evidence">
+          <p>The university lists Beigh as the developer of a 1-MCP application for apple shelf life and gives the work a readiness rating of TRL 5. He also co-authored a 2024 study of 1-MCP and packaging on Golden Delicious apples under ambient storage conditions.</p>
+          <p class="source"><a href="https://www.skuastkashmir.ac.in/TechnologiesDeveloped.aspx?id=Food+Science">SKUAST-K technology register, Food Science table</a> · <a href="https://doi.org/10.1016/j.fochx.2024.101768">Maqbool and colleagues, <i>Food Chemistry: X</i>, abstract and authors</a></p>
+        </div>
+      </details>
+      <details class="connection">
+        <summary>
+          <span class="node from"><span class="kind">SKUAST-K researcher</span>Mushtaq Ahmad Beigh</span>
+          <span class="edge"><span class="status">Documented link</span>Named as resource person</span>
+          <span class="node to"><span class="kind">Training advertisement · 2024–25</span>Apple harvest and controlled-atmosphere storage</span>
+        </summary>
+        <div class="evidence">
+          <p>SKUAST-K’s training advertisement names Beigh as the resource person for a course on apple harvesting, post-harvest treatment and controlled-atmosphere storage. The dates in the advertisement are tentative. A delivery report could establish when it took place and who attended.</p>
+          <p class="source"><a href="https://skuastkashmir.ac.in/frmPDF.aspx?FN=MSME+2024+25+Advertisement+with+tentative+dates.pdf#page=19">SKUAST-K training advertisement, p. 19, item 74</a></p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="industry" class="chapter" aria-labelledby="industry-title">
+    <h2 id="industry-title" tabindex="-1">Who and what is on the ground?</h2>
+    <p>University, business and government records each describe a different part of the cold chain.</p>
+    <div class="connections">
+      <details class="connection">
+        <summary>
+          <span class="node from"><span class="kind">Company</span>Essentiv LLC</span>
+          <span class="edge"><span class="status">Documented link</span>Provided research material</span>
+          <span class="node to"><span class="kind">SKUAST-K research</span>1-MCP for Red Delicious shelf life</span>
+        </summary>
+        <div class="evidence">
+          <p>The university’s research report names the company as a partner that provided material for 1-MCP research on Red Delicious apples. The report spells the name Essentive-LLC. A separate public court record corroborates the legal spelling, Essentiv LLC.</p>
+          <p class="source"><a href="https://www.skiie.in/DownloadPdf/GlimpsesofResearchActivities.pdf#page=37">SKUAST-K research report, printed p. 31, row 124</a> · <a href="https://www.govinfo.gov/content/pkg/USCOURTS-ded-1_16-cv-00662/pdf/USCOURTS-ded-1_16-cv-00662-7.pdf#page=2">Legal name, federal court opinion</a></p>
+        </div>
+      </details>
+      <details class="connection" open>
+        <summary>
+          <span class="node from"><span class="kind">University</span>SKUAST-Kashmir</span>
+          <span class="edge"><span class="status">Documented link</span>Lists in its partnership annex</span>
+          <span class="node to"><span class="kind">Industry association · Lassipora</span>J&amp;K Fruit and Vegetable Cold Chain Association</span>
+        </summary>
+        <div class="evidence">
+          <p>The university annex lists the J&amp;K Fruit and Vegetable Processing and Integrated Cold Chain Association in Lassipora, Pulwama. The entry gives a name and location. A signed agreement or activity report could establish the scope and dates.</p>
+          <p class="source"><a href="https://www.skuastkashmir.ac.in/frmPDF.aspx?FN=20_ranking-compressed.pdf#page=199">SKUAST-K ranking submission, Annexure C7, p. 199, item 2</a></p>
+        </div>
+      </details>
+      <details class="connection">
+        <summary>
+          <span class="node from"><span class="kind">Business · Pulwama</span>Mir Agro Industries</span>
+          <span class="edge"><span class="status">Documented link</span>Reports operating</span>
+          <span class="node to"><span class="kind">Facility · Lassipora</span>Controlled-atmosphere apple storage</span>
+        </summary>
+        <div class="evidence">
+          <p>The operator describes a controlled-atmosphere facility at SIDCO Industrial Estate in Lassipora and lists the apple varieties it stores. This is a first-party description of the facility.</p>
+          <p class="source"><a href="https://miragroindustries.com/about/">Mir Agro Industries, About Us</a></p>
+        </div>
+      </details>
+      <details class="connection">
+        <summary>
+          <span class="node from"><span class="kind">J&amp;K programmes</span>HADP and JKCIP</span>
+          <span class="edge"><span class="status">Documented link</span>List as a programme component</span>
+          <span class="node to"><span class="kind">Infrastructure category</span>Controlled-atmosphere stores</span>
+        </summary>
+        <div class="evidence">
+          <p>J&amp;K Horticulture Planning and Marketing lists controlled-atmosphere stores under both the Holistic Agriculture Development Programme and the Competitiveness Improvement of Agriculture and Allied Sectors Project in Jammu and Kashmir. The component list establishes programme scope. Individual awards are recorded separately.</p>
+          <p class="source"><a href="https://dhpm.jk.gov.in/adminpanel/files/2026/08/128202678061138.pdf#page=1">Horticulture Planning and Marketing, HADP and JKCIP components, p. 1</a></p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="follow-up" class="chapter" aria-labelledby="follow-up-title">
+    <h2 id="follow-up-title" tabindex="-1">Where did the research reach practice?</h2>
+    <p>These leads show which records would connect a university result to a named operator.</p>
+    <div class="connections">
+      <details class="connection lead" open>
+        <summary>
+          <span class="node from"><span class="kind">SKUAST-K technology</span>1-MCP for apple shelf life</span>
+          <span class="edge"><span class="status">Lead for investigation</span>Which operators tested or used it?</span>
+          <span class="node to"><span class="kind">Industry contact</span>Cold chain association, Lassipora</span>
+        </summary>
+        <div class="evidence">
+          <p>Beigh reported in 2026 that cold-store owners in Kashmir had adopted the method. His article leaves the operators unnamed. The university’s partnership annex identifies the association as a place to start asking.</p>
+          <p><strong>What would confirm it?</strong> A trial report, extension record or operator record that names the facility, method and date. Record a trial and routine use as distinct activities.</p>
+          <p class="source"><a href="https://kashmirlife.net/saving-kashmirs-apple-cart-vol-17-issue-46-422464/">Beigh, <i>Saving Kashmir’s Apple Cart</i>, “Crisis, Half Managed”</a> · <a href="https://www.skuastkashmir.ac.in/frmPDF.aspx?FN=20_ranking-compressed.pdf#page=199">SKUAST-K ranking submission, Annexure C7</a></p>
+        </div>
+      </details>
+      <details class="connection lead">
+        <summary>
+          <span class="node from"><span class="kind">SKUAST-K work</span>Harvest timing for long-term storage</span>
+          <span class="edge"><span class="status">Lead for investigation</span>Who received the recommendations?</span>
+          <span class="node to"><span class="kind">Intended audience</span>Cold-store operators</span>
+        </summary>
+        <div class="evidence">
+          <p>The 2019 minutes called for expected harvest dates to reach operators. The 2024 register lists harvest timing work. The two records give a reason to look for a handoff and leave its date and recipients open.</p>
+          <p><strong>What would confirm it?</strong> A dated advisory with a distribution record, an extension completion report, or an operator acknowledgment.</p>
+          <p class="source"><a href="https://skuastkashmir.ac.in/frmPDF.aspx?FN=57th+Research+Council+Meeting+2019.pdf#page=17">57th Research Council minutes, p. 17</a> · <a href="https://www.skuastkashmir.ac.in/TechnologiesDeveloped.aspx?id=Food+Science">SKUAST-K technology register, Food Science table</a></p>
+        </div>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer>Source notes are included in this page for offline viewing. Original documents are linked for verification.</footer>
+<script>
+  const tabs = [...document.querySelectorAll('nav a')];
+  const chapters = [...document.querySelectorAll('.chapter')];
+  function showChapter(focus = false) {
+    const requested = chapters.find(chapter => '#' + chapter.id === location.hash);
+    const active = requested || chapters[0];
+    for (const chapter of chapters) chapter.hidden = chapter !== active;
+    for (const tab of tabs) {
+      if (tab.hash === '#' + active.id) tab.setAttribute('aria-current', 'step');
+      else tab.removeAttribute('aria-current');
+    }
+    if (focus && requested) {
+      active.scrollIntoView({ block: 'start' });
+      active.querySelector('h2').focus({ preventScroll: true });
+    }
+  }
+  showChapter();
+  window.addEventListener('hashchange', () => showChapter(true));
+
+  if (location.protocol === 'http:' || location.protocol === 'https:') {
+    document.getElementById('back').hidden = false;
+    document.getElementById('directory').hidden = false;
+  }
+  const fullscreen = document.getElementById('fullscreen');
+  if (document.fullscreenEnabled && document.documentElement.requestFullscreen) {
+    fullscreen.hidden = false;
+    fullscreen.addEventListener('click', async () => {
+      try {
+        if (document.fullscreenElement) await document.exitFullscreen();
+        else await document.documentElement.requestFullscreen();
+      } catch {
+        fullscreen.textContent = 'Fullscreen unavailable';
+      }
+    });
+    document.addEventListener('fullscreenchange', () => {
+      fullscreen.textContent = document.fullscreenElement ? 'Exit fullscreen' : 'Fullscreen';
+    });
+  }
+</script>
+</body>
+</html>

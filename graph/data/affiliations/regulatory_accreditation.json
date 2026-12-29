@@ -1,0 +1,774 @@
+[
+  {
+    "name": "Veterinary Council of India (VCI)",
+    "type": "statutory body",
+    "relationship": "Statutory veterinary recognition",
+    "description": "The Veterinary Council of India's official list of recognized veterinary colleges records SKUAST-Kashmir's Faculty of Veterinary Sciences & Animal Husbandry, Srinagar, Kashmir (College S. No. 19 under University S. No. 10) with 75 Central Government-approved seats.",
+    "url": "https://vci.dahd.gov.in/sites/default/files/News%20update/ListofRecognizedVeterinaryColleges.pdf#page=2",
+    "locator": "List of Recognized Veterinary College, University S. No. 10 / College S. No. 19, PDF p. 2",
+    "date": null,
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "VCI",
+      "Veterinary Council of India"
+    ],
+    "category": "regulatory_accreditation",
+    "sub_units": [
+      {
+        "name": "Faculty of Veterinary Sciences & Animal Husbandry, Shuhama",
+        "kind": "faculty",
+        "district": "ganderbal"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "certificate",
+        "title": "VCI List of Recognized Veterinary Colleges (75 approved seats)",
+        "reference": "University S. No. 10 / College S. No. 19",
+        "url": "https://vci.dahd.gov.in/sites/default/files/News%20update/ListofRecognizedVeterinaryColleges.pdf#page=2"
+      }
+    ],
+    "lifecycle": {
+      "start_date": null,
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "livestock-fibre"
+      ],
+      "works": [
+        "vet-service"
+      ],
+      "districts": [
+        "ganderbal"
+      ]
+    }
+  },
+  {
+    "name": "University Grants Commission (UGC)",
+    "type": "statutory body",
+    "relationship": "Statutory university recognition (Section 12(B))",
+    "description": "Included at entry 58 under Jammu & Kashmir (established 1982) in the University Grants Commission's official list of State Universities included under Section 12(B) of the UGC Act, 1956 as on 11 September 2015.",
+    "url": "https://www.ugc.gov.in/oldpdf/State%20University/List%20of%20State%20Universities%20which%20are%20included%20under%20Section%2012_B_%20of%20the%20UGC%20Act%2C%201956%20_As%20on%2011-09-2015.pdf#page=3",
+    "locator": "Jammu & Kashmir table, entry 58, PDF p. 3",
+    "date": "2015-09-11",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "UGC",
+      "University Grants Commission"
+    ],
+    "category": "regulatory_accreditation",
+    "instruments": [
+      {
+        "kind": "certificate",
+        "title": "UGC Section 12(B) State University Inclusion List",
+        "reference": "S. No. 58 (Jammu & Kashmir)",
+        "url": "https://www.ugc.gov.in/oldpdf/State%20University/List%20of%20State%20Universities%20which%20are%20included%20under%20Section%2012_B_%20of%20the%20UGC%20Act%2C%201956%20_As%20on%2011-09-2015.pdf#page=3"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2015-09-11",
+      "end_date": null,
+      "status": "active"
+    }
+  },
+  {
+    "name": "University Grants Commission (UGC)",
+    "type": "statutory body",
+    "relationship": "Research grant award",
+    "description": "The UGC Start-Up Grant list of recommended candidates names Dr. Sajad Hussain Mir (Division of Entomology, SKUAST-Kashmir, Wadura Campus-193201) at S.No. 27.",
+    "url": "https://www.ugc.gov.in/pdfnews/2392735_Start-up-Grant.pdf#page=7",
+    "locator": "Start-Up Grant Recommended Candidates table, S.No. 27, PDF p. 7",
+    "date": null,
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "UGC",
+      "University Grants Commission"
+    ],
+    "category": "regulatory_accreditation",
+    "sub_units": [
+      {
+        "name": "Division of Entomology, Wadura Campus",
+        "kind": "division",
+        "district": "baramulla"
+      }
+    ],
+    "people": [
+      {
+        "name": "Dr. Sajad Hussain Mir",
+        "role": "Start-Up Grant recommended candidate",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "award",
+        "title": "UGC Start-Up Grant Recommended Candidates",
+        "reference": "S.No. 27",
+        "url": "https://www.ugc.gov.in/pdfnews/2392735_Start-up-Grant.pdf#page=7"
+      }
+    ],
+    "lifecycle": {
+      "start_date": null,
+      "end_date": null,
+      "status": "historical"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "orchard-health"
+      ],
+      "works": [],
+      "districts": [
+        "baramulla"
+      ]
+    }
+  },
+  {
+    "name": "National Assessment and Accreditation Council (NAAC)",
+    "type": "agency",
+    "relationship": "Accreditation preparation (SSR)",
+    "description": "SKUAST-K University Order No. 421 (Est.) of 2026 constituted a Steering Committee (chaired by Vice-Chancellor Prof. Nazir Ahmad Ganai) and Task Force (chaired by Director Education Prof. Mohd. Altaf Bhat) under IQAC to oversee preparation of the Self Study Report (SSR) for NAAC Accreditation 2025-26.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=uon-421-est-2026.pdf#page=1",
+    "locator": "University Order No. 421 (Est.) of 2026, No. Au/Adm/Misc/IQAC-756/22/6570-6611, PDF pp. 1-2",
+    "date": "2026-06-29",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "NAAC",
+      "National Assessment and Accreditation Council"
+    ],
+    "category": "regulatory_accreditation",
+    "sub_units": [
+      {
+        "name": "Internal Quality Assurance Cell (IQAC)",
+        "kind": "cell",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. Nazir Ahmad Ganai",
+        "role": "Vice-Chancellor / Chairman, Steering Committee",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Mohd. Altaf Bhat",
+        "role": "Director Education / Chairman, Task Force",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Muzaffar Ahmad Malik",
+        "role": "Member Secretary / Nodal Officer (ICAR)",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "order",
+        "title": "University Order No. 421 (Est.) of 2026 — Steering Committee & Task Force for NAAC Accreditation SSR 2025-26",
+        "reference": "Au/Adm/Misc/IQAC-756/22/6570-6611",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=uon-421-est-2026.pdf#page=1"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-06-29",
+      "end_date": null,
+      "status": "active"
+    }
+  },
+  {
+    "name": "National Assessment and Accreditation Council (NAAC)",
+    "type": "agency",
+    "relationship": "Reported institutional accreditation",
+    "description": "SKUAST-K's NIRF submission records under the NAAC Accreditation section: 'YES', valid from 28-03-2021 up to 27-03-2026 with CGPA 3.37 (whereas an earlier section on PDF p. 158 of the same compilation recorded 'NO').",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=374_NIRF2020.pdf#page=242",
+    "locator": "NIRF submission, Accreditation / NAAC Accreditation table, PDF p. 242",
+    "date": "2021-03-28 to 2026-03-27",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "NAAC",
+      "National Assessment and Accreditation Council"
+    ],
+    "category": "regulatory_accreditation",
+    "lifecycle": {
+      "start_date": "2021-03-28",
+      "end_date": "2026-03-27",
+      "status": "expired"
+    }
+  },
+  {
+    "name": "National Accreditation Board for Testing and Calibration Laboratories (NABL)",
+    "type": "agency",
+    "relationship": "Laboratory accreditation (ISO/IEC 17025:2017)",
+    "description": "SKUAST-K's Research Centre for Residue & Quality Analysis (RCRQA) at Main Campus Shalimar, Srinagar is accredited by NABL for Chemical Testing as per ISO/IEC 17025:2017 (Certificate No. TC-16155; also referencing TC-7945) in the field of pesticide residues.",
+    "url": "https://skuastkashmir.in/rcrqa/",
+    "locator": "About RCRQA and NABL Accreditation sections, ISO/IEC 17025:2017 Certificate No. TC-16155",
+    "date": null,
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "NABL",
+      "National Accreditation Board for Testing and Calibration Laboratories"
+    ],
+    "category": "regulatory_accreditation",
+    "sub_units": [
+      {
+        "name": "Research Centre for Residue & Quality Analysis (RCRQA)",
+        "kind": "centre",
+        "district": "srinagar"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "certificate",
+        "title": "NABL ISO/IEC 17025:2017 Chemical Testing Accreditation",
+        "reference": "TC-16155",
+        "url": "https://skuastkashmir.in/rcrqa/"
+      }
+    ],
+    "lifecycle": {
+      "start_date": null,
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "soil-water",
+        "market-compliance"
+      ],
+      "works": [
+        "residue-testing"
+      ],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Committee for Control and Supervision of Experiments on Animals (CCSEA)",
+    "type": "statutory body",
+    "relationship": "Statutory animal ethics registration (IAEC)",
+    "description": "An ICAR Indian Journal of Animal Nutrition study at Mountain Research Centre for Sheep and Goat (MRCS&G), Shuhama records that experimental protocols were approved by the Institutional Animal Ethics Committee SKUAST-Kashmir under CPCSEA Registration No. 1809/GO/ReBiS/ReL/15/CPCSEA (order AU/FVS/PS-23/2022/19465 dated 28-03-2022).",
+    "url": "https://epubs.icar.org.in/index.php/IJAN/article/download/153672/60041/462593#page=2",
+    "locator": "Materials and Methods section, IAEC registration & order AU/FVS/PS-23/2022/19465, PDF p. 2",
+    "date": "2022-03-28",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "CCSEA",
+      "CPCSEA",
+      "Committee for the Purpose of Control and Supervision of Experiments on Animals (CPCSEA)"
+    ],
+    "category": "regulatory_accreditation",
+    "sub_units": [
+      {
+        "name": "Faculty of Veterinary Sciences & Animal Husbandry, Shuhama",
+        "kind": "faculty",
+        "district": "ganderbal"
+      },
+      {
+        "name": "Mountain Research Centre for Sheep and Goat (MRCS&G), Shuhama",
+        "kind": "centre",
+        "district": "ganderbal"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "certificate",
+        "title": "CPCSEA / IAEC Registration of SKUAST-Kashmir",
+        "reference": "1809/GO/ReBiS/ReL/15/CPCSEA",
+        "url": "https://epubs.icar.org.in/index.php/IJAN/article/download/153672/60041/462593#page=2"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2015",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "livestock-fibre"
+      ],
+      "works": [
+        "vet-service"
+      ],
+      "districts": [
+        "ganderbal"
+      ]
+    }
+  },
+  {
+    "name": "Department of Biotechnology (DBT)",
+    "type": "government",
+    "relationship": "Statutory biosafety committee registration (IBSC)",
+    "description": "DBT's Indian Biosafety Knowledge Portal official List of Institutional Biosafety Committees (IBSC) as on 10 September 2024 lists Sher-E-Kashmir University of Agricultural Sciences and Technology of Kashmir (Division of Plant Biotechnology, Srinagar-190025) at S.N. 540.",
+    "url": "https://ibkp.dbt.gov.in/PageContent/ShowBrowsedFile?FileName=20240913162505947_List%20of%20Institutional%20Biosafety%20Committee%20(IBSC).pdf&FPath=E:\\DBT_Content_Test\\CMS\\Committees/20240913162505947_List%20of%20Institutional%20Biosafety%20Committee%20(IBSC).pdf#page=36",
+    "locator": "List of Institutional Biosafety Committee (IBSC) as on 10.09.2024, S.N. 540, PDF p. 36",
+    "date": "2024-09-10",
+    "status": "Documented",
+    "country": "IN",
+    "category": "regulatory_accreditation",
+    "sub_units": [
+      {
+        "name": "Division of Plant Biotechnology, Shalimar",
+        "kind": "division",
+        "district": "srinagar"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "certificate",
+        "title": "DBT IBKP Registered Institutional Biosafety Committee (IBSC)",
+        "reference": "S.N. 540 (as on 10.09.2024)",
+        "url": "https://ibkp.dbt.gov.in/PageContent/ShowBrowsedFile?FileName=20240913162505947_List%20of%20Institutional%20Biosafety%20Committee%20(IBSC).pdf&FPath=E:\\DBT_Content_Test\\CMS\\Committees/20240913162505947_List%20of%20Institutional%20Biosafety%20Committee%20(IBSC).pdf#page=36"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2024-09-10",
+      "end_date": null,
+      "status": "active"
+    }
+  },
+  {
+    "name": "Office of the Controller General of Patents, Designs and Trade Marks",
+    "type": "government",
+    "relationship": "Geographical Indication registration",
+    "description": "The Geographical Indications Registry (IP India) registered Mushqbudji Rice (Application No. 758, Certificate No. 490, Class 31) on 31 July 2023 (valid through 13 June 2031) with co-applicants Sagam Mushqbudji Farmer Producer Company Limited and Mountain Research Centre for Field Crops (MRCFC SKUAST), Khudwani, Anantnag.",
+    "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/758",
+    "locator": "GI Search Version 2.0, Application Number 758, Certificate Number 490",
+    "date": "2023-07-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "IP India",
+      "Controller General of Patents, Designs and Trade Marks",
+      "Geographical Indications Registry",
+      "Indian Patent Office"
+    ],
+    "category": "regulatory_accreditation",
+    "sub_units": [
+      {
+        "name": "Mountain Research Centre for Field Crops (MRCFC), Khudwani",
+        "kind": "station",
+        "district": "anantnag"
+      }
+    ],
+    "people": [
+      {
+        "name": "Najeeb Rehman",
+        "role": "Applicant Representative, MRCFC SKUAST",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "certificate",
+        "title": "GI Registration Certificate No. 490 — Mushqbudji Rice",
+        "reference": "GI App No. 758 / Cert No. 490",
+        "url": "https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/758"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2021-06-14",
+      "end_date": "2031-06-13",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "market-compliance"
+      ],
+      "works": [
+        "gi-certification"
+      ],
+      "districts": [
+        "anantnag"
+      ]
+    }
+  },
+  {
+    "name": "Office of the Controller General of Patents, Designs and Trade Marks",
+    "type": "government",
+    "relationship": "Patent grant",
+    "description": "Reported that the Intellectual Property Office (Government of India) granted Indian Patent No. 593446 (Application No. 202311084347, filed 11 December 2023) to SKUAST-Kashmir for an 'Anti-Hailstorm Net System' developed at SKIIE Centre, taking SKUAST-K's reported patent grant total to 125.",
+    "url": "https://kashmirlife.net/skuast-kashmir-secures-patent-for-smart-anti-hail-system-takes-innovation-count-to-125-441021/",
+    "locator": "Report on Patent No. 593446 (Application No. 202311084347)",
+    "date": "2026-06-26",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "IP India",
+      "Controller General of Patents, Designs and Trade Marks",
+      "Geographical Indications Registry",
+      "Indian Patent Office"
+    ],
+    "category": "regulatory_accreditation",
+    "sub_units": [
+      {
+        "name": "SKUAST-K Innovation, Incubation and Entrepreneurship (SKIIE) Centre",
+        "kind": "centre",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Dr. Naveed Hamid",
+        "role": "CEO & Head, SKIIE Centre / Co-inventor",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Haroon R. Naik",
+        "role": "Co-inventor",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Prof. Khalid Mushtaq",
+        "role": "Co-inventor",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Dr. Showkat Rasool",
+        "role": "Co-inventor",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Raja Waseem Nazir",
+        "role": "Co-inventor",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Shah Haris Nabi",
+        "role": "Co-inventor",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "certificate",
+        "title": "Indian Patent No. 593446 — Anti-Hailstorm Net System",
+        "reference": "Patent No. 593446 / App No. 202311084347",
+        "url": "https://kashmirlife.net/skuast-kashmir-secures-patent-for-smart-anti-hail-system-takes-innovation-count-to-125-441021/"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2023-12-11",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "orchard-health"
+      ],
+      "works": [
+        "hail-net-install"
+      ],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Department of Scientific and Industrial Research (DSIR)",
+    "type": "government",
+    "relationship": "Statutory R&D registration and tax exemption",
+    "description": "SKUAST-Kashmir's Final Rate Contract (2026-2028) terms record that the University is registered with the Department of Scientific and Industrial Research (DSIR), Ministry of Science and Technology, GoI, and is exempted from excise duty (Notification No. 10/97) and customs duty (Notification No. 51/96).",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=19",
+    "locator": "Terms & Conditions, DSIR registration & duty exemption clauses, PDF p. 19",
+    "date": "2026-01-01",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "DSIR",
+      "Department of Scientific and Industrial Research"
+    ],
+    "category": "regulatory_accreditation",
+    "instruments": [
+      {
+        "kind": "certificate",
+        "title": "DSIR Registration (Excise Notification 10/97 & Customs Notification 51/96)",
+        "reference": "EoI No. 01 of 2025 / Rate Contract 2026-2028 p. 19",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=19"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    }
+  },
+  {
+    "name": "Ministry of Agriculture and Farmers Welfare",
+    "type": "government",
+    "relationship": "Approved farm machinery testing centre",
+    "description": "The Department of Agriculture & Farmers Welfare (Ministry of Agriculture & Farmers Welfare, GoI) updated list of Designated Testing Centres lists Sher-e-Kashmir University of Agricultural Sciences & Technology, Srinagar Region (J&K) at S.No. 7 as an approved centre for testing and certifying agricultural machineries and equipment.",
+    "url": "https://farmech.dac.gov.in/Content/revised/2023/Updated-list-of-Designated-Testing-Centres.pdf#page=1",
+    "locator": "List of Institutions approved by DA&FW, S.No. 7 (Jammu & Kashmir), PDF p. 1",
+    "date": null,
+    "status": "Documented",
+    "country": "IN",
+    "category": "regulatory_accreditation",
+    "sub_units": [
+      {
+        "name": "Farm Machinery Testing Centre (FMTC), College of Agricultural Engineering & Technology",
+        "kind": "centre",
+        "district": "srinagar"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "certificate",
+        "title": "DA&FW Designated Agricultural Machinery Testing Centre",
+        "reference": "S.No. 7 (Srinagar Region)",
+        "url": "https://farmech.dac.gov.in/Content/revised/2023/Updated-list-of-Designated-Testing-Centres.pdf#page=1"
+      }
+    ],
+    "lifecycle": {
+      "start_date": null,
+      "end_date": null,
+      "status": "active"
+    }
+  },
+  {
+    "name": "Ministry of Agriculture and Farmers Welfare",
+    "type": "government",
+    "relationship": "National pesticide residue monitoring laboratory",
+    "description": "SKUAST-K's Research Centre for Residue & Quality Analysis (RCRQA) reports inclusion of its Pesticide Residue Analysis Laboratory under the 'Monitoring of Pesticide Residues at National Level (MPRNL)' scheme sponsored by the Department of Agriculture and Farmers Welfare, Ministry of Agriculture and Farmers Welfare, GoI.",
+    "url": "https://skuastkashmir.in/rcrqa/",
+    "locator": "RCRQA home page, MPRNL inclusion note",
+    "date": null,
+    "status": "Documented",
+    "country": "IN",
+    "category": "regulatory_accreditation",
+    "sub_units": [
+      {
+        "name": "Research Centre for Residue & Quality Analysis (RCRQA)",
+        "kind": "centre",
+        "district": "srinagar"
+      }
+    ],
+    "ecosystem_hooks": {
+      "domains": [
+        "soil-water"
+      ],
+      "works": [
+        "residue-testing"
+      ],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Protection of Plant Varieties and Farmers’ Rights Authority",
+    "type": "government",
+    "relationship": "Nodal DUS testing centre and task force",
+    "description": "PPV&FRA's DUS test guidelines for Knol khol designate SKUAST-K's Division of Vegetable Science (Shalimar, Srinagar) as Nodal DUS Test Centre and name Prof. Baseerat Afroza, Dr. Rizwan Rashid, and Dr. Zahoor A. Dar (DARS Budgam) as Task Force/Nodal persons.",
+    "url": "https://plantauthority.gov.in/pvjduslink/Knol%20Khol.pdf#page=18",
+    "locator": "Section IX Working Group details & Section X Name of DUS Test Centre, PDF pp. 17-18",
+    "date": null,
+    "status": "Documented",
+    "country": "IN",
+    "category": "regulatory_accreditation",
+    "sub_units": [
+      {
+        "name": "Division of Vegetable Science, Shalimar",
+        "kind": "division",
+        "district": "srinagar"
+      },
+      {
+        "name": "Dryland Agriculture Research Station (DARS), Budgam",
+        "kind": "station",
+        "district": "budgam"
+      }
+    ],
+    "people": [
+      {
+        "name": "Dr. Baseerat Afroza",
+        "role": "Professor & Head / Task Force Member & Nodal Person",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Dr. Rizwan Rashid",
+        "role": "Assistant Professor / Nodal Person",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Dr. Zahoor A. Dar",
+        "role": "Associate Director Research / Nodal Person",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "programme",
+        "title": "PPV&FRA Nodal DUS Test Centre for Knol khol",
+        "reference": "Section X, Knol khol DUS Guidelines",
+        "url": "https://plantauthority.gov.in/pvjduslink/Knol%20Khol.pdf#page=18"
+      }
+    ],
+    "ecosystem_hooks": {
+      "domains": [
+        "planting-material"
+      ],
+      "works": [
+        "seed-supply"
+      ],
+      "districts": [
+        "srinagar",
+        "budgam"
+      ]
+    }
+  },
+  {
+    "name": "Agricultural and Processed Food Products Export Development Authority (APEDA)",
+    "type": "government",
+    "relationship": "Export infrastructure grant",
+    "description": "SKUAST-K's Research Centre for Residue & Quality Analysis (RCRQA) received a Rs. 4.55 crore grant under 'Financial Assistance for Development of Export Infrastructure' from APEDA, Ministry of Commerce & Industry, GoI.",
+    "url": "https://skuastkashmir.in/rcrqa/",
+    "locator": "RCRQA home page, APEDA Rs. 4.55 Cr. grant item",
+    "date": null,
+    "status": "Documented",
+    "country": "IN",
+    "category": "regulatory_accreditation",
+    "sub_units": [
+      {
+        "name": "Research Centre for Residue & Quality Analysis (RCRQA)",
+        "kind": "centre",
+        "district": "srinagar"
+      }
+    ],
+    "ecosystem_hooks": {
+      "domains": [
+        "market-compliance",
+        "soil-water"
+      ],
+      "works": [
+        "apeda-registration",
+        "residue-testing"
+      ],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Jammu and Kashmir Biodiversity Council",
+    "type": "statutory body",
+    "relationship": "Statutory biodiversity expert committee",
+    "description": "Government Order No. 101-JK (FST) of 2020 (published by J&K Biodiversity Council) appointed Dr. Khurshid Ahmad (Division of Wildlife Sciences, Faculty of Forestry, SKUAST-Kashmir) as a member of the Committee of Experts to evaluate and cleanse Peoples Biodiversity Registers across Jammu and Kashmir.",
+    "url": "https://biodiversity.jk.gov.in/assets/pdf/orders/Expert_Committee_Order_PBR_J&K.pdf#page=1",
+    "locator": "Government Order No. 101-JK (FST) of 2020, entry 4, PDF p. 1",
+    "date": "2020-11-05",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "J&K Biodiversity Council"
+    ],
+    "category": "regulatory_accreditation",
+    "sub_units": [
+      {
+        "name": "Division of Wildlife Sciences, Faculty of Forestry",
+        "kind": "division",
+        "district": "ganderbal"
+      }
+    ],
+    "people": [
+      {
+        "name": "Dr. Khurshid Ahmad",
+        "role": "Member, Committee of Experts on PBRs",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "order",
+        "title": "Government Order No. 101-JK (FST) of 2020 — Committee of Experts on PBRs",
+        "reference": "FST/Lit/151/2016",
+        "url": "https://biodiversity.jk.gov.in/assets/pdf/orders/Expert_Committee_Order_PBR_J&K.pdf#page=1"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2020-11-05",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "ganderbal"
+      ]
+    }
+  },
+  {
+    "name": "Jammu and Kashmir Biodiversity Council",
+    "type": "statutory body",
+    "relationship": "MoU under finalization",
+    "description": "Minutes of the J&K Biodiversity Council review meeting (14 June 2022) record under Agenda Item 8 that corrected MoUs were received from SKUAST-K (alongside SKUAST-J, IIIM, and BGSBU) and directed that the MoUs be signed at the earliest.",
+    "url": "https://biodiversity.jk.gov.in/assets/pdf/meet/Minutes%20of%20review%20meeting.pdf#page=2",
+    "locator": "Agenda Item 8 (Signing of MoUs), PDF p. 2",
+    "date": "2022-06-14",
+    "status": "Listed",
+    "country": "IN",
+    "aliases": [
+      "J&K Biodiversity Council"
+    ],
+    "category": "regulatory_accreditation",
+    "instruments": [
+      {
+        "kind": "MoU",
+        "title": "Model MoU between J&K Biodiversity Council and SKUAST-K (under signature)",
+        "reference": "Agenda Item 8, Review Meeting 14-06-2022",
+        "url": "https://biodiversity.jk.gov.in/assets/pdf/meet/Minutes%20of%20review%20meeting.pdf#page=2"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2022-06-14",
+      "end_date": null,
+      "status": "lead"
+    }
+  },
+  {
+    "name": "Bureau of Indian Standards (BIS)",
+    "type": "statutory body",
+    "relationship": "Standards coordination for Pashmina testing framework (lead)",
+    "description": "At the inauguration of SKUAST-Kashmir's Animal Fibre Quality Assurance Laboratory at Shuhama (10 September 2025), Union Textiles Secretary Neelam Shami Rao stated that the Ministry of Textiles will coordinate with the Bureau of Indian Standards, Customs, and MoEFCC on a certification and traceability framework for Kashmiri Pashmina; direct BIS-SKUAST-K instrument not cited in this report.",
+    "url": "https://www.greaterkashmir.com/business/kashmirs-pashmina-finds-a-shield-against-adulteration-with-a-new-lab-at-skuast-k/",
+    "locator": "Greater Kashmir report on Shuhama Animal Fibre Quality Assurance Lab inauguration",
+    "date": "2025-09-11",
+    "status": "Lead",
+    "country": "IN",
+    "aliases": [
+      "BIS",
+      "Bureau of Indian Standards"
+    ],
+    "category": "regulatory_accreditation",
+    "sub_units": [
+      {
+        "name": "Animal Fibre Quality Assurance Laboratory, Shuhama",
+        "kind": "centre",
+        "district": "ganderbal"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2025-09-10",
+      "end_date": null,
+      "status": "lead"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "livestock-fibre"
+      ],
+      "works": [
+        "wool-grading"
+      ],
+      "districts": [
+        "ganderbal"
+      ]
+    }
+  }
+]

@@ -1,0 +1,2184 @@
+[
+  {
+    "name": "Jammu and Kashmir Bank",
+    "type": "bank",
+    "relationship": "Primary institutional banker",
+    "description": "SKUAST-K Office of the Comptroller (Budget & Revenue Section) Circular No. Au/Acctts/Budget/CF/2026-27/6300-6351 directed all university DDOs, Faculties, Divisions, Stations, and Units to report details of any operational or dormant bank accounts 'other than those maintained with J&K Bank'.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=circular%20compt%20JKBank-%20regarding.pdf#page=1",
+    "locator": "Office of the Comptroller Circular No. Au/Acctts/Budget/CF/2026-27/6300-6351, PDF p. 1",
+    "date": "2026-11-04",
+    "status": "Documented",
+    "country": "IN",
+    "category": "banking_finance",
+    "instruments": [
+      {
+        "kind": "circular",
+        "title": "Furnishing of Details of Bank Accounts other than those maintained with J&K Bank Ltd.",
+        "reference": "Au/Acctts/Budget/CF/2026-27/6300-6351",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=circular%20compt%20JKBank-%20regarding.pdf#page=1"
+      }
+    ],
+    "lifecycle": {
+      "start_date": null,
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "finance-risk"
+      ],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Jammu and Kashmir Bank",
+    "type": "bank",
+    "relationship": "Signed MoU (preferred banker and agripreneur finance)",
+    "description": "J&K Bank signed an MoU with SKUAST-K at Shalimar Campus designating J&K Bank as preferred banker for employee banking services (most-favoured client status) and committing financial support for SKUAST-K budding agripreneurs and startups.",
+    "url": "https://www.knskashmir.com/j-k-bank-ties-up-with-skuast-131028",
+    "locator": "KNS MoU signing report, 16 April 2022",
+    "date": "2022-04-16",
+    "status": "Documented",
+    "country": "IN",
+    "category": "banking_finance",
+    "people": [
+      {
+        "name": "Prof. Nazir Ahmad Ganai",
+        "role": "Vice-Chancellor",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Baldev Prakash",
+        "role": "MD & CEO",
+        "affiliation": "partner"
+      },
+      {
+        "name": "Dr. Sarfaraz Ahmad",
+        "role": "Director Research",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Dr. Haroon Naik",
+        "role": "Director Planning",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Dr. D M Maqdoomi",
+        "role": "Director Extension",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "MoU",
+        "title": "Preferred Banker & Agripreneur Financial Support MoU",
+        "reference": null,
+        "url": "https://www.knskashmir.com/j-k-bank-ties-up-with-skuast-131028"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2022-04-16",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "finance-risk"
+      ],
+      "works": [
+        "loan-dpr"
+      ],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Jammu and Kashmir Bank",
+    "type": "bank",
+    "relationship": "Signed MoU (Apple Project extension tie-up)",
+    "description": "J&K Bank signed an MoU with SKUAST-Kashmir (Shalimar) to extend technological and extension guidance to apple growers for implementation of J&K Bank's Apple Project across Kashmir.",
+    "url": "https://kashmirlife.net/jk-bank-ties-up-with-skuast-for-apple-project-29559/",
+    "locator": "Kashmir Life report on J&K Bank–SKUAST MoU, 29 April 2013",
+    "date": "2013-04-29",
+    "status": "Documented",
+    "country": "IN",
+    "category": "banking_finance",
+    "people": [
+      {
+        "name": "Dr. Tej Pratap",
+        "role": "Vice-Chancellor",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Dr. Afifa S Kamili",
+        "role": "Director Extension Education",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Mushtaq Ahmad",
+        "role": "Chairman and CEO",
+        "affiliation": "partner"
+      },
+      {
+        "name": "Parvez Ahmad",
+        "role": "Executive President",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "MoU",
+        "title": "J&K Bank Apple Project Extension MoU",
+        "reference": null,
+        "url": "https://kashmirlife.net/jk-bank-ties-up-with-skuast-for-apple-project-29559/"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2013-04-29",
+      "end_date": null,
+      "status": "historical"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "orchard-health",
+        "finance-risk"
+      ],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Jammu and Kashmir Bank",
+    "type": "bank",
+    "relationship": "Scholarship disbursement banking partner",
+    "description": "SKUAST-K Vice-Chancellor Prof. Nazir Ahmad Ganai handed over the Rs. 28.5 lakh SKUAST-K Endowment Fund scholarship cheque for 114 undergraduate students to the Manager, J&K Bank SKUAST-K Shalimar Branch for online transfer to students.",
+    "url": "https://www.greaterkashmir.com/srinagar/skuast-k-distributes-rs-285-lakh-among-114-students-under-its-endowment-fund-scholarship/",
+    "locator": "Endowment Fund scholarship distribution report, 30 October 2023",
+    "date": "2023-10-30",
+    "status": "Documented",
+    "country": "IN",
+    "category": "banking_finance",
+    "people": [
+      {
+        "name": "Prof. Nazir Ahmad Ganai",
+        "role": "Vice-Chancellor",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2023-10-30",
+      "end_date": null,
+      "status": "active"
+    }
+  },
+  {
+    "name": "Jammu and Kashmir Bank",
+    "type": "bank",
+    "relationship": "PFMS training workshop for KVKs",
+    "description": "J&K Bank's Business Acquisition Department and J&K Bank Business Unit SKUAST, in collaboration with the State Project Management Unit (SPMU), organized a workshop-cum-training programme on the Public Fund Management System (PFMS) for KVKs at SKUAST-K.",
+    "url": "https://kashmirobserver.net/2018/08/16/jk-bank-spmu-hold-workshop-in-skuast/",
+    "locator": "Kashmir Observer report, opening paragraphs",
+    "date": "2018-08-16",
+    "status": "Documented",
+    "country": "IN",
+    "category": "banking_finance",
+    "people": [
+      {
+        "name": "Mushtaq Ahmed Mir",
+        "role": "Director General Finance",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2018-08-16",
+      "end_date": "2018-08-16",
+      "status": "historical"
+    }
+  },
+  {
+    "name": "Agriculture Insurance Company of India Limited (AIC)",
+    "type": "company",
+    "relationship": "Joint research & risk management cell (KESAR Cell)",
+    "description": "SKUAST-K and Agriculture Insurance Company of India Limited (AIC) jointly established the Knowledge for Education and Sustainable Agriculture Risk Management (KESAR) Cell at Shalimar campus for agricultural risk research, Agri Stack PG diploma curriculum development, student internships, and remote sensing collaboration.",
+    "url": "https://risingkashmir.com/skuast-k-aic-of-india-establish-kesar-cell/",
+    "locator": "Rising Kashmir inauguration report, 26 November 2023",
+    "date": "2023-11-26",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "AIC of India",
+      "Agriculture Insurance Company of India Limited",
+      "AIC"
+    ],
+    "category": "banking_finance",
+    "sub_units": [
+      {
+        "name": "KESAR Cell, Shalimar Campus",
+        "kind": "cell",
+        "district": "srinagar"
+      },
+      {
+        "name": "SKUAST-K Innovation, Incubation and Entrepreneurship (SKIIE) Centre",
+        "kind": "centre",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. Nazir Ahmad Ganai",
+        "role": "Vice-Chancellor",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Girija Subramanian",
+        "role": "Chairman and Managing Director",
+        "affiliation": "partner"
+      },
+      {
+        "name": "G Senthil Kumar",
+        "role": "Regional Manager, J&K and Ladakh",
+        "affiliation": "partner"
+      },
+      {
+        "name": "Dr. Shabir A Bangroo",
+        "role": "Assistant Professor, Department of Soil Science",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Dr. Naveed Hamid",
+        "role": "CEO, SKIIE Centre",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "programme",
+        "title": "KESAR Cell (Knowledge for Education and Sustainable Agriculture Risk Management)",
+        "reference": null,
+        "url": "https://risingkashmir.com/skuast-k-aic-of-india-establish-kesar-cell/"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2023-11-26",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [
+        "finance-risk"
+      ],
+      "works": [
+        "crop-insurance-survey"
+      ],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "All India Bank Officers' Association (AIBOA)",
+    "type": "association",
+    "relationship": "Student scholarship sponsorship",
+    "description": "AIBOA Circular No. 8/VII/2022 records that its Office Bearers' meeting was held at SKUAST-K Campus Shalimar on 7-8 June 2022 (addressed by VC Prof. Nazir Ahmad Ganai), where AIBOA unanimously decided to extend four-year tuition-fee support to two agricultural stream students at SKUAST-Kashmir.",
+    "url": "https://www.kboo.in/wp-content/uploads/AIBOA-Circular_10-06-2022.pdf#page=4",
+    "locator": "Circular No. 8/VII/2022, Items 1-3 & Item 13, PDF pp. 1 & 4",
+    "date": "2022-06-10",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "AIBOA",
+      "All India Bank Officers Association"
+    ],
+    "category": "banking_finance",
+    "people": [
+      {
+        "name": "Prof. Nazir Ahmad Ganai",
+        "role": "Vice-Chancellor",
+        "affiliation": "SKUAST-K"
+      },
+      {
+        "name": "Alok Khare",
+        "role": "Vice Chairman",
+        "affiliation": "partner"
+      },
+      {
+        "name": "A N Suresh",
+        "role": "President",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "circular",
+        "title": "AIBOA Circular No. 8/VII/2022 — Office Bearers' Meeting & Student Scholarship Decision",
+        "reference": "Circular No. 8/VII/2022",
+        "url": "https://www.kboo.in/wp-content/uploads/AIBOA-Circular_10-06-2022.pdf#page=4"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2022-06-07",
+      "end_date": null,
+      "status": "active"
+    }
+  },
+  {
+    "name": "All India Bank Officers' Association (AIBOA)",
+    "type": "association",
+    "relationship": "Endowment Fund contribution",
+    "description": "Greater Kashmir reports that SKUAST-K Vice-Chancellor Prof. Nazir Ahmad Ganai named AIBOA among the organizations that contributed generously to the SKUAST-K Endowment Fund for financially disadvantaged undergraduate students.",
+    "url": "https://www.greaterkashmir.com/srinagar/skuast-k-distributes-rs-285-lakh-among-114-students-under-its-endowment-fund-scholarship/",
+    "locator": "Endowment Fund contributor paragraph",
+    "date": "2023-10-30",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "AIBOA",
+      "All India Bank Officers Association"
+    ],
+    "category": "banking_finance"
+  },
+  {
+    "name": "All India J&K Bank Officers' Federation (AIJKBOF)",
+    "type": "association",
+    "relationship": "Hosted banking officers' convention at campus",
+    "description": "AIJKBOF (representing AIBOA Jammu, Kashmir and Ladakh Committee) hosted and welcomed AIBOA's Office Bearers' meeting at SKUAST-K Campus, Shalimar on 7-8 June 2022, where VC Prof. Nazir Ahmad Ganai addressed the delegates and student scholarships were approved.",
+    "url": "https://www.kboo.in/wp-content/uploads/AIBOA-Circular_10-06-2022.pdf#page=1",
+    "locator": "Circular No. 8/VII/2022, Items 2 & 15, PDF pp. 1 & 4",
+    "date": "2022-06-10",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "AIJKBOF",
+      "All India J & K Bank Officers' Federation"
+    ],
+    "category": "banking_finance",
+    "people": [
+      {
+        "name": "Syed Tasaduq Madni",
+        "role": "President, AIJKBOF",
+        "affiliation": "partner"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2022-06-07",
+      "end_date": "2022-06-08",
+      "status": "historical"
+    }
+  },
+  {
+    "name": "National Bank for Agriculture and Rural Development (NABARD)",
+    "type": "government",
+    "relationship": "Research infrastructure grant",
+    "description": "SKUAST-K's Research Centre for Residue & Quality Analysis (RCRQA) received a Rs. 7.50 crore grant from NABARD under the project 'Residue Analysis of Agri-and Animal Products for Pesticides, Heavy Metal and Antibiotics for Health Risk Assessment and Certification for Trade'.",
+    "url": "https://skuastkashmir.in/rcrqa/",
+    "locator": "RCRQA home page, NABARD Rs. 7.50 Cr. grant item",
+    "date": null,
+    "status": "Documented",
+    "country": "IN",
+    "category": "banking_finance",
+    "sub_units": [
+      {
+        "name": "Research Centre for Residue & Quality Analysis (RCRQA)",
+        "kind": "centre",
+        "district": "srinagar"
+      }
+    ],
+    "ecosystem_hooks": {
+      "domains": [
+        "soil-water",
+        "finance-risk"
+      ],
+      "works": [
+        "residue-testing"
+      ],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Government e-Marketplace (GeM)",
+    "type": "government",
+    "relationship": "Mandatory public procurement portal",
+    "description": "SKUAST-K Office of the Comptroller Circular No. AUK/Comp/HQ/2026/1637-1700 mandates procurement of goods and services through the GeM portal under Rule 149 of GFR-2017 and J&K Finance Department guidelines, coordinated by SKUAST-K's Nodal Officer GeM.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Procurement%20of%20Goods%20Services%20etc.%20on%20GeM%20portal.pdf#page=1",
+    "locator": "Office of the Comptroller Circular No. AUK/Comp/HQ/2026/1637-1700, PDF p. 1",
+    "date": "2026-05-21",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "GeM",
+      "GeM Portal"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Haroon Ahmad Bhat (JKAS)",
+        "role": "Director Finance / Comptroller",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "circular",
+        "title": "Procurement of Goods/Services etc. on GeM Portal — instructions thereof",
+        "reference": "AUK/Comp/HQ/2026/1637-1700",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Procurement%20of%20Goods%20Services%20etc.%20on%20GeM%20portal.pdf#page=1"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-05-21",
+      "end_date": null,
+      "status": "active"
+    }
+  },
+  {
+    "name": "SKAT SECOM Solutions",
+    "type": "company",
+    "relationship": "Annual rate contract awardee (LAN & electronics)",
+    "description": "Directorate of Information Technology (DIT), SKUAST-K approved M/S SKAT SECOM Solutions, Srinagar for the 2026-27 Annual Rate Contract for LAN work and electronic items across SKUAST-Kashmir (Order No. AU/DIT/2026-27/F-18/527-556, valid one year from issuance).",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=ARC%20Orders%20091220260348.pdf#page=1",
+    "locator": "Order No. AU/DIT/2026-27/F-18/527-556, Annual Rate Contract for LAN Work, PDF pp. 1-6",
+    "date": "2026-12-09",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S SKAT SECOM Solutions",
+      "M/S SKAT SECOM Solutions Srinagar"
+    ],
+    "category": "procurement_tender",
+    "sub_units": [
+      {
+        "name": "Directorate of Information Technology (DIT)",
+        "kind": "directorate",
+        "district": "srinagar"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Annual Rate Contract for LAN Work & Other Electronics Items (2026-27)",
+        "reference": "AU/DIT/2026-27/F-18/527-556",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=ARC%20Orders%20091220260348.pdf#page=1"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-12-09",
+      "end_date": "2027-12-08",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Sheen Telecom Consultants Private Limited",
+    "type": "company",
+    "relationship": "Annual rate contract awardee (fibre & electronics)",
+    "description": "Directorate of Information Technology (DIT), SKUAST-K approved M/S Sheen Telecom Consultants Pvt. Ltd., Srinagar for the 2026-27 Annual Rate Contract for optical fibre work and electronic items across SKUAST-Kashmir (Order No. AU/DIT/2026-27/F-18/527-556, valid one year from issuance).",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=ARC%20Orders%20091220260348.pdf#page=7",
+    "locator": "Order No. AU/DIT/2026-27/F-18/527-556, Annual Rate Contract for Fibre Work, PDF pp. 7-10",
+    "date": "2026-12-09",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Sheen Telecom Consultants Pvt. Ltd.",
+      "M/S Sheen Telecom Consultants Pvt. Ltd. Srinagar"
+    ],
+    "category": "procurement_tender",
+    "sub_units": [
+      {
+        "name": "Directorate of Information Technology (DIT)",
+        "kind": "directorate",
+        "district": "srinagar"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Annual Rate Contract (ARC) for Fibre Work & Other Electronics Items (2026-27)",
+        "reference": "AU/DIT/2026-27/F-18/527-556",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=ARC%20Orders%20091220260348.pdf#page=7"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-12-09",
+      "end_date": "2027-12-08",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Telko Internet Services",
+    "type": "company",
+    "relationship": "Annual rate contract awardee (CCTV & electronics)",
+    "description": "Directorate of Information Technology (DIT), SKUAST-K approved M/S Telko Internet Services, Srinagar for the 2026-27 Annual Rate Contract for CCTV surveillance work and electronic items across SKUAST-Kashmir (Order No. AU/DIT/2026-27/F-18/527-556, valid one year from issuance).",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=ARC%20Orders%20091220260348.pdf#page=11",
+    "locator": "Order No. AU/DIT/2026-27/F-18/527-556, Annual Rate Contract for CCTV Work, PDF pp. 11-14",
+    "date": "2026-12-09",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Telko Internet Services",
+      "M/S Telko Internet Services Srinagar"
+    ],
+    "category": "procurement_tender",
+    "sub_units": [
+      {
+        "name": "Directorate of Information Technology (DIT)",
+        "kind": "directorate",
+        "district": "srinagar"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Annual Rate Contract for CCTV Work & Other Electronics Items (2026-27)",
+        "reference": "AU/DIT/2026-27/F-18/527-556",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=ARC%20Orders%20091220260348.pdf#page=11"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-12-09",
+      "end_date": "2027-12-08",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "The Counsellor",
+    "type": "company",
+    "relationship": "Empanelled printing & advertisement vendor",
+    "description": "Directorate of Extension, SKUAST-K (Circular No. AU/DEX/2026/2738-2783, Ref. E-NIT No. 01 of 2026) empanelled M/s The Counsellor (Karan Nagar, Srinagar) at approved L1 rates for printing and advertisement items for the 7th Convocation 2026 and university activities through 31 March 2027.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Empanelment%20for%20Supply%20and%20Installation%20of%20Customized%20Items%20Relating%20to%20Printing%20and%20Advertisement%20for%20SKUAST%20K%20reg.pdf#page=1",
+    "locator": "Circular No. AU/DEX/2026/2738-2783 & Annexure A, PDF pp. 1-3",
+    "date": "2026-09-30",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/s The Counsellor"
+    ],
+    "category": "procurement_tender",
+    "sub_units": [
+      {
+        "name": "Directorate of Extension, Shalimar",
+        "kind": "directorate",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Wahid Habib Dar",
+        "role": "Proprietor",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Empanelment for Supply & Installation of Printing and Advertisement Items",
+        "reference": "AU/DEX/2026/2738-2783 (E-NIT No. 01 of 2026)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Empanelment%20for%20Supply%20and%20Installation%20of%20Customized%20Items%20Relating%20to%20Printing%20and%20Advertisement%20for%20SKUAST%20K%20reg.pdf#page=1"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-09-30",
+      "end_date": "2027-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Rampage Advertising Agency",
+    "type": "company",
+    "relationship": "Empanelled printing & advertisement vendor",
+    "description": "Directorate of Extension, SKUAST-K (Circular No. AU/DEX/2026/2738-2783, Ref. E-NIT No. 01 of 2026) empanelled M/s Rampage Advertising Agency (Nowgam Bypass, Srinagar) at approved L1 rates for printing and advertisement items for the 7th Convocation 2026 and university activities through 31 March 2027.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Empanelment%20for%20Supply%20and%20Installation%20of%20Customized%20Items%20Relating%20to%20Printing%20and%20Advertisement%20for%20SKUAST%20K%20reg.pdf#page=1",
+    "locator": "Circular No. AU/DEX/2026/2738-2783 & Annexure A, PDF pp. 1-3",
+    "date": "2026-09-30",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/s Rampage Advertising Agency"
+    ],
+    "category": "procurement_tender",
+    "sub_units": [
+      {
+        "name": "Directorate of Extension, Shalimar",
+        "kind": "directorate",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Adil Farooq Bhat",
+        "role": "Proprietor",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Empanelment for Supply & Installation of Printing and Advertisement Items",
+        "reference": "AU/DEX/2026/2738-2783 (E-NIT No. 01 of 2026)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Empanelment%20for%20Supply%20and%20Installation%20of%20Customized%20Items%20Relating%20to%20Printing%20and%20Advertisement%20for%20SKUAST%20K%20reg.pdf#page=1"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-09-30",
+      "end_date": "2027-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Color World Advertisers",
+    "type": "company",
+    "relationship": "Empanelled printing & advertisement vendor",
+    "description": "Directorate of Extension, SKUAST-K (Circular No. AU/DEX/2026/2738-2783, Ref. E-NIT No. 01 of 2026) empanelled M/s Color World Advertisers (Batamaloo, Srinagar) at approved L1 rates for printing and advertisement items for the 7th Convocation 2026 and university activities through 31 March 2027.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Empanelment%20for%20Supply%20and%20Installation%20of%20Customized%20Items%20Relating%20to%20Printing%20and%20Advertisement%20for%20SKUAST%20K%20reg.pdf#page=1",
+    "locator": "Circular No. AU/DEX/2026/2738-2783 & Annexure A, PDF pp. 1-3",
+    "date": "2026-09-30",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/s Color World Advertisers",
+      "MS Color World"
+    ],
+    "category": "procurement_tender",
+    "sub_units": [
+      {
+        "name": "Directorate of Extension, Shalimar",
+        "kind": "directorate",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Wasim Raja Khan",
+        "role": "Proprietor",
+        "affiliation": "partner"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Empanelment for Supply & Installation of Printing and Advertisement Items",
+        "reference": "AU/DEX/2026/2738-2783 (E-NIT No. 01 of 2026)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Empanelment%20for%20Supply%20and%20Installation%20of%20Customized%20Items%20Relating%20to%20Printing%20and%20Advertisement%20for%20SKUAST%20K%20reg.pdf#page=1"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-09-30",
+      "end_date": "2027-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Bhat Fast Food",
+    "type": "company",
+    "relationship": "Notice of Intent to Award (JKCIP outreach procurement)",
+    "description": "JKCIP SKUAST-K issued a Notice of Intent to Award (Ref. E-NIT-04 of 2026 – JKCIP, dated 14-09-2026) on 17 November 2026 notifying decision to award the contract for 'Materials Required for outreach event on Yearly Basis' (Rs. 1,57,680, L-1) to M/s Bhat Fast Food, Srinagar.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NOITA_tender%20171120260357.pdf#page=3",
+    "locator": "Notice of Intent to Award, E-NIT-04 of 2026 – JKCIP, PDF pp. 3-4",
+    "date": "2026-11-17",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/s Bhat Fast Food"
+    ],
+    "category": "procurement_tender",
+    "sub_units": [
+      {
+        "name": "Faculty of Horticulture / JKCIP SKUAST-K",
+        "kind": "faculty",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Prof. Ashaq H. Pandit",
+        "role": "Dean FoH / Project Coordinator, JKCIP SKUAST-K",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "NOITA — Materials Required for Outreach Event on Yearly Basis (INR 1,57,680)",
+        "reference": "E-NIT-04 of 2026 – JKCIP",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=NOITA_tender%20171120260357.pdf#page=3"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-11-17",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Bhat Fast Food",
+    "type": "company",
+    "relationship": "Proposed RFQ awardee (catering & refreshment)",
+    "description": "JKCIP SKUAST-K Notice for Publication (Ref. No. JKCIP/SKUAST-K/2026-27/702) records M/s Bhat Fast Food as L-1 for RFQ-647 (dated 03-12-2026) and proposes awarding catering/refreshment services to M/s Bhat Fast Food after the L-1 bidder opted out.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=RFQ%20Results%20%20647%20and%20648%20dated%2003%2012%2026_0001%20101220260126.pdf#page=1",
+    "locator": "Notice for Publication, Ref. No. JKCIP/SKUAST-K/2026-27/702, PDF p. 1",
+    "date": "2026-12-09",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/s Bhat Fast Food"
+    ],
+    "category": "procurement_tender",
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "RFQ-647 Catering & Refreshment Services (JKCIP Training Programmes)",
+        "reference": "JKCIP/SKUAST-K/2026-27/702 (RFQ-647)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=RFQ%20Results%20%20647%20and%20648%20dated%2003%2012%2026_0001%20101220260126.pdf#page=1"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-12-09",
+      "end_date": null,
+      "status": "active"
+    }
+  },
+  {
+    "name": "Fresh Book Technologies",
+    "type": "company",
+    "relationship": "Selected L-1 RFQ bidder (stationery & printing)",
+    "description": "JKCIP SKUAST-K Notice for Publication (Ref. No. JKCIP/SKUAST-K/2026-27/702) declares M/s Fresh Book Technologies as the lowest responsive bidder (L-1) for RFQ-648 (dated 03-12-2026) for supply of stationery and printing material under Agri-Nich Crop Promotion Support.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=RFQ%20Results%20%20647%20and%20648%20dated%2003%2012%2026_0001%20101220260126.pdf#page=1",
+    "locator": "Notice for Publication, Ref. No. JKCIP/SKUAST-K/2026-27/702 (RFQ-648), PDF p. 1",
+    "date": "2026-12-09",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/s Fresh Book Technologies"
+    ],
+    "category": "procurement_tender",
+    "sub_units": [
+      {
+        "name": "Faculty of Horticulture / JKCIP SKUAST-K",
+        "kind": "faculty",
+        "district": "srinagar"
+      }
+    ],
+    "people": [
+      {
+        "name": "Dr. Ashaq Hussain Pandit",
+        "role": "Dean FoH / Project Coordinator, JKCIP SKUAST-K",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "RFQ-648 Supply of Stationery & Printing Material (JKCIP)",
+        "reference": "JKCIP/SKUAST-K/2026-27/702 (RFQ-648)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=RFQ%20Results%20%20647%20and%20648%20dated%2003%2012%2026_0001%20101220260126.pdf#page=1"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-12-09",
+      "end_date": null,
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Mattoo Electricals",
+    "type": "company",
+    "relationship": "L-1 tender bidder (AOC unconfirmed)",
+    "description": "TenderBook index of a jktenders.gov.in SKUAST-Kashmir procurement (published 5 March 2025) for SITC of a 30 kVA DG set and 50 kVA servo stabilizer under HADP-19 (JKSLRI) at FoA Wadura records M/s Mattoo Electricals as technically and financially cleared L-1 bidder, with Award of Contract (AOC) marked not known.",
+    "url": "https://tenderbook.in/tender-results/jammu-and-kashmir-tender/sher-e-kashmir-university-of-agricultural-sciences-technology/TRdijzf-940233",
+    "locator": "Bidder Details table, Rank L1 (AOC: not known)",
+    "date": "2025-03-05",
+    "status": "Lead",
+    "country": "IN",
+    "aliases": [
+      "M/s Mattoo Electricals"
+    ],
+    "category": "procurement_tender",
+    "sub_units": [
+      {
+        "name": "Faculty of Agriculture (FoA), Wadura",
+        "kind": "faculty",
+        "district": "baramulla"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2025-03-05",
+      "end_date": null,
+      "status": "lead"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "baramulla"
+      ]
+    }
+  },
+  {
+    "name": "Agro Care Technologies",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 1 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Srinagar (Mahjoor Nagar); sequencing/biotech, chemicals, diagnostic/ELISA kits, and lab consumables.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=21",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 1, PDF p. 21",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Agro Care Technologies"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=21"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Ahmad Scientific Company",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 2 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Srinagar (Ziyarat Batamaloo); chemicals (Avantor, SRL, TCI), glassware, reagents, and diagnostic/biochemical kits.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=21",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 2, PDF p. 21",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Ahmad Scientific Company"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=21"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Al Qasim Business Chambers",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 3 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Pampore, Pulwama; chemicals (Qualikems, Cole-Parmer, Avarice), analytical solutions (PerkinElmer), and lab consumables.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=21",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 3, PDF p. 21",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Al Qasim Business Chambers"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=21"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "pulwama"
+      ]
+    }
+  },
+  {
+    "name": "Biomed Systems",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 4 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Srinagar (Bemina / Budshah Chowk); chemicals (Qualigens, Thermo Fisher Scientific India, Applied Biosystems, Invitrogen) and labware.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=21",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 4, PDF p. 21",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Biomed Systems"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=21"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Khaleeq Enterprises",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 5 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Srinagar (Hazuribagh); chemicals (SRL, Biocraft Scientific, Avantor/Cole-Parmer via Rishab Enterprises) and consumables.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=21",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 5, PDF p. 21",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Khaleeq Enterprises"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=21"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Supreme Syndicate",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 6 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Srinagar (Nursing Garh, Balgarden); chemicals (Merck/Millipore/Omnipure, Loba Chemie, Real Gene Labs) and lab supplies.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=21",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 6, PDF p. 21",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Supreme Syndicate"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=21"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Zahoor Scientific Work and Services",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 7 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Srinagar (Habba Kadal); chemicals (High Purity Lab, Spectro Chemicals, Glasil Scientific) and glassware.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=21",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 7, PDF p. 21",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Zahoor Scientific Work and Services",
+      "M/S Zahoor Scientific Works & Service Centre"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=21"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Zitam and Company",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 8 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Srinagar (Shamaswari, Khanyar); chemicals (Star Micronic Devices, Helix Biosciences, Solution One) and labware.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=21",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 8, PDF p. 21",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Zitam and Company",
+      "M/S Zitam and Co"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=21"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Khan Lab Care",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 9 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Srinagar (Nowshera); chemicals (Central Drug House) and laboratory supplies.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=21",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 9, PDF p. 21",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Khan Lab Care"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=21"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Agri and Bio Solutions",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 10 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Srinagar (Jawahar Nagar); approved authorized supplier under Annexure II.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=22",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 10, PDF p. 22",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Agri And Bio Solutions"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=22"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Al-Salah Globals Private Limited",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 11 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Chadoora, Budgam; approved authorized supplier under Annexure II.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=22",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 11, PDF p. 22",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Al-Salah Globals Pvt Ltd"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=22"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "budgam"
+      ]
+    }
+  },
+  {
+    "name": "B.M. Scientific Company",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 12 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Srinagar (Karan Nagar); chemicals (Loba Chemie, MolyChem, HiMedia, Thermo Fisher) and labware.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=22",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 12, PDF p. 22",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S B.M. Scientific Company",
+      "M/S BM Scientific"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=22"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Chemi Health Diagnostics",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 13 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Srinagar (Allochi Bagh); chemicals (Merck Life Sciences, S D Fine Chem, Sigma-Aldrich USA) and diagnostics.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=22",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 13, PDF p. 22",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Chemi Health Diagnostics"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=22"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Edel Diagnostics",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 14 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Srinagar (Moominabad, Batamaloo); chemicals (Accurex Biomedicals) and diagnostics.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=22",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 14, PDF p. 22",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Edel Diagnostics"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=22"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Greater Pharma",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 15 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Srinagar (Nowgam Bypass); approved authorized supplier under Annexure II.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=22",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 15, PDF p. 22",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Greater Pharma"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=22"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Happy Valley Traders",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 16 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Srinagar (Arampora, Bota Kadal); chemicals (SRL) and laboratory supplies.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=22",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 16, PDF p. 22",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Happy Valley Traders"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=22"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Himalya Trading Agencies",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 17 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Srinagar (Batamaloo); chemicals (Loba Chemie) and laboratory supplies.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=22",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 17, PDF p. 22",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Himalya Trading Agencies"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=22"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Innovative Solutions",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 18 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Pampore, Pulwama; chemicals (Sita Ram & Sons) and laboratory supplies.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=22",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 18, PDF p. 22",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Innovative Solutions"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=22"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "pulwama"
+      ]
+    }
+  },
+  {
+    "name": "Cambridge Scientific",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 19 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Srinagar (Maisuma); chemicals (Thomas Baker, CDH, Geno-Biosciences) and laboratory supplies.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=22",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 19, PDF p. 22",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Cambridge Scientific"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=22"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Optimus",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 20 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Srinagar (Munwarabad); chemicals (Labix) and analytical solutions (BioTechno Labs).",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=23",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 20, PDF p. 23",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Optimus"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=23"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Resolute Solutions",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 21 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Srinagar (Naik Bagh, Nowgam); chemicals (ReadyMed) and laboratory supplies.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=23",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 21, PDF p. 23",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Resolute Solutions"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=23"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Scientific and Medical Solutions",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 22 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Srinagar (Mehjoor Nagar); chemicals (Everon Life Sciences, Geno-Biosciences) and laboratory supplies.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=23",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 22, PDF p. 23",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Scientific and Medical Solutions",
+      "M/S ScientificandMedical Solutions"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=23"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Unique Scientific",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 23 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Srinagar (Habba Kadal); chemicals (Progma Biotech) and laboratory supplies.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=23",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 23, PDF p. 23",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Unique Scientific"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=23"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Kashmir Scientific Traders",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 24 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Srinagar (Lal Mandi, Jawahar Nagar); approved authorized supplier under Annexure II.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=23",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 24, PDF p. 23",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Kashmir Scientific Traders"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=23"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Roshan Enterprises",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 25 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Srinagar (Bagh-i-Mehtab); chemicals (Avarice, Loba Chemie, Scientific & Allied) and laboratory supplies.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=23",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 25, PDF p. 23",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Roshan Enterprises"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=23"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Secure Diagnostics Private Limited",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 26 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Bhopal MP with Srinagar local office (Soura, Srinagar); diagnostic/lab supplier under Annexure II.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=23",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 26, PDF p. 23",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Secure Diagnostics Private Limited"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=23"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Sultan Enterprises",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 27 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Chandgam, Pulwama; chemicals (Avarice) and laboratory supplies.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=23",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 27, PDF p. 23",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Sultan Enterprises"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=23"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "pulwama"
+      ]
+    }
+  },
+  {
+    "name": "Tekno Care Engineers",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 28 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Srinagar (Jawahar Nagar); approved authorized supplier under Annexure II.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=23",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 28, PDF p. 23",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Tekno Care Engineers"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=23"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Trade Wings",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 29 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Srinagar (Maharaja Bazar); chemicals (Avarice, Oxford Lab, BR Biochem) and laboratory supplies.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=23",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 29, PDF p. 23",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Trade Wings"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=23"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Sha Infra",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 30 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Srinagar (Gojwara Chowk); approved authorized supplier under Annexure II.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=24",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 30, PDF p. 24",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Sha Infra"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=24"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "srinagar"
+      ]
+    }
+  },
+  {
+    "name": "Weth Scientific Solutions",
+    "type": "company",
+    "relationship": "Approved rate contract supplier (2026–2028)",
+    "description": "Approved authorized supplier (S.No. 31 in Annexure II) under SKUAST-K's Final Rate Contract for Chemicals & Glassware (valid 1 January 2026 to 31 March 2028, EoI No. 01 of 2025 dated 29-08-2025); Bijbehara, Anantnag; approved authorized supplier under Annexure II.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=24",
+    "locator": "Annexure II (Approved Authorized Suppliers), S.No. 31, PDF p. 24",
+    "date": "2026-01-01 to 2028-03-31",
+    "status": "Documented",
+    "country": "IN",
+    "aliases": [
+      "M/S Weth Scientific Solutions"
+    ],
+    "category": "procurement_tender",
+    "people": [
+      {
+        "name": "Dr. S. H. Baba",
+        "role": "Professor IBPR / Member Secretary, CPC Chemicals & Glassware",
+        "affiliation": "SKUAST-K"
+      }
+    ],
+    "instruments": [
+      {
+        "kind": "tender",
+        "title": "Final Rate Contract (Chemicals & Glassware) 2026–2028",
+        "reference": "EoI No. 01 of 2025 (29/08/2025)",
+        "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final%20Rate%20Contract%202026%20-%202028.pdf#page=24"
+      }
+    ],
+    "lifecycle": {
+      "start_date": "2026-01-01",
+      "end_date": "2028-03-31",
+      "status": "active"
+    },
+    "ecosystem_hooks": {
+      "domains": [],
+      "works": [],
+      "districts": [
+        "anantnag"
+      ]
+    }
+  }
+]

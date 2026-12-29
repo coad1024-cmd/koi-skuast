@@ -1,0 +1,533 @@
+[
+  {
+    "name": "Department of Agriculture, Kashmir",
+    "type": "government",
+    "relationship": "programme collaborator",
+    "description": "Named in the Office of the Principal Scientific Adviser report as a programme collaborator for the SKUAST-Kashmir RuTAG centre’s walnut and horticulture work.",
+    "url": "https://psa.gov.in/CMS/web/sites/default/files/publication/RuTAG%20Annual%20Progress%20Report_2024-25.pdf#page=19",
+    "locator": "Section 2.7 SKUAST-Kashmir, Ecosystem Linkages",
+    "date": "2024–25"
+  },
+  {
+    "name": "Department of Horticulture, Jammu and Kashmir",
+    "type": "government",
+    "relationship": "programme collaborator",
+    "description": "Named in the Office of the Principal Scientific Adviser report as a programme collaborator for the SKUAST-Kashmir RuTAG centre’s walnut and horticulture work.",
+    "url": "https://psa.gov.in/CMS/web/sites/default/files/publication/RuTAG%20Annual%20Progress%20Report_2024-25.pdf#page=19",
+    "locator": "Section 2.7 SKUAST-Kashmir, Ecosystem Linkages",
+    "date": "2024–25"
+  },
+  {
+    "name": "Jammu and Kashmir Rural Livelihoods Mission",
+    "type": "government",
+    "relationship": "programme collaborator",
+    "description": "Named in the Office of the Principal Scientific Adviser report as a programme collaborator for the SKUAST-Kashmir RuTAG centre’s walnut and horticulture work.",
+    "url": "https://psa.gov.in/CMS/web/sites/default/files/publication/RuTAG%20Annual%20Progress%20Report_2024-25.pdf#page=19",
+    "locator": "Section 2.7 SKUAST-Kashmir, Ecosystem Linkages",
+    "date": "2024–25"
+  },
+  {
+    "name": "National Institute of Food Technology Entrepreneurship and Management, Kundli (NIFTEM-K)",
+    "type": "research institute",
+    "relationship": "technical partner",
+    "description": "Named in the Office of the Principal Scientific Adviser report as a technical partner for the SKUAST-Kashmir RuTAG centre’s walnut and horticulture work.",
+    "url": "https://psa.gov.in/CMS/web/sites/default/files/publication/RuTAG%20Annual%20Progress%20Report_2024-25.pdf#page=19",
+    "locator": "Section 2.7 SKUAST-Kashmir, Ecosystem Linkages",
+    "date": "2024–25"
+  },
+  {
+    "name": "Food Safety and Standards Authority of India (FSSAI)",
+    "type": "government",
+    "relationship": "technical partner",
+    "description": "Named in the Office of the Principal Scientific Adviser report as a technical partner for the SKUAST-Kashmir RuTAG centre’s walnut and horticulture work.",
+    "url": "https://psa.gov.in/CMS/web/sites/default/files/publication/RuTAG%20Annual%20Progress%20Report_2024-25.pdf#page=19",
+    "locator": "Section 2.7 SKUAST-Kashmir, Ecosystem Linkages",
+    "date": "2024–25"
+  },
+  {
+    "name": "Multi-Tech Engineering, Srinagar",
+    "type": "company",
+    "relationship": "industry collaborator",
+    "description": "Named in the Office of the Principal Scientific Adviser report as a industry collaborator for the SKUAST-Kashmir RuTAG centre’s walnut and horticulture work.",
+    "url": "https://psa.gov.in/CMS/web/sites/default/files/publication/RuTAG%20Annual%20Progress%20Report_2024-25.pdf#page=19",
+    "locator": "Section 2.7 SKUAST-Kashmir, Ecosystem Linkages",
+    "date": "2024–25"
+  },
+  {
+    "name": "Aarafh Foods and Spices",
+    "type": "company",
+    "relationship": "industry collaborator",
+    "description": "Named in the Office of the Principal Scientific Adviser report as a industry collaborator for the SKUAST-Kashmir RuTAG centre’s walnut and horticulture work.",
+    "url": "https://psa.gov.in/CMS/web/sites/default/files/publication/RuTAG%20Annual%20Progress%20Report_2024-25.pdf#page=19",
+    "locator": "Section 2.7 SKUAST-Kashmir, Ecosystem Linkages",
+    "date": "2024–25"
+  },
+  {
+    "name": "National Agricultural Cooperative Marketing Federation of India (NAFED)",
+    "type": "association",
+    "relationship": "industry collaborator",
+    "description": "Named in the Office of the Principal Scientific Adviser report as a industry collaborator for the SKUAST-Kashmir RuTAG centre’s walnut and horticulture work.",
+    "url": "https://psa.gov.in/CMS/web/sites/default/files/publication/RuTAG%20Annual%20Progress%20Report_2024-25.pdf#page=19",
+    "locator": "Section 2.7 SKUAST-Kashmir, Ecosystem Linkages",
+    "date": "2024–25"
+  },
+  {
+    "name": "Office of the Principal Scientific Adviser to the Government of India",
+    "type": "government",
+    "relationship": "programme sponsor",
+    "description": "PSA Office’s RuTAG 2.0 includes the SKUAST-Kashmir centre. The Principal Scientific Adviser chaired the first programme review held at the university.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2081493&lang=2&reg=48",
+    "locator": "RuTAG 2.0 review, lead paragraphs and programme description",
+    "date": "2024-12-05"
+  },
+  {
+    "name": "Indian Institute of Technology Bombay",
+    "type": "university",
+    "relationship": "shared programme and event",
+    "description": "A separate RuTAG 2.0 centre presented its work at the first annual review held at SKUAST-Kashmir, alongside the university’s RuTAG centre.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2081493&lang=2&reg=48",
+    "locator": "Presentations from the seven RuTAG 2.0 centres",
+    "date": "2024-12-05"
+  },
+  {
+    "name": "Indian Institute of Technology Roorkee",
+    "type": "university",
+    "relationship": "shared programme and event",
+    "description": "A separate RuTAG 2.0 centre presented its work at the first annual review held at SKUAST-Kashmir, alongside the university’s RuTAG centre.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2081493&lang=2&reg=48",
+    "locator": "Presentations from the seven RuTAG 2.0 centres",
+    "date": "2024-12-05"
+  },
+  {
+    "name": "Indian Institute of Technology Guwahati",
+    "type": "university",
+    "relationship": "shared programme and event",
+    "description": "A separate RuTAG 2.0 centre presented its work at the first annual review held at SKUAST-Kashmir, alongside the university’s RuTAG centre.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2081493&lang=2&reg=48",
+    "locator": "Presentations from the seven RuTAG 2.0 centres",
+    "date": "2024-12-05"
+  },
+  {
+    "name": "Indian Institute of Technology Madras",
+    "type": "university",
+    "relationship": "shared programme and event",
+    "description": "A separate RuTAG 2.0 centre presented its work at the first annual review held at SKUAST-Kashmir, alongside the university’s RuTAG centre.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2081493&lang=2&reg=48",
+    "locator": "Presentations from the seven RuTAG 2.0 centres",
+    "date": "2024-12-05"
+  },
+  {
+    "name": "Indian Institute of Technology Delhi",
+    "type": "university",
+    "relationship": "shared programme and event",
+    "description": "A separate RuTAG 2.0 centre presented its work at the first annual review held at SKUAST-Kashmir, alongside the university’s RuTAG centre.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2081493&lang=2&reg=48",
+    "locator": "Presentations from the seven RuTAG 2.0 centres",
+    "date": "2024-12-05"
+  },
+  {
+    "name": "ICAR–National Academy of Agricultural Research Management (NAARM)",
+    "type": "research institute",
+    "relationship": "shared programme and event",
+    "description": "A separate RuTAG 2.0 centre presented its work at the first annual review held at SKUAST-Kashmir, alongside the university’s RuTAG centre.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2081493&lang=2&reg=48",
+    "locator": "Presentations from the seven RuTAG 2.0 centres",
+    "date": "2024-12-05"
+  },
+  {
+    "name": "HIL (India) Limited",
+    "type": "company",
+    "relationship": "signed memorandum",
+    "description": "Signed a memorandum with SKUAST-K to jointly implement the GEF/UNIDO FARM Project in Kashmir. The organizations also jointly coordinated the January 2026 farmer training.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2215412&lang=2&reg=48",
+    "locator": "Training report and closing paragraph on the signed memorandum",
+    "date": "2026-01-12"
+  },
+  {
+    "name": "Department of Chemicals and Petrochemicals, Government of India",
+    "type": "government",
+    "relationship": "government training event",
+    "description": "Issued the release about the farmer training at SKUAST-K, which the department secretary addressed as chief guest. HIL and SKUAST-K jointly coordinated the training.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2215412&lang=2&reg=48",
+    "locator": "Training report and closing paragraph on the signed memorandum",
+    "date": "2026-01-12"
+  },
+  {
+    "name": "United Nations Industrial Development Organization (UNIDO)",
+    "type": "international organization",
+    "relationship": "shared programme and event",
+    "description": "Named in the GEF/UNIDO FARM Project; the local implementation agreement cited in the release was signed by SKUAST-K and HIL (India). UNIDO officials were present at the training.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2215412&lang=2&reg=48",
+    "locator": "Training report and closing paragraph on the signed memorandum",
+    "date": "2026-01-12"
+  },
+  {
+    "name": "Global Environment Facility (GEF)",
+    "type": "international organization",
+    "relationship": "shared programme",
+    "description": "Named in the GEF/UNIDO FARM Project. The release records the local implementation agreement between SKUAST-K and HIL (India).",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2215412&lang=2&reg=48",
+    "locator": "Training report and closing paragraph on the signed memorandum",
+    "date": "2026-01-12"
+  },
+  {
+    "name": "Ministry of Agriculture and Farmers Welfare, Government of India",
+    "type": "government",
+    "relationship": "shared event",
+    "description": "The ministry sent officials to the joint farmer training at SKUAST-K. Its additional secretary was the guest of honour.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2215412&lang=2&reg=48",
+    "locator": "Training report and closing paragraph on the signed memorandum",
+    "date": "2026-01-12"
+  },
+  {
+    "name": "Department of Agriculture, Kashmir",
+    "type": "government",
+    "relationship": "shared event",
+    "description": "The release names the Kashmir Department of Agriculture among organizations represented at the joint farmer training at SKUAST-K.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2215412&lang=2&reg=48",
+    "locator": "Training report and closing paragraph on the signed memorandum",
+    "date": "2026-01-12"
+  },
+  {
+    "name": "India Meteorological Department (IMD)",
+    "type": "government",
+    "relationship": "signed collaboration",
+    "description": "PIB states that IMD’s Meteorological Centre Srinagar signed collaborations with SKUAST-Kashmir, SKUAST-Jammu and IUST for applied meteorology and agrometeorology.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2269308&lang=1&reg=3",
+    "locator": "Paragraph on the Meteorological Centre at Srinagar and its signed collaborations",
+    "date": "2026-06-05"
+  },
+  {
+    "name": "Meteorological Centre Srinagar (IMD)",
+    "type": "government",
+    "relationship": "signed collaboration",
+    "description": "The specifically named IMD centre announced as having signed a collaboration with SKUAST-Kashmir. Retain as a subunit of IMD.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2269308&lang=1&reg=3",
+    "locator": "Paragraph on the Meteorological Centre at Srinagar and its signed collaborations",
+    "date": "2026-06-05"
+  },
+  {
+    "name": "Agriculture Production Department, Government of Jammu and Kashmir",
+    "type": "government",
+    "relationship": "programme coordination",
+    "description": "The tender identifies SKUAST-K and JKCIP as joint clients for an equine feasibility study, with the project coordinated by a management unit under J&K Agriculture Production Department.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=E-NIT-03of2025.pdf#page=37",
+    "locator": "Project governance and services to be provided by client",
+    "date": "2025"
+  },
+  {
+    "name": "International Fund for Agricultural Development (IFAD)",
+    "type": "international organization",
+    "relationship": "programme support",
+    "description": "The equine feasibility study procurement states IFAD supports the JKCIP project coordinated by J&K APD; SKUAST-K and JKCIP appear as joint clients.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=E-NIT-03of2025.pdf#page=37",
+    "locator": "Project governance and services to be provided by client",
+    "date": "2025"
+  },
+  {
+    "name": "Mission Directorate, Jammu and Kashmir Competitiveness Improvement of Agriculture and Allied Sectors Project (JKCIP)",
+    "type": "government",
+    "relationship": "joint procurement",
+    "description": "The equine feasibility tender names SKUAST-K and JKCIP as joint clients and says both will contribute technical support to the consultant.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=E-NIT-03of2025.pdf#page=37",
+    "locator": "Section 10, services and facilities to be provided by client",
+    "date": "2025"
+  },
+  {
+    "name": "Department of Fisheries, Government of Jammu and Kashmir",
+    "type": "government",
+    "relationship": "programme oversight",
+    "description": "The department constituted a committee to review progress at SKUAST-Kashmir and SKUAST-Jammu on HADP fish-seed and trout-production components.",
+    "url": "https://fisheries.jk.gov.in/Orders/Orders%202025/224.pdf#page=1",
+    "locator": "Government order subject and committee mandate",
+    "date": "2025"
+  },
+  {
+    "name": "Sher-e-Kashmir University of Agricultural Sciences and Technology of Jammu (SKUAST-Jammu)",
+    "type": "university",
+    "relationship": "shared programme",
+    "description": "A J&K Fisheries Department order names both SKUAST-Kashmir and SKUAST-Jammu as institutional sites with components under the same HADP fish-seed and trout-production project.",
+    "url": "https://fisheries.jk.gov.in/Orders/Orders%202025/224.pdf#page=1",
+    "locator": "Government order subject and committee mandate",
+    "date": "2025"
+  },
+  {
+    "name": "National Institute of Agricultural Extension Management (MANAGE)",
+    "type": "research institute",
+    "relationship": "training collaboration",
+    "description": "MANAGE reports that the first phase of capacity building for Jammu and Kashmir farmer producer organizations was launched at the university in Srinagar. This was part of its HADP and JKCIP consultancy assignment.",
+    "url": "https://www.manage.gov.in/publications/bulletin/Nov2024.pdf#page=6",
+    "locator": "MANAGE Bulletin, FPO capacity-building item",
+    "date": "2024-11-04"
+  },
+  {
+    "name": "National Institute of Agricultural Extension Management (MANAGE)",
+    "type": "research institute",
+    "relationship": "training event",
+    "description": "The Fisheries Entrepreneurship Development Programme brochure names the Faculty of Fisheries at SKUAST-K Rangil as the venue and MANAGE’s fisheries entrepreneurship hub.",
+    "url": "https://www.manage.gov.in/misc/3.KASHMIR%20UDHYAMI.pdf#page=1",
+    "locator": "Brochure, organizer branding, venue and date",
+    "date": "2026-10-28"
+  },
+  {
+    "name": "Jammu and Kashmir Khadi and Village Industries Board (J&K KVIB)",
+    "type": "government",
+    "relationship": "shared programme",
+    "description": "Ministry of MSME cluster register lists SKUAST-K as technical agency and J&K KVIB as implementing agency for the Srinagar Honey Cluster.",
+    "url": "https://sfurti.msme.gov.in/Map/StatewiseMapDetails.aspx?state_id=1",
+    "locator": "DPR Details, row 3 Srinagar Honey Cluster",
+    "date": null
+  },
+  {
+    "name": "Ministry of Micro, Small and Medium Enterprises, Government of India",
+    "type": "government",
+    "relationship": "programme sponsorship",
+    "description": "The ministry’s SFURTI cluster register lists SKUAST-K as technical agency on the Srinagar Honey Cluster.",
+    "url": "https://sfurti.msme.gov.in/Map/StatewiseMapDetails.aspx?state_id=1",
+    "locator": "DPR Details, row 3 Srinagar Honey Cluster",
+    "date": null
+  },
+  {
+    "name": "IndiaAI Mission",
+    "type": "government",
+    "relationship": "hosted engagement",
+    "description": "The mission organized an AIKosh University Engagement Programme at SKUAST-Kashmir on 30 November 2026.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344288&lang=1&reg=44",
+    "locator": "Opening paragraph",
+    "date": "2026-11-30"
+  },
+  {
+    "name": "Integrated Mountain Initiative (IMI)",
+    "type": "nonprofit",
+    "relationship": "joint summit",
+    "description": "PIB names SKUAST-K and Integrated Mountain Initiative as joint organizers of the 13th All India Sustainable Mountain Development Summit.",
+    "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2322833&lang=1&reg=3",
+    "locator": "Summit description and organizers",
+    "date": "2026-10-12"
+  },
+  {
+    "name": "Council of Scientific and Industrial Research (CSIR)",
+    "type": "research institute",
+    "relationship": "joint outreach",
+    "description": "PIB reports an interactive meeting for agricultural startups and farmers jointly organized by CSIR and the university in Srinagar.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1769567&lang=2&reg=48",
+    "locator": "Paragraph on joint interactive meeting",
+    "date": "2021"
+  },
+  {
+    "name": "ICAR–National Research Centre for Orchids (NRCO)",
+    "type": "research institute",
+    "relationship": "joint training",
+    "description": "PIB names the institute and SKUAST-K as joint organizers of a three-day staff and grower workshop on introducing exotic orchids to Kashmir.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2041234&lang=2&reg=48",
+    "locator": "Opening paragraph on collaborators and dates",
+    "date": "2024-08-01"
+  },
+  {
+    "name": "ICAR–Central Institute of Temperate Horticulture (CITH)",
+    "type": "research institute",
+    "relationship": "joint training",
+    "description": "PIB names the institute and SKUAST-K as joint organizers of a three-day staff and grower workshop on introducing exotic orchids to Kashmir.",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2041234&lang=2&reg=48",
+    "locator": "Opening paragraph on collaborators and dates",
+    "date": "2024-08-01"
+  },
+  {
+    "name": "ICAR–Agricultural Technology Application Research Institute, Zone I, Ludhiana (ATARI)",
+    "type": "research institute",
+    "relationship": "extension engagement",
+    "description": "The 54th REAC agenda records the institute director at SKUAST-K’s KVK Anantnag clinical camp. The Directorate of Extension separately identifies Zone I Ludhiana as its ATARI correspondence counterpart.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final+Agendas+of++54th+REAC+Rabi+2023.pdf#page=8",
+    "locator": "Equine clinical camps, KVK Anantnag action report",
+    "date": "2023-08-02"
+  },
+  {
+    "name": "Department of Animal Husbandry, Ganderbal",
+    "type": "government",
+    "relationship": "joint veterinary extension",
+    "description": "SKUAST-K’s extension meeting record documents yearly equine health camps run by KVK Ganderbal with the university’s veterinary faculty and the district Animal Husbandry department.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final+Agendas+of++54th+REAC+Rabi+2023.pdf#page=8",
+    "locator": "Equine clinical camps, KVK Ganderbal action report",
+    "date": "2023-07-31"
+  },
+  {
+    "name": "Department of Animal Husbandry, Kashmir",
+    "type": "government",
+    "relationship": "extension event",
+    "description": "University records show veterinary assistant surgeons from the Kashmir animal and sheep husbandry departments attended KVK Budgam’s clinical camp.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final+Agendas+of++54th+REAC+Rabi+2023.pdf#page=8",
+    "locator": "Equine clinical camps, KVK Budgam action report",
+    "date": "2023-07-11"
+  },
+  {
+    "name": "Department of Sheep Husbandry, Kashmir",
+    "type": "government",
+    "relationship": "extension event",
+    "description": "University records show veterinary assistant surgeons from the Kashmir animal and sheep husbandry departments attended KVK Budgam’s clinical camp.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Final+Agendas+of++54th+REAC+Rabi+2023.pdf#page=8",
+    "locator": "Equine clinical camps, KVK Budgam action report",
+    "date": "2023-07-11"
+  },
+  {
+    "name": "Khag Kissan Farmers Co-operative Ltd",
+    "type": "association",
+    "relationship": "extension engagement",
+    "description": "The SKUAST-K press release identifies the cooperative in connection with NABARD at KVK Budgam’s scientific advisory committee meeting.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Press+Release+SAC+Meeting+KVK+Budgam+2606204.pdf#page=1",
+    "locator": "Paragraph naming Khag Kissan Farmers Co-operative Ltd",
+    "date": "2024-06-26"
+  },
+  {
+    "name": "National Bank for Agriculture and Rural Development (NABARD)",
+    "type": "government",
+    "relationship": "funding",
+    "description": "The university’s recruitment notice explicitly describes its Rural Business Incubation Centre at Shalimar as NABARD-sponsored.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=ADVERTISEMENT+NOTIC%D0%95+RBIC+for+website.pdf#page=1",
+    "locator": "Recruitment notice opening paragraph",
+    "date": "2025"
+  },
+  {
+    "name": "SKUAST Kashmir RBIC Foundation",
+    "type": "nonprofit",
+    "relationship": "university incubation entity",
+    "description": "The foundation’s own request for expressions of interest identifies SKUAST-K and NABARD and describes entrepreneurship, startup and capacity-building functions.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=RBIC_EoI_ReIssue_041126+051120261014.pdf#page=2",
+    "locator": "Heading and Introduction",
+    "date": "2026-11-05"
+  },
+  {
+    "name": "Indian Council of Agricultural Research (ICAR)",
+    "type": "government",
+    "relationship": "funding",
+    "description": "University’s Animal Biotechnology division identifies the ICAR-funded National Agricultural Innovation Project as supporting its centre at Shuhama.",
+    "url": "https://www.skuastkashmir.ac.in/DisplayFacultyDivision.aspx?Did=51",
+    "locator": "Division history, initiation in 2009",
+    "date": "2009"
+  },
+  {
+    "name": "World Bank",
+    "type": "international organization",
+    "relationship": "funding",
+    "description": "University’s academic profile describes its National Agricultural Higher Education Project as funded by ICAR and the World Bank.",
+    "url": "https://skuastkashmir.ac.in/DisplayDivisions.aspx?id=301",
+    "locator": "University achievements, National Agricultural Higher Education Project",
+    "date": null
+  },
+  {
+    "name": "Department of Biotechnology, Government of India (DBT)",
+    "type": "government",
+    "relationship": "funding",
+    "description": "SKUAST-K’s Biotech KISAN page identifies DBT as the sponsor of the university hub.",
+    "url": "https://skuastkashmir.ac.in/DisplayInformation.aspx?id=222",
+    "locator": "Biotech KISAN hub programme description",
+    "date": null
+  },
+  {
+    "name": "National Dairy Development Board (NDDB)",
+    "type": "government",
+    "relationship": "reported funding",
+    "description": "SKUAST-K’s ranking submission lists the organization as source of funds for Entrepreneurship Development.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=374_NIRF2020.pdf#page=267",
+    "locator": "Research and innovation funding table",
+    "date": "2024–25"
+  },
+  {
+    "name": "Indian Farmers Fertiliser Cooperative Limited (IFFCO)",
+    "type": "association",
+    "relationship": "reported funding",
+    "description": "SKUAST-K’s ranking submission lists the organization as source of funds for Entrepreneurship Development.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=374_NIRF2020.pdf#page=267",
+    "locator": "Research and innovation funding table",
+    "date": "2024–25"
+  },
+  {
+    "name": "Department of Science and Technology, Government of India (DST)",
+    "type": "government",
+    "relationship": "reported funding",
+    "description": "SKUAST-K’s ranking submission lists the organization as source of funds for Inclusive Technology Business Incubator.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=374_NIRF2020.pdf#page=267",
+    "locator": "Research and innovation funding table",
+    "date": "2023–24"
+  },
+  {
+    "name": "Biotechnology Industry Research Assistance Council (BIRAC)",
+    "type": "government",
+    "relationship": "reported funding",
+    "description": "SKUAST-K’s ranking submission lists the organization as source of funds for E-YUVA Centre (listed as BIRAC DBT).",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=374_NIRF2020.pdf#page=267",
+    "locator": "Research and innovation funding table",
+    "date": "2024–25"
+  },
+  {
+    "name": "Central Silk Board",
+    "type": "government",
+    "relationship": "reported funding",
+    "description": "SKUAST-K’s ranking submission lists the organization as source of funds for SAMARTH.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=374_NIRF2020.pdf#page=267",
+    "locator": "Research and innovation funding table",
+    "date": "2024–25"
+  },
+  {
+    "name": "Ministry of Electronics and Information Technology (MeitY)",
+    "type": "government",
+    "relationship": "reported funding",
+    "description": "SKUAST-K’s ranking submission lists the organization as source of funds for Agri Excellence.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=374_NIRF2020.pdf#page=267",
+    "locator": "Research and innovation funding table",
+    "date": "2024–25"
+  },
+  {
+    "name": "Jammu and Kashmir Entrepreneurship Development Institute (JKEDI)",
+    "type": "government",
+    "relationship": "reported funding",
+    "description": "SKUAST-K’s ranking submission lists the organization as source of funds for Seed Capital Grant.",
+    "url": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=374_NIRF2020.pdf#page=267",
+    "locator": "Research and innovation funding table",
+    "date": "2024–25"
+  },
+  {
+    "name": "Centre for Development of Advanced Computing, Kolkata (C-DAC Kolkata)",
+    "type": "research institute",
+    "relationship": "joint workshop",
+    "description": "MeitY annual report names the organization in the joint robotic apple harvester workshop convened at SKUAST-Kashmir.",
+    "url": "https://master-meity.digifootprint.gov.in/static/uploads/2024/02/AR_2022-23_English_24-04-23-1.pdf#page=125",
+    "locator": "Users’ awareness workshop, Vision Guided AI Enabled Robotic Apple Harvester",
+    "date": "2022-10-19"
+  },
+  {
+    "name": "Indian Institute of Technology Kharagpur",
+    "type": "university",
+    "relationship": "joint workshop",
+    "description": "MeitY annual report names the organization in the joint robotic apple harvester workshop convened at SKUAST-Kashmir.",
+    "url": "https://master-meity.digifootprint.gov.in/static/uploads/2024/02/AR_2022-23_English_24-04-23-1.pdf#page=125",
+    "locator": "Users’ awareness workshop, Vision Guided AI Enabled Robotic Apple Harvester",
+    "date": "2022-10-19"
+  },
+  {
+    "name": "ICAR–Central Institute of Post-Harvest Engineering and Technology (CIPHET)",
+    "type": "research institute",
+    "relationship": "joint workshop",
+    "description": "MeitY annual report names the organization in the joint robotic apple harvester workshop convened at SKUAST-Kashmir.",
+    "url": "https://master-meity.digifootprint.gov.in/static/uploads/2024/02/AR_2022-23_English_24-04-23-1.pdf#page=125",
+    "locator": "Users’ awareness workshop, Vision Guided AI Enabled Robotic Apple Harvester",
+    "date": "2022-10-19"
+  },
+  {
+    "name": "ICAR–Central Potato Research Institute, Shimla (CPRI)",
+    "type": "research institute",
+    "relationship": "joint extension programme",
+    "description": "SKUAST-K’s official outreach channel names ICAR-CPRI as collaborator on a participatory potato seed production programme in Gurez.",
+    "url": "https://www.youtube.com/watch?v=Ypwr8QzyGVg",
+    "locator": "University video description, named collaborators",
+    "date": "2025-05-27"
+  },
+  {
+    "name": "Shalimar Beej",
+    "type": "company",
+    "relationship": "university enterprise",
+    "description": "The SKUAST-K outreach channel identifies Shalimar Beej as a university-owned seed production company and describes its potato seed effort in Gurez.",
+    "url": "https://www.youtube.com/watch?v=Ypwr8QzyGVg",
+    "locator": "University video description, seed company paragraph",
+    "date": "2025-05-27"
+  }
+]

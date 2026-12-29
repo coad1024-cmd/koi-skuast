@@ -1,0 +1,813 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Institutional connections · SKUAST-Kashmir</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/style.css">
+<style>
+.directory { width:min(100% - 2rem, 72rem); margin:2.25rem auto 4rem; }
+.directory h1 {font:400 clamp(2.3rem,6vw,4.1rem)/1.05 var(--serif); margin:0 0 .75rem;}
+.directory .intro {max-width:68ch; color:var(--mute); margin:0;}
+.directory form {margin:1.5rem 0 .6rem;}
+.primary-filters {display:grid; grid-template-columns:2fr repeat(4, minmax(0, 1fr)); gap:.85rem; align-items:end;}
+.directory form input {margin-top:4px; margin-bottom:0;}
+.directory form label {margin:0; font-size:12.5px; color:var(--mute);}
+.directory select {height:36px; margin-top:4px;}
+.directory :focus-visible {outline:2px solid var(--accent); outline-offset:3px;}
+
+.advanced-filters {margin-top:.85rem; background:var(--surface); border:1px solid var(--rule); border-radius:9px; padding:.2rem .9rem;}
+.advanced-filters > summary {cursor:pointer; padding:.55rem 0; font-size:.88rem; font-weight:500; color:var(--mute);}
+.advanced-filters > summary:hover {color:var(--ink);}
+.advanced-grid {display:grid; grid-template-columns:repeat(auto-fit, minmax(180px, 1fr)); gap:.85rem; padding:.5rem 0 .85rem; border-top:1px solid var(--rule);}
+.filter-actions {display:flex; flex-wrap:wrap; gap:.55rem; align-items:center; padding-bottom:.85rem;}
+
+.result-count {margin:1rem 0; color:var(--mute); font-size:.9rem;}
+
+.group-bucket {background:var(--surface); border:1px solid var(--rule); border-radius:11px; margin:.8rem 0; overflow:hidden;}
+.group-bucket > summary {cursor:pointer; padding:.8rem 1rem; display:flex; flex-wrap:wrap; gap:.55rem 1rem; align-items:center; justify-content:space-between; font-weight:600; list-style-position:inside;}
+.group-bucket > summary:hover {background:var(--plane);}
+.bucket-title {display:inline-flex; align-items:baseline; gap:.55rem; flex-wrap:wrap;}
+.bucket-meta {display:inline-flex; flex-wrap:wrap; gap:.35rem; align-items:center; font-size:.78rem; font-weight:400; color:var(--mute);}
+.tier-pill {display:inline-block; font-size:.74rem; padding:.1rem .45rem; border-radius:999px; border:1px solid var(--rule); color:var(--mute); background:var(--plane);}
+.tier-pill.Documented {color:var(--accent); border-color:var(--accent);}
+.tier-pill.Lead {color:var(--warn); border-color:var(--warn);}
+.bucket-body {padding:.25rem .9rem .9rem; border-top:1px solid var(--rule);}
+.bucket-more {margin-top:.65rem;}
+
+.entity {background:var(--surface); border:1px solid var(--rule); border-radius:9px; margin:.6rem 0;}
+.bucket-body .entity {background:var(--plane);}
+.entity > summary {cursor:pointer; padding:.65rem .9rem; font-weight:600;}
+.entity > summary:hover {background:var(--plane); border-radius:9px;}
+.bucket-body .entity > summary:hover {background:var(--surface);}
+.entity-type {font-size:.8rem; font-weight:400; color:var(--mute); margin-left:.5rem;}
+.entity-body {padding:0 .9rem .75rem; border-top:1px solid var(--rule);}
+.l2-chips {display:flex; flex-wrap:wrap; gap:.35rem; margin:.65rem 0 .25rem;}
+.l2-chip {font-size:.75rem; padding:.15rem .5rem; border-radius:999px; border:1px solid var(--rule); background:var(--plane); color:var(--mute);}
+.bucket-body .l2-chip {background:var(--surface);}
+.l2-chip strong {color:var(--ink); font-weight:500;}
+.entity ol {list-style:none; margin:0; padding:0;}
+.entity li {border-top:1px solid var(--rule); padding:.6rem 0 .7rem;}
+.entity ol li:first-child {border-top:none;}
+.entity p {margin:.3rem 0; max-width:85ch;}
+.entity .sources {color:var(--mute); font-size:.84rem;}
+.entity a, .directory a, .top a {color:var(--accent);}
+.evidence-status {display:inline-block; font-size:.76rem; border:1px solid currentColor;
+  border-radius:5px; padding:.05rem .3rem; margin-right:.35rem; color:var(--accent);}
+.evidence-status.Lead {color:var(--warn);}
+.evidence-status.Listed, .evidence-status.Indexed {color:var(--mute);}
+
+.raw-affiliations {margin-top:.45rem; border:1px solid var(--rule); border-radius:7px; background:var(--plane); font-size:.82rem;}
+.bucket-body .raw-affiliations {background:var(--surface);}
+.raw-affiliations > summary {cursor:pointer; padding:.35rem .65rem; color:var(--mute); font-weight:500;}
+.raw-affiliations > summary:hover {color:var(--ink);}
+.raw-affiliations-body {padding:.4rem .65rem .55rem; border-top:1px solid var(--rule); color:var(--mute); display:grid; gap:.25rem;}
+.raw-affiliations-body b {color:var(--ink); font-weight:500;}
+
+.l2-links {list-style:none; margin:.4rem 0 0; padding:0;}
+.l2-links li {border-top:1px solid var(--rule); padding:.5rem 0; font-size:.88rem;}
+.l2-links li:first-child {border-top:none;}
+
+@media (max-width:980px) { .primary-filters {grid-template-columns:1fr 1fr;} }
+@media (max-width:640px) { .primary-filters {grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand">SKUAST-Kashmir ecosystem map</div>
+  <a href="/">Full map</a>
+</header>
+<main class="directory">
+  <h1>Institutional connections</h1>
+  <p class="intro">Look up organizations connected to SKUAST-Kashmir. Open a group or record to inspect Layer-1 organizations, Layer-2 units, people, formal instruments, lifecycle dates, and primary sources.</p>
+  <form id="filters" role="search" hidden>
+    <div class="primary-filters">
+      <label>Search name, alias, unit, person or evidence
+        <input id="query" type="text" placeholder="e.g. C-DAC, MoU, Doordarshan, CAIML">
+      </label>
+      <label>Organization type
+        <select id="type"><option value="">All types</option></select>
+      </label>
+      <label>Evidence status
+        <select id="status">
+          <option value="all">All evidence</option>
+          <option value="Documented">Documented activity</option>
+          <option value="Indexed">Indexed co-authorship</option>
+          <option value="Listed">Named in a listing</option>
+          <option value="Lead">Lead to verify</option>
+        </select>
+      </label>
+      <label>Layer view
+        <select id="layerMode">
+          <option value="all">All layers</option>
+          <option value="layer1">Layer 1: Organizations</option>
+          <option value="layer2">Layer 2: Units, People &amp; Instruments</option>
+        </select>
+      </label>
+      <label>Group by
+        <select id="groupBy">
+          <option value="type">Organization type (grouped)</option>
+          <option value="status">Evidence tier</option>
+          <option value="lifecycle">Lifecycle status</option>
+          <option value="subunit">SKUAST-K sub-unit</option>
+          <option value="domain">Ecosystem domain</option>
+          <option value="country">Country</option>
+          <option value="flat">Flat list (A–Z)</option>
+        </select>
+      </label>
+    </div>
+
+    <details id="advanced-filters" class="advanced-filters">
+      <summary>More filters &amp; view actions (category, lifecycle, sub-unit, domain, work, district, country)</summary>
+      <div class="advanced-grid">
+        <label>Category
+          <select id="category"><option value="">All categories</option></select>
+        </label>
+        <label>Lifecycle status
+          <select id="lifecycle">
+            <option value="">All lifecycles</option>
+            <option value="active">Active</option>
+            <option value="historical">Historical</option>
+            <option value="expired">Expired</option>
+            <option value="lead">Lead</option>
+            <option value="unknown">Unknown</option>
+          </select>
+        </label>
+        <label>SKUAST-K sub-unit
+          <select id="subunit"><option value="">All sub-units</option></select>
+        </label>
+        <label>Ecosystem domain
+          <select id="domain"><option value="">All domains</option></select>
+        </label>
+        <label>Ecosystem work
+          <select id="work"><option value="">All works</option></select>
+        </label>
+        <label>District
+          <select id="district"><option value="">All districts</option></select>
+        </label>
+        <label>Country
+          <select id="country"><option value="">All countries</option></select>
+        </label>
+      </div>
+      <div class="filter-actions">
+        <button id="reset-filters" class="ghost" type="button">Reset filters</button>
+        <button id="expand-all" class="ghost" type="button">Expand visible</button>
+        <button id="collapse-all" class="ghost" type="button">Collapse all</button>
+      </div>
+    </details>
+  </form>
+
+  <p id="count" class="result-count" role="status">Loading directory…</p>
+  <div id="results"></div>
+  <button id="more" class="ghost" type="button" hidden>Show more</button>
+  <p class="result-count">The directory records public evidence located so far. A historical record may describe a relationship that has ended.</p>
+</main>
+<script type="module">
+  const $ = id => document.getElementById(id);
+  const add = (parent, tag, text, className) => {
+    const element = document.createElement(tag);
+    if (text !== null && text !== undefined && text !== '') element.textContent = text;
+    if (className) element.className = className;
+    parent.append(element);
+    return element;
+  };
+
+  const PAGE_SIZE = 24;
+  const STATUS_ORDER = ['Documented', 'Indexed', 'Listed', 'Lead'];
+  const LIFECYCLE_ORDER = ['active', 'historical', 'expired', 'lead', 'unknown'];
+
+  let organizations = [];
+  let meta = {};
+  let vocab = {};
+  let limit = PAGE_SIZE;
+  let matches = [];
+  let renderedGroups = [];
+  let renderedL2Groups = [];
+
+  function normalize(value) {
+    return (value || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  }
+
+  function uniqueNames(arr) {
+    return [...new Set((arr || []).filter(Boolean))];
+  }
+
+  function claimHasLayer2(claim, org) {
+    const cl2 = claim.layer2 || {};
+    const ch = cl2.ecosystem_hooks || {};
+    if ((cl2.sub_units || []).length) return true;
+    if ((cl2.people || []).length) return true;
+    if ((cl2.instruments || []).length) return true;
+    if ((ch.domains || []).length || (ch.works || []).length || (ch.districts || []).length || (ch.research_lines || []).length) return true;
+    if (claim.kashmir_affiliation) return true;
+    const ol2 = org.layer2 || {};
+    const oh = ol2.ecosystem_hooks || {};
+    return Boolean(
+      (ol2.sub_units || []).length || (ol2.people || []).length || (ol2.instruments || []).length ||
+      (oh.domains || []).length || (oh.works || []).length || (oh.districts || []).length ||
+      (oh.research_lines || []).length || (ol2.kashmir_affiliations || []).length
+    );
+  }
+
+  function hasActiveFilter() {
+    return Boolean(
+      $('query').value.trim() ||
+      $('type').value ||
+      $('status').value !== 'all' ||
+      $('category').value ||
+      $('lifecycle').value ||
+      $('subunit').value ||
+      $('domain').value ||
+      $('work').value ||
+      $('district').value ||
+      $('country').value
+    );
+  }
+
+  function renderEntityCard({org, claims}, layerMode) {
+    const item = document.createElement('details');
+    item.className = 'entity';
+    const heading = add(item, 'summary', org.name);
+    const metaParts = [
+      org.type,
+      claims.length + (claims.length === 1 ? ' record' : ' records'),
+      org.best_status || claims[0]?.status || '',
+    ];
+    if ((org.countries || []).length) metaParts.push(org.countries.join(', '));
+    add(heading, 'span', metaParts.filter(Boolean).join(' · '), 'entity-type');
+
+    const body = add(item, 'div', null, 'entity-body');
+    let populated = false;
+    const populateBody = () => {
+      if (populated) return;
+      populated = true;
+      if (layerMode !== 'layer1') {
+        const l2 = org.layer2 || {};
+        const hooks = l2.ecosystem_hooks || {};
+        const chips = [];
+        if ((l2.sub_units || []).length) {
+          const names = l2.sub_units.slice(0, 2).map(s => s.name).join(', ');
+          const extra = l2.sub_units.length > 2 ? ` +${l2.sub_units.length - 2}` : '';
+          chips.push(['Sub-units', `${names}${extra}`]);
+        }
+        if ((l2.people || []).length) {
+          const names = l2.people.slice(0, 2).map(p => p.name).join(', ');
+          const extra = l2.people.length > 2 ? ` +${l2.people.length - 2}` : '';
+          chips.push(['People', `${names}${extra}`]);
+        }
+        if ((l2.instruments || []).length) {
+          chips.push(['Instruments', `${l2.instruments.length} (${l2.instruments[0].kind})`]);
+        }
+        const lc = l2.lifecycle || {};
+        if (lc.primary_status && lc.primary_status !== 'unknown') {
+          const span = lc.earliest_date && lc.latest_date && lc.earliest_date !== lc.latest_date
+            ? ` (${lc.earliest_date} → ${lc.latest_date})`
+            : (lc.latest_date ? ` (${lc.latest_date})` : '');
+          chips.push(['Lifecycle', `${lc.primary_status}${span}`]);
+        }
+        if ((hooks.domains || []).length) {
+          const dNames = hooks.domains.map(k => (vocab.domains && vocab.domains[k]) || k).join(', ');
+          chips.push(['Domains', dNames]);
+        }
+        if ((hooks.works || []).length) {
+          const wNames = hooks.works.slice(0, 2).map(k => (vocab.works && vocab.works[k]?.name) || k).join(', ');
+          const extra = hooks.works.length > 2 ? ` +${hooks.works.length - 2}` : '';
+          chips.push(['Works', `${wNames}${extra}`]);
+        }
+        if ((hooks.districts || []).length) {
+          const distNames = hooks.districts.map(k => (vocab.districts && vocab.districts[k]?.name) || k).join(', ');
+          chips.push(['Districts', distNames]);
+        }
+        if ((org.identifiers || []).length || (org.openalex_institutions || []).length) {
+          const ids = [...(org.identifiers || []), ...(org.openalex_institutions || [])].slice(0, 2);
+          chips.push(['IDs', ids.map(u => u.replace(/^https?:\/\//, '')).join(', ')]);
+        }
+
+        if (chips.length) {
+          const bar = add(body, 'div', null, 'l2-chips');
+          for (const [k, v] of chips) {
+            const chip = add(bar, 'span', null, 'l2-chip');
+            add(chip, 'strong', k + ': ');
+            chip.append(v);
+          }
+        }
+      }
+
+      const list = add(body, 'ol');
+      for (const claim of claims) {
+        const row = add(list, 'li');
+        add(row, 'span', claim.status, 'evidence-status ' + claim.status);
+        add(row, 'strong', claim.relationship);
+        add(row, 'p', claim.description);
+        const source = add(row, 'div', null, 'sources');
+        if (claim.date) source.append(claim.date + ' · ');
+        const link = add(source, 'a', claim.locator || 'Open source');
+        link.href = claim.url;
+        link.target = '_blank';
+        link.rel = 'noopener';
+        if (claim.publication_url && claim.publication_url !== claim.url) {
+          source.append(' · ');
+          const paper = add(source, 'a', 'Publisher record');
+          paper.href = claim.publication_url;
+          paper.target = '_blank';
+          paper.rel = 'noopener';
+        }
+        if (claim.identity_url) {
+          source.append(' · ');
+          const identity = add(source, 'a', 'Organization name source');
+          identity.href = claim.identity_url;
+          identity.target = '_blank';
+          identity.rel = 'noopener';
+        }
+
+        if (layerMode !== 'layer1' && (claim.kashmir_affiliation || claim.partner_affiliation || claim.openalex_institution)) {
+          const raw = document.createElement('details');
+          raw.className = 'raw-affiliations';
+          add(raw, 'summary', 'Scholarly affiliation metadata');
+          const rawBody = add(raw, 'div', null, 'raw-affiliations-body');
+          if (claim.kashmir_affiliation) {
+            const line = add(rawBody, 'div');
+            add(line, 'b', 'SKUAST-K raw affiliation: ');
+            line.append(claim.kashmir_affiliation);
+          }
+          if (claim.partner_affiliation) {
+            const line = add(rawBody, 'div');
+            add(line, 'b', 'Partner raw affiliation: ');
+            line.append(claim.partner_affiliation);
+          }
+          if (claim.openalex_institution) {
+            const line = add(rawBody, 'div');
+            add(line, 'b', 'OpenAlex institution: ');
+            const oa = add(line, 'a', claim.openalex_institution);
+            oa.href = claim.openalex_institution;
+            oa.target = '_blank';
+            oa.rel = 'noopener';
+          }
+          row.append(raw);
+        }
+      }
+    };
+    item._populate = populateBody;
+    heading.addEventListener('click', populateBody);
+    item.addEventListener('toggle', () => { if (item.open) populateBody(); });
+    return item;
+  }
+
+  function buildPaginatedBucket({title, orgCount, claimCount, tierCounts, items, renderItem, open}) {
+    const bucket = document.createElement('details');
+    bucket.className = 'group-bucket';
+    if (open) bucket.open = true;
+
+    const summary = document.createElement('summary');
+    const titleWrap = add(summary, 'span', null, 'bucket-title');
+    add(titleWrap, 'span', title);
+    const metaWrap = add(summary, 'span', null, 'bucket-meta');
+    metaWrap.append(`${orgCount} ${orgCount === 1 ? 'org' : 'orgs'}`);
+    if (claimCount !== null && claimCount !== undefined) {
+      metaWrap.append(` · ${claimCount} ${claimCount === 1 ? 'record' : 'records'}`);
+    }
+    if (tierCounts) {
+      for (const st of STATUS_ORDER) {
+        if (tierCounts[st]) {
+          add(metaWrap, 'span', `${st}: ${tierCounts[st]}`, `tier-pill ${st}`);
+        }
+      }
+    }
+    bucket.append(summary);
+
+    const body = add(bucket, 'div', null, 'bucket-body');
+    let populated = false;
+    const populateBucket = () => {
+      if (populated) return;
+      populated = true;
+      let shown = Math.min(PAGE_SIZE, items.length);
+      for (let i = 0; i < shown; i++) {
+        body.append(renderItem(items[i]));
+      }
+      if (items.length > shown) {
+        const moreBtn = add(body, 'button', `Show more in group (${items.length - shown} remaining)`, 'ghost bucket-more');
+        moreBtn.type = 'button';
+        moreBtn.addEventListener('click', () => {
+          const next = Math.min(shown + PAGE_SIZE, items.length);
+          for (let i = shown; i < next; i++) {
+            body.insertBefore(renderItem(items[i]), moreBtn);
+          }
+          shown = next;
+          if (shown >= items.length) moreBtn.remove();
+          else moreBtn.textContent = `Show more in group (${items.length - shown} remaining)`;
+        });
+      }
+    };
+    bucket._populate = populateBucket;
+    if (open) populateBucket();
+    summary.addEventListener('click', populateBucket);
+    bucket.addEventListener('toggle', () => { if (bucket.open) populateBucket(); });
+    return bucket;
+  }
+
+  function groupMatches(groupBy) {
+    const buckets = new Map();
+    const put = (key, label, entry) => {
+      if (!buckets.has(key)) buckets.set(key, {key, label, items: []});
+      buckets.get(key).items.push(entry);
+    };
+
+    for (const m of matches) {
+      const org = m.org;
+      const l2 = org.layer2 || {};
+      const hooks = l2.ecosystem_hooks || {};
+      if (groupBy === 'type') {
+        put(org.type || 'Other', org.type || 'Other', m);
+      } else if (groupBy === 'status') {
+        const st = org.best_status || 'Listed';
+        put(st, st, m);
+      } else if (groupBy === 'lifecycle') {
+        const lc = (l2.lifecycle && l2.lifecycle.primary_status) || 'unknown';
+        put(lc, lc.charAt(0).toUpperCase() + lc.slice(1), m);
+      } else if (groupBy === 'subunit') {
+        const subs = uniqueNames((l2.sub_units || []).map(s => s.name));
+        if (!subs.length) put('_none', 'No named SKUAST-K sub-unit', m);
+        else for (const s of subs) put(s, s, m);
+      } else if (groupBy === 'domain') {
+        const doms = uniqueNames(hooks.domains || []);
+        if (!doms.length) put('_none', 'No assigned ecosystem domain', m);
+        else for (const d of doms) put(d, (vocab.domains && vocab.domains[d]) || d, m);
+      } else if (groupBy === 'country') {
+        const cs = uniqueNames(org.countries || []);
+        if (!cs.length) put('_none', 'Country unspecified', m);
+        else for (const c of cs) put(c, c, m);
+      }
+    }
+
+    const groups = [...buckets.values()];
+    if (groupBy === 'status') {
+      groups.sort((a, b) => STATUS_ORDER.indexOf(a.key) - STATUS_ORDER.indexOf(b.key));
+    } else if (groupBy === 'lifecycle') {
+      groups.sort((a, b) => LIFECYCLE_ORDER.indexOf(a.key) - LIFECYCLE_ORDER.indexOf(b.key));
+    } else {
+      groups.sort((a, b) => {
+        if (a.key === '_none') return 1;
+        if (b.key === '_none') return -1;
+        return b.items.length - a.items.length || a.label.localeCompare(b.label);
+      });
+    }
+    return groups;
+  }
+
+  function buildLayer2Index() {
+    const unitMap = new Map();
+    const personMap = new Map();
+    const instMap = new Map();
+    const ecoMap = new Map();
+
+    const addLink = (map, key, label, subtitle, org, claims) => {
+      if (!map.has(key)) map.set(key, {key, label, subtitle, links: new Map()});
+      const rec = map.get(key);
+      if (!rec.links.has(org.id)) rec.links.set(org.id, {org, claims: []});
+      const link = rec.links.get(org.id);
+      for (const c of claims) {
+        if (!link.claims.includes(c)) link.claims.push(c);
+      }
+    };
+
+    for (const {org, claims} of matches) {
+      const l2 = org.layer2 || {};
+      for (const su of (l2.sub_units || [])) {
+        if (!su?.name) continue;
+        const dist = su.district && vocab.districts?.[su.district]?.name ? vocab.districts[su.district].name : su.district;
+        const sub = [su.kind, dist].filter(Boolean).join(' · ');
+        addLink(unitMap, su.name, su.name, sub, org, claims);
+      }
+      for (const p of (l2.people || [])) {
+        if (!p?.name) continue;
+        const sub = [p.role, p.affiliation].filter(Boolean).join(' · ');
+        addLink(personMap, `${p.name}|${p.affiliation || ''}`, p.name, sub, org, claims);
+      }
+      for (const ins of (l2.instruments || [])) {
+        if (!ins?.title) continue;
+        const sub = [ins.kind, ins.reference].filter(Boolean).join(' · ');
+        addLink(instMap, `${ins.kind || ''}|${ins.title}`, ins.title, sub, org, claims);
+      }
+      const hooks = l2.ecosystem_hooks || {};
+      for (const d of (hooks.domains || [])) {
+        addLink(ecoMap, `domain:${d}`, (vocab.domains && vocab.domains[d]) || d, 'Ecosystem domain', org, claims);
+      }
+      for (const w of (hooks.works || [])) {
+        addLink(ecoMap, `work:${w}`, (vocab.works && vocab.works[w]?.name) || w, 'Ecosystem work', org, claims);
+      }
+      for (const dist of (hooks.districts || [])) {
+        addLink(ecoMap, `district:${dist}`, (vocab.districts && vocab.districts[dist]?.name) || dist, 'District', org, claims);
+      }
+    }
+
+    const toSorted = m => [...m.values()]
+      .map(x => ({...x, links: [...x.links.values()].sort((a, b) => a.org.name.localeCompare(b.org.name))}))
+      .sort((a, b) => b.links.length - a.links.length || a.label.localeCompare(b.label));
+
+    return [
+      {key: 'sub_units', title: 'SKUAST-K sub-units', items: toSorted(unitMap)},
+      {key: 'people', title: 'Named people', items: toSorted(personMap)},
+      {key: 'instruments', title: 'Formal instruments & artifacts', items: toSorted(instMap)},
+      {key: 'ecosystem', title: 'Ecosystem domains, works & districts', items: toSorted(ecoMap)},
+    ].filter(g => g.items.length > 0);
+  }
+
+  function renderL2EntityCard(entry) {
+    const item = document.createElement('details');
+    item.className = 'entity l2-entity';
+    const heading = add(item, 'summary', entry.label);
+    const meta = [entry.subtitle, `${entry.links.length} ${entry.links.length === 1 ? 'organization' : 'organizations'}`]
+      .filter(Boolean).join(' · ');
+    add(heading, 'span', meta, 'entity-type');
+
+    const body = add(item, 'div', null, 'entity-body');
+    const ul = add(body, 'ul', null, 'l2-links');
+    for (const {org, claims} of entry.links) {
+      const li = add(ul, 'li');
+      add(li, 'span', org.best_status || 'Listed', 'evidence-status ' + (org.best_status || 'Listed'));
+      const orgLink = add(li, 'a', org.name);
+      orgLink.href = `/affiliations.html?q=${encodeURIComponent(org.name)}`;
+      li.append(` (${org.type})`);
+      for (const c of claims.slice(0, 2)) {
+        const div = add(li, 'div', null, 'sources');
+        div.append(`${c.relationship}${c.date ? ' · ' + c.date : ''} · `);
+        const a = add(div, 'a', c.locator || 'Source');
+        a.href = c.url;
+        a.target = '_blank';
+        a.rel = 'noopener';
+      }
+    }
+    return item;
+  }
+
+  function filter() {
+    const terms = normalize($('query').value).trim().split(/\s+/).filter(Boolean);
+    const type = $('type').value;
+    const status = $('status').value;
+    const layerMode = $('layerMode').value;
+    const category = $('category').value;
+    const lifecycle = $('lifecycle').value;
+    const subunit = $('subunit').value;
+    const domain = $('domain').value;
+    const work = $('work').value;
+    const district = $('district').value;
+    const country = $('country').value;
+
+    matches = [];
+    for (const org of organizations) {
+      if (type && type !== org.type) continue;
+      if (category && !(org.categories || []).includes(category)) continue;
+
+      const ol2 = org.layer2 || {};
+      const ohooks = ol2.ecosystem_hooks || {};
+      const olc = ol2.lifecycle || {};
+
+      if (lifecycle && olc.primary_status !== lifecycle && !(olc.statuses || []).includes(lifecycle)) continue;
+      if (subunit && !(ol2.sub_units || []).some(s => s.name === subunit)) continue;
+      if (domain && !(ohooks.domains || []).includes(domain)) continue;
+      if (work && !(ohooks.works || []).includes(work)) continue;
+      if (district && !(ohooks.districts || []).includes(district)) continue;
+      if (country && !(org.countries || []).includes(country)) continue;
+
+      const entityText = normalize([
+        org.name,
+        ...(org.aliases || []),
+        org.type,
+        ...(org.countries || []),
+        ...(org.categories || []),
+        ...(org.identifiers || []),
+        ...(org.openalex_institutions || []),
+        ...(ol2.sub_units || []).map(s => s.name),
+        ...(ol2.people || []).map(p => `${p.name} ${p.role || ''}`),
+        ...(ol2.instruments || []).map(i => `${i.kind || ''} ${i.title} ${i.reference || ''}`),
+        ...(ol2.kashmir_affiliations || []),
+        ...(ol2.partner_affiliations || []),
+      ].join(' '));
+
+      const claims = org.claims.filter(claim => {
+        if (status !== 'all' && claim.status !== status) return false;
+        if (layerMode === 'layer2' && !claimHasLayer2(claim, org)) return false;
+        if (category && claim.category && claim.category !== category && !(org.categories || []).includes(category)) return false;
+        if (country && claim.country && claim.country !== country && !(org.countries || []).includes(country)) return false;
+
+        const cl2 = claim.layer2 || {};
+        const ch = cl2.ecosystem_hooks || {};
+        if (subunit && (cl2.sub_units || []).length && !(cl2.sub_units || []).some(s => s.name === subunit) && !(ol2.sub_units || []).some(s => s.name === subunit)) return false;
+        if (domain && (ch.domains || []).length && !(ch.domains || []).includes(domain) && !(ohooks.domains || []).includes(domain)) return false;
+        if (work && (ch.works || []).length && !(ch.works || []).includes(work) && !(ohooks.works || []).includes(work)) return false;
+        if (district && (ch.districts || []).length && !(ch.districts || []).includes(district) && !(ohooks.districts || []).includes(district)) return false;
+
+        const recordText = entityText + ' ' + normalize([
+          claim.relationship,
+          claim.description,
+          claim.locator,
+          claim.kashmir_affiliation,
+          claim.partner_affiliation,
+          claim.openalex_institution,
+          claim.category,
+          ...(cl2.sub_units || []).map(s => s.name),
+          ...(cl2.people || []).map(p => `${p.name} ${p.role || ''}`),
+          ...(cl2.instruments || []).map(i => `${i.title} ${i.reference || ''}`),
+        ].join(' '));
+        return terms.every(term => recordText.includes(term));
+      });
+      if (claims.length) matches.push({org, claims});
+    }
+
+    limit = PAGE_SIZE;
+    render();
+  }
+
+  function render(append = false) {
+    const results = $('results');
+    const layerMode = $('layerMode').value;
+    const groupBy = $('groupBy').value;
+    const active = hasActiveFilter();
+
+    if (layerMode === 'layer2') {
+      if (!append) {
+        renderedL2Groups = buildLayer2Index();
+      }
+      const totalEntities = renderedL2Groups.reduce((s, g) => s + g.items.length, 0);
+      const bucketNodes = renderedL2Groups.map(g => buildPaginatedBucket({
+        title: g.title,
+        orgCount: g.items.length,
+        claimCount: null,
+        tierCounts: null,
+        items: g.items,
+        renderItem: renderL2EntityCard,
+        open: active,
+      }));
+      results.replaceChildren(...bucketNodes);
+      $('more').hidden = true;
+      $('count').textContent = matches.length
+        ? `Layer 2 index: ${totalEntities} entities across ${renderedL2Groups.length} facets · ${matches.length} matching organizations (${organizations.length} total)`
+        : 'No Layer-2 entities match these filters.';
+      return;
+    }
+
+    if (groupBy === 'flat') {
+      const offset = append ? results.children.length : 0;
+      const visible = matches.slice(offset, limit).map(m => renderEntityCard(m, layerMode));
+      if (append) results.append(...visible);
+      else results.replaceChildren(...visible);
+      const shown = Math.min(limit, matches.length);
+      $('count').textContent = matches.length
+        ? `Showing ${shown} of ${matches.length} matching organizations · ${organizations.length} in the directory`
+        : 'No organizations match these filters.';
+      $('more').hidden = shown >= matches.length;
+      if (append && visible.length) visible[0].querySelector('summary').focus();
+      return;
+    }
+
+    if (!append) {
+      renderedGroups = groupMatches(groupBy);
+    }
+    const offset = append ? results.children.length : 0;
+    const slice = renderedGroups.slice(offset, limit);
+    const nodes = slice.map(g => {
+      const tierCounts = {};
+      let claimCount = 0;
+      for (const m of g.items) {
+        const st = m.org.best_status || 'Listed';
+        tierCounts[st] = (tierCounts[st] || 0) + 1;
+        claimCount += m.claims.length;
+      }
+      return buildPaginatedBucket({
+        title: g.label,
+        orgCount: g.items.length,
+        claimCount,
+        tierCounts,
+        items: g.items,
+        renderItem: m => renderEntityCard(m, layerMode),
+        open: active,
+      });
+    });
+
+    if (append) results.append(...nodes);
+    else results.replaceChildren(...nodes);
+
+    const shownGroups = Math.min(limit, renderedGroups.length);
+    const totalClaims = matches.reduce((s, m) => s + m.claims.length, 0);
+    $('count').textContent = matches.length
+      ? `${matches.length} matching organizations (${totalClaims} records) in ${renderedGroups.length} groups · ${organizations.length} in the directory`
+      : 'No organizations match these filters.';
+    $('more').hidden = shownGroups >= renderedGroups.length;
+    if (append && nodes.length) nodes[0].querySelector('summary').focus();
+  }
+
+  function populateSelect(id, options) {
+    const sel = $(id);
+    for (const [value, label] of options) {
+      sel.append(new Option(label, value));
+    }
+  }
+
+  function hydrateFromURL() {
+    const params = new URLSearchParams(location.search);
+    const setIfValid = (id, val) => {
+      if (!val) return false;
+      const el = $(id);
+      if ([...el.options].some(o => o.value === val)) {
+        el.value = val;
+        return true;
+      }
+      return false;
+    };
+    if (params.has('q')) $('query').value = params.get('q') || '';
+    setIfValid('type', params.get('type'));
+    setIfValid('status', params.get('status'));
+    setIfValid('layerMode', params.get('layerMode'));
+    setIfValid('groupBy', params.get('groupBy'));
+
+    let advUsed = false;
+    for (const [param, id] of [
+      ['category', 'category'],
+      ['lifecycle', 'lifecycle'],
+      ['subunit', 'subunit'],
+      ['domain', 'domain'],
+      ['work', 'work'],
+      ['district', 'district'],
+      ['country', 'country'],
+    ]) {
+      if (setIfValid(id, params.get(param))) advUsed = true;
+    }
+    if (advUsed) $('advanced-filters').open = true;
+  }
+
+  $('filters').addEventListener('submit', event => event.preventDefault());
+  $('query').addEventListener('input', filter);
+  for (const selId of ['type', 'status', 'layerMode', 'groupBy', 'category', 'lifecycle', 'subunit', 'domain', 'work', 'district', 'country']) {
+    $(selId).addEventListener('change', filter);
+  }
+  $('more').addEventListener('click', () => {
+    limit += PAGE_SIZE;
+    render(true);
+  });
+  $('reset-filters').addEventListener('click', () => {
+    $('query').value = '';
+    $('type').value = '';
+    $('status').value = 'all';
+    $('layerMode').value = 'all';
+    $('groupBy').value = 'type';
+    $('category').value = '';
+    $('lifecycle').value = '';
+    $('subunit').value = '';
+    $('domain').value = '';
+    $('work').value = '';
+    $('district').value = '';
+    $('country').value = '';
+    filter();
+  });
+  $('expand-all').addEventListener('click', () => {
+    $('results').querySelectorAll('details.group-bucket').forEach(d => {
+      if (d._populate) d._populate();
+      d.open = true;
+    });
+    $('results').querySelectorAll('details.entity').forEach(d => {
+      if (d._populate) d._populate();
+      d.open = true;
+    });
+  });
+  $('collapse-all').addEventListener('click', () => {
+    $('results').querySelectorAll('details').forEach(d => { d.open = false; });
+  });
+
+  try {
+    const response = await fetch('/affiliations.json', {cache: 'no-cache'});
+    if (!response.ok) throw new Error('Directory data unavailable');
+    const payload = await response.json();
+    organizations = payload.organizations || [];
+    meta = payload.meta || {};
+    vocab = meta.schema_vocab || {};
+
+    populateSelect('type', [...new Set(organizations.map(o => o.type))].sort().map(t => [t, t]));
+    const cats = vocab.categories || [...new Set(organizations.flatMap(o => o.categories || []))].sort();
+    populateSelect('category', cats.map(c => [c, c.replace(/_/g, ' ')]));
+
+    const subSet = new Set((vocab.sub_units || []).map(s => s.name));
+    for (const o of organizations) for (const s of (o.layer2?.sub_units || [])) if (s?.name) subSet.add(s.name);
+    populateSelect('subunit', [...subSet].sort().map(s => [s, s]));
+
+    if (vocab.domains) {
+      populateSelect('domain', Object.entries(vocab.domains).sort((a, b) => a[1].localeCompare(b[1])));
+    }
+    if (vocab.works) {
+      populateSelect('work', Object.entries(vocab.works).map(([k, w]) => [k, w.name]).sort((a, b) => a[1].localeCompare(b[1])));
+    }
+    if (vocab.districts) {
+      populateSelect('district', Object.entries(vocab.districts).map(([k, d]) => [k, d.name]).sort((a, b) => a[1].localeCompare(b[1])));
+    }
+    const countries = [...new Set(organizations.flatMap(o => o.countries || []))].sort();
+    populateSelect('country', countries.map(c => [c, c]));
+
+    $('filters').hidden = false;
+    hydrateFromURL();
+    filter();
+  } catch {
+    $('count').textContent = 'The directory could not load. Refresh this page to retry.';
+  }
+</script>
+</body>
+</html>

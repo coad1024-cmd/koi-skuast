@@ -1,0 +1,1699 @@
+{
+ "retrieved": "2026-12-26",
+ "categories": [
+  {
+   "category": "cold-store",
+   "count": 68,
+   "count_detail": "68 Controlled Atmosphere stores with a combined 2.92 lakh MT, stated by the Agriculture Production Department (Horticulture) in a written Assembly reply, 5 Feb 2026, and repeated in Budget 2026-27. The J&K Economic Survey 2025-26 (primary, Table 4.2(ii) row 8) confirms the CAPACITY of 2.92 lakh MT and gives the cumulative series 1.93 / 2.10 / 2.70 / 2.70 / 2.92 lakh MT for 2021-22 to 2025-26, but states no unit count. The NITI Aayog roadmap figure of ~60 stores / 2.70 lakh tonnes is the 2023-24 position and is now SUPERSEDED. Requirement stated as 6.00 lakh MT; 3.07 lakh MT expected by end of FY.",
+   "as_of": "capacity 2025-26 (Economic Survey, ending 11/2025); unit count 5 Feb 2026",
+   "named_entities": [],
+   "source": "https://cms.neva.gov.in/NeVA/JK/FileStructures//Notices/e31e606a-b6e0-4592-8852-14d46f50833f.pdf",
+   "confidence": "verified",
+   "note": "VERIFIES-WITH-CORRECTION of the brief's figure. The ~60 stores / 2.70 lakh tonnes in our notes is real and correctly quoted from the NITI roadmap (p.57 and Table 2.17), but it is the older position; the current government figure is 68 stores / 2.92 lakh MT. NO PUBLIC UNIT-BY-UNIT REGISTER OF CA STORES EXISTS. named_entities is empty because no page read in this pass names a single CA store operator. The Assembly reply names no operator; the only location detail published is that the stores are 'predominantly located in Southern Kashmir', concentrated at the Industrial Growth Centre Lassipora (Pulwama) and Aglar (Shopian), and that they were built by private entrepreneurs on MIDH / HADP / JKCIP / UT CAPEX subsidy. A 2023 Industries Department press release put Kashmir Division alone at 44 CA stores / 185,843 MT and inaugurated 12 further CA stores of 59,000 MT at Lassipora (Rs 368.35 cr, 511 jobs) without naming one owner. Three firms whose own APEDA entries place them in cold-chain or CA work at Lassipora are listed under private-enterprise, but their APEDA entry does not state that they operate a CA store, so they are NOT asserted here as CA store operators."
+  },
+  {
+   "category": "mandi",
+   "count": 37,
+   "count_detail": "Named in the Directorate of Horticulture (Planning & Marketing) schedules: 5 terminal markets, 20 satellite markets, 12 Apni Mandis / Farmer Markets / Kissan Mandis. Of these the 2024-25 status inventory marks 4 satellite markets non-functional (Kanispora, Pyrote, Akhnoor, Poonch), 1 under development (Kremshore), 1 shifted (Arhama to Aglar), and omits Bandipora entirely; 3 of the 5 terminal markets are 'Functional (Seasonal)'.",
+   "as_of": "land schedules dated 2026-03; status, shop-site and licence data for 2024-25",
+   "named_entities": [
+    {
+     "name": "Sopore fruit and vegetable market (terminal)",
+     "district": "Baramulla",
+     "detail": "23.93 ha / 473 kanals; 639 shop sites allotted; status 'Functional (Seasonal)' in the 2024-25 inventory; 501 trade licences issued/renewed 2024-25",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/2832026218041411.pdf ; status/shop-site data from https://dhpm.jk.gov.in/adminpanel/files/2026/07/147202671161536.pdf"
+    },
+    {
+     "name": "Parimpora fruit and vegetable market (terminal), Srinagar",
+     "district": "Srinagar",
+     "detail": "17.26 ha / 341.14 kanals; 375 shop sites allotted; status 'Functional'; 73 licences issued/renewed 2024-25; seat of Chief Executive APMC Parimpora",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/2832026218041411.pdf ; status/shop-site data from https://dhpm.jk.gov.in/adminpanel/files/2026/07/147202671161536.pdf"
+    },
+    {
+     "name": "Narwal fruit and vegetable market (terminal), Jammu",
+     "district": "Jammu",
+     "detail": "16.49 ha / 326 kanals; 563 shop sites allotted; status 'Functional'; 74 licences issued/renewed 2024-25; seat of Chief Executive APMC Narwal",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/2832026218041411.pdf ; status/shop-site data from https://dhpm.jk.gov.in/adminpanel/files/2026/07/147202671161536.pdf"
+    },
+    {
+     "name": "Aglar Shopian fruit and vegetable market (terminal)",
+     "district": "Shopian",
+     "detail": "15.18 ha / 300 kanals; 0 shop sites allotted; status 'Functional (Seasonal)'; 456 licences issued/renewed 2024-25",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/2832026218041411.pdf ; status/shop-site data from https://dhpm.jk.gov.in/adminpanel/files/2026/07/147202671161536.pdf"
+    },
+    {
+     "name": "Jablipora fruit and vegetable market (terminal)",
+     "district": "Anantnag",
+     "detail": "15.18 ha / 300 kanals; 0 shop sites allotted; status 'Functional (Seasonal)'; 424 licences issued/renewed 2024-25",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/2832026218041411.pdf ; status/shop-site data from https://dhpm.jk.gov.in/adminpanel/files/2026/07/147202671161536.pdf"
+    },
+    {
+     "name": "Kupwara satellite market",
+     "district": "Kupwara",
+     "detail": "2.33 ha / 46.13 kanals; 169 shop sites; Functional",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202614581433.pdf ; status/shop-site data from https://dhpm.jk.gov.in/adminpanel/files/2026/07/147202671161536.pdf"
+    },
+    {
+     "name": "Handwara satellite market",
+     "district": "Kupwara",
+     "detail": "3.24 ha / 64.06 kanals; 110 shop sites; Functional",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202614581433.pdf ; status/shop-site data from https://dhpm.jk.gov.in/adminpanel/files/2026/07/147202671161536.pdf"
+    },
+    {
+     "name": "Kanispora satellite market",
+     "district": "Baramulla",
+     "detail": "3.66 ha / 72.5 kanals; 80 shop sites; NON FUNCTIONAL",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202614581433.pdf ; status/shop-site data from https://dhpm.jk.gov.in/adminpanel/files/2026/07/147202671161536.pdf"
+    },
+    {
+     "name": "Zazna satellite market",
+     "district": "Ganderbal",
+     "detail": "2.58 ha / 51 kanals; 55 shop sites; Functional",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202614581433.pdf ; status/shop-site data from https://dhpm.jk.gov.in/adminpanel/files/2026/07/147202671161536.pdf"
+    },
+    {
+     "name": "Zaloosa Charisharief satellite market",
+     "district": "Budgam",
+     "detail": "2.44 ha / 48.19 kanals; 102 shop sites; Functional (Seasonal)",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202614581433.pdf ; status/shop-site data from https://dhpm.jk.gov.in/adminpanel/files/2026/07/147202671161536.pdf"
+    },
+    {
+     "name": "Kremshore satellite market",
+     "district": "Budgam",
+     "detail": "1.01 ha / 20.02 kanals; UNDER DEVELOPMENT",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202614581433.pdf ; status/shop-site data from https://dhpm.jk.gov.in/adminpanel/files/2026/07/147202671161536.pdf"
+    },
+    {
+     "name": "Kulgam satellite market",
+     "district": "Kulgam",
+     "detail": "2.69 ha / 53.16 kanals; 228 shop sites; Functional",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202614581433.pdf ; status/shop-site data from https://dhpm.jk.gov.in/adminpanel/files/2026/07/147202671161536.pdf"
+    },
+    {
+     "name": "Batingoo satellite market",
+     "district": "Anantnag",
+     "detail": "2.03 ha / 40.16 kanals; 110 shop sites; Functional",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202614581433.pdf ; status/shop-site data from https://dhpm.jk.gov.in/adminpanel/files/2026/07/147202671161536.pdf"
+    },
+    {
+     "name": "Prichoo satellite market",
+     "district": "Pulwama",
+     "detail": "2.43 ha / 48.12 kanals; Functional",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202614581433.pdf ; status/shop-site data from https://dhpm.jk.gov.in/adminpanel/files/2026/07/147202671161536.pdf"
+    },
+    {
+     "name": "Pachhar satellite market",
+     "district": "Pulwama",
+     "detail": "1.72 ha / 34.08 kanals; Functional",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202614581433.pdf ; status/shop-site data from https://dhpm.jk.gov.in/adminpanel/files/2026/07/147202671161536.pdf"
+    },
+    {
+     "name": "Arhama satellite market",
+     "district": "Shopian",
+     "detail": "1.62 ha / 32.12 kanals; 'Functional (shifted to Aglar)'",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202614581433.pdf ; status/shop-site data from https://dhpm.jk.gov.in/adminpanel/files/2026/07/147202671161536.pdf"
+    },
+    {
+     "name": "Bandipora satellite market",
+     "district": "Bandipora",
+     "detail": "5.36 ha; listed in the land-availability schedule but ABSENT from the 2024-25 status inventory",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202614581433.pdf ; status/shop-site data from https://dhpm.jk.gov.in/adminpanel/files/2026/07/147202671161536.pdf"
+    },
+    {
+     "name": "Udhampur satellite market",
+     "district": "Udhampur",
+     "detail": "1.32 ha / 26.06 kanals; 119 shop sites; Functional",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202614581433.pdf ; status/shop-site data from https://dhpm.jk.gov.in/adminpanel/files/2026/07/147202671161536.pdf"
+    },
+    {
+     "name": "Batote satellite market",
+     "district": "Ramban",
+     "detail": "0.86 ha / 17 kanals; 26 shop sites, 0 allotted; Functional",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202614581433.pdf ; status/shop-site data from https://dhpm.jk.gov.in/adminpanel/files/2026/07/147202671161536.pdf"
+    },
+    {
+     "name": "Pyrote satellite market",
+     "district": "Doda",
+     "detail": "1.02 ha / 20.08 kanals; 18 shop sites, 0 allotted; NON FUNCTIONAL",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202614581433.pdf ; status/shop-site data from https://dhpm.jk.gov.in/adminpanel/files/2026/07/147202671161536.pdf"
+    },
+    {
+     "name": "Bishnah satellite market",
+     "district": "Jammu",
+     "detail": "1.01 ha / 20.06 kanals; 81 shop sites; Functional",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202614581433.pdf ; status/shop-site data from https://dhpm.jk.gov.in/adminpanel/files/2026/07/147202671161536.pdf"
+    },
+    {
+     "name": "Akhnoor satellite market",
+     "district": "Jammu",
+     "detail": "1.83 ha / 36.19 kanals; 86 shop sites; NON-FUNCTIONAL",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202614581433.pdf ; status/shop-site data from https://dhpm.jk.gov.in/adminpanel/files/2026/07/147202671161536.pdf"
+    },
+    {
+     "name": "Rajouri satellite market",
+     "district": "Rajouri",
+     "detail": "1.53 ha / 30.19 kanals; 91 shop sites, 66 allotted; Functional",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202614581433.pdf ; status/shop-site data from https://dhpm.jk.gov.in/adminpanel/files/2026/07/147202671161536.pdf"
+    },
+    {
+     "name": "Poonch satellite market",
+     "district": "Poonch",
+     "detail": "1.32 ha / 26.15 kanals; NON FUNCTIONAL",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202614581433.pdf ; status/shop-site data from https://dhpm.jk.gov.in/adminpanel/files/2026/07/147202671161536.pdf"
+    },
+    {
+     "name": "Kathua satellite market",
+     "district": "Kathua",
+     "detail": "1.82 ha / 36.02 kanals; 63 shop sites, 62 allotted; Functional",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202614581433.pdf ; status/shop-site data from https://dhpm.jk.gov.in/adminpanel/files/2026/07/147202671161536.pdf"
+    },
+    {
+     "name": "Apni Mandi Mari",
+     "district": "Reasi",
+     "detail": "0.36 ha / 7.02 kanals; Functional",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202646641521.pdf"
+    },
+    {
+     "name": "Apni Mandi Mandi",
+     "district": "Poonch",
+     "detail": "0.10 ha / 2 kanals; Functional",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202646641521.pdf"
+    },
+    {
+     "name": "Apni Mandi Ari Mendhar",
+     "district": "Poonch",
+     "detail": "0.10 ha / 2 kanals; Non-Functional",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202646641521.pdf"
+    },
+    {
+     "name": "Apni Mandi Chadwal",
+     "district": "Kathua",
+     "detail": "0.50 ha",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202646641521.pdf"
+    },
+    {
+     "name": "Apni Mandi Bani",
+     "district": "Kathua",
+     "detail": "0.25 ha",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202646641521.pdf"
+    },
+    {
+     "name": "Apni Mandi Puria Pouni",
+     "district": "Reasi",
+     "detail": "0.41 ha",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202646641521.pdf"
+    },
+    {
+     "name": "Apni Mandi Gharian",
+     "district": "Udhampur",
+     "detail": "0.25 ha",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202646641521.pdf"
+    },
+    {
+     "name": "Apni Mandi Tapyal",
+     "district": "Samba",
+     "detail": "0.25 ha",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202646641521.pdf"
+    },
+    {
+     "name": "Farmer Market Kandheri Nallah Assar",
+     "district": "Doda",
+     "detail": "0.11 ha",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202646641521.pdf"
+    },
+    {
+     "name": "Apni Mandi Nunmai",
+     "district": "Kulgam",
+     "detail": "0.11 ha",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202646641521.pdf"
+    },
+    {
+     "name": "Apni Mandi Khansahib",
+     "district": "Budgam",
+     "detail": "0.20 ha",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202646641521.pdf"
+    },
+    {
+     "name": "Apni Mandi Naidkhai",
+     "district": "Bandipora",
+     "detail": "0.69 ha",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202646641521.pdf"
+    }
+   ],
+   "source": "https://dhpm.jk.gov.in/markets.aspx?type=Terminal_Markets",
+   "confidence": "verified",
+   "note": "THE ONE CATEGORY WHERE J&K PUBLISHES BOTH NAMES AND SCALE. All four markets named in the brief are confirmed with land area, shop sites and operating status: Sopore (Baramulla, 473 kanals, 639 shop sites, largest), Parimpora Srinagar (341.14 kanals, 375 shop sites), Aglar Shopian (300 kanals), Narwal Jammu (326 kanals, 563 shop sites). Governing body resolved: the J&K State Agriculture Marketing Board under the J&K Agricultural Produce Marketing (Regulation) Act 1997, with executive work by the Directorate of Horticulture (Planning & Marketing), Raj Bagh Srinagar - see the separate 'market-governance' category. There is no separate body called the 'J&K Agriculture Marketing Board' with its own site; marketing sits inside the Horticulture (P&M) Directorate at dhpm.jk.gov.in (mirror jkdhpm.in). Per-market detail PDFs for Sopore, Parimpora and Narwal exist on the site but are scanned images with no text layer - see dead_ends. Press reports 2024-25 throughput of 289.22 thousand MT / Rs 1,387.50 cr at Sopore, 121.19 TMT / Rs 628.34 cr at Aglar Shopian, 32.29 TMT / Rs 165.06 cr at Parimpora and 17.70 TMT / Rs 113.18 cr at Narwal; those throughput figures are press-sourced and NOT verified against a departmental return."
+  },
+  {
+   "category": "mandi",
+   "count": 5,
+   "count_detail": "Governing and market-committee bodies named in primary departmental documents.",
+   "as_of": "SRO 93 dated 31.03.2008; department site 2024-26",
+   "named_entities": [
+    {
+     "name": "J&K State Agriculture Marketing Board (SAMB)",
+     "district": "UT-wide",
+     "detail": "Constituted by SRO 93 dated 31.03.2008 under ss.45,47,48 of the J&K Agricultural Produce Marketing (Regulation) Act, 1997. Chaired by the Minister for Horticulture. Members include Principal Secretary APD, Directors of Horticulture Jammu and Kashmir, Agriculture Marketing Adviser GoI, DGM NABARD, Registrar Cooperative Societies, Chief Town Planner Jammu, Chief Executive APMC Narwal Jammu, Chief Executive APMC Parimpora Kashmir, Secretary APMC Narwal Jammu, Secretary APMC Sopore Kashmir, President Fruit Association Jammu.",
+     "source": "https://dhpm.jk.gov.in/pdf/marketing_members.pdf"
+    },
+    {
+     "name": "Directorate of Horticulture (Planning & Marketing) J&K",
+     "district": "Srinagar / Jammu",
+     "detail": "Raj Bagh, Srinagar. Executive department for F&V markets, cold stores, CA stores and grading/packing sheds; implements RKVY and MIDH; issues the agriculture export licence guidelines.",
+     "source": "https://dhpm.jk.gov.in/index.aspx"
+    },
+    {
+     "name": "APMC Narwal Jammu",
+     "district": "Jammu",
+     "detail": "Agricultural Produce Market Committee named in the SAMB constitution order; has a Chief Executive and a Secretary.",
+     "source": "https://dhpm.jk.gov.in/pdf/marketing_members.pdf"
+    },
+    {
+     "name": "APMC Parimpora Kashmir",
+     "district": "Srinagar",
+     "detail": "Agricultural Produce Market Committee named in the SAMB constitution order; has a Chief Executive.",
+     "source": "https://dhpm.jk.gov.in/pdf/marketing_members.pdf"
+    },
+    {
+     "name": "APMC Sopore Kashmir",
+     "district": "Baramulla",
+     "detail": "Named in the SAMB constitution order; has a Secretary who sits on the Board.",
+     "source": "https://dhpm.jk.gov.in/pdf/marketing_members.pdf"
+    }
+   ],
+   "source": "https://dhpm.jk.gov.in/pdf/marketing_members.pdf",
+   "confidence": "verified",
+   "note": "Separated from the market list because these are the governing entities, not markets. Note the Board order names only three APMCs (Narwal, Parimpora, Sopore) even though 37 markets are scheduled - so most markets have no separately published market committee."
+  },
+  {
+   "category": "pack-house",
+   "count": 3490,
+   "count_detail": "3,490 pack houses constructed by the Horticulture Department Kashmir over the seven years to 2026 for cleaning, grading and packing, PLUS about 5 standalone Integrated Pack Houses, PLUS integrated pack houses attached to the CA stores (the roadmap asserts all ~60 CA stores have one, with advanced graders).",
+   "as_of": "April 2026 (NITI roadmap)",
+   "named_entities": [
+    {
+     "name": "J&K Agro Industries Development Corporation",
+     "district": "UT-wide",
+     "detail": "Named in the Directorate's 'Support for Packaging and Grading' scheme sheet as the body from which corrugated boxes and crates must be bought for the packaging-material subsidy to apply. The only firm named in any J&K grading/packaging document read in this pass.",
+     "source": "https://dhpm.jk.gov.in/pdf/Support_for_packaging_Grading.pdf"
+    }
+   ],
+   "source": "https://www.niti.gov.in/sites/default/files/2026-04/Roadmap-for-Horticulture-Development-in-the-UT-of-Jammu-and-Kashmir.pdf",
+   "confidence": "partial",
+   "note": "PARTLY VERIFIES the brief. The '~5 standalone integrated pack houses' and 'all CA stores have integrated pack houses' claims are confirmed as roadmap text (p.57) but are the roadmap's own assertion and are corroborated nowhere else - marked partial for that reason. The much larger 3,490 departmental pack houses were NOT in our notes and are the more important number; the roadmap itself says they 'are not constructed on scientific lines and lack proper facilities for pre-cooling, grading, sorting and packing', i.e. the count overstates functional capacity. NO LOCATIONS AND NO OPERATORS ARE PUBLISHED for any of the 3,490. On grading/sorting lines specifically, no count of installed lines is published at all; only the subsidy rule is - the UT CAPEX 'Support for Packaging and Grading' scheme pays 50% up to Rs 3-10 lakh for mechanical graders (5 t/day; 100 boxes/hour colour-camera; 100 boxes/hour colour-camera with defect identification) to farmers, cooperatives, FPOs, entrepreneurs and semi-government institutions, and the roadmap records 682 unemployed youth benefiting in 2022-23 and 2023-24 combined. Beneficiary names are not published."
+  },
+  {
+   "category": "processing",
+   "count": 2247,
+   "count_detail": "2,247 registered food processing units (District Industries Centre data), against about 28,089 unregistered, i.e. 30,336 micro/small units in total, of which unregistered are 92.59%. District shares of the registered 2,247: Jammu 31%, Srinagar 17%, Anantnag 14.6%. 95-97% of all units are micro units. Separately the Economic Survey 2025-26 reports 710 food processing units 'established/upgraded' cumulatively to Nov 2025 - a scheme-output counter, not a register.",
+   "as_of": "April 2026 (roadmap, citing DIC and the PMFME SLUP report)",
+   "named_entities": [],
+   "source": "https://www.niti.gov.in/sites/default/files/2026-04/Roadmap-for-Horticulture-Development-in-the-UT-of-Jammu-and-Kashmir.pdf",
+   "confidence": "verified",
+   "note": "CORRECTS the brief. The '11% horticulture' figure is genuinely printed in the roadmap (p.57, in the 'Lack of Advanced Machinery' bullet) - but THE SAME DOCUMENT CONTRADICTS IT. Section 2.4.1 and Table 2.16 state that horticulture-based units are 872, i.e. 39% of the 2,247 registered, with non-horticulture at 1,375 (61%). Within the horticulture-based 872: edible oil 35.43%, spices 20.87%, fruits and vegetables 20.29%. So 'only 11% are horticulture' should NOT be carried forward as the roadmap's figure without this caveat; both are in conflicts. Also note the 'over 2,000' in the brief is right but imprecise - the figure is 2,247. NO NAMES: neither the roadmap nor the DIC data published with it names a single processing unit. The one register that did name J&K units - MoFPI's CEFPPC 490-unit list - now 404s (see dead_ends). The roadmap does name 2 sanctioned food parks (Srinagar and Jammu districts) and 3 proposed (Baramulla, Pulwama, Udhampur), 10 industrial parks, and 3 food testing labs (Srinagar, Pulwama, Jammu; Srinagar and Jammu NABL-accredited 2021 for chemical testing only) - all by district, none by name or operator."
+  },
+  {
+   "category": "exporter",
+   "count": 180,
+   "count_detail": "180 APEDA-registered exporters whose registered address is in Jammu and Kashmir, enumerated A-Z from the APEDA Agri Exchange exporter directory with the state filter set to 'JAMMU AND KASHMIR'. 113 of the 180 list at least one horticulture-related product line (fruit, vegetable, walnut/dried nut, honey, saffron, floriculture, pickle, juice, mushroom); the rest are cereals, meat, dairy or 'ALL PRODUCTS'. District concentration: Jammu 67, Srinagar 41, Pulwama 22, Baramulla 9, Kathua 5, Anantnag 5, Doda 5, Kulgam 4, then single figures elsewhere; 4 addresses could not be resolved to a district.",
+   "as_of": "retrieved 2026-12-26 from the live directory",
+   "named_entities": [
+    {
+     "name": "A J TRADERS",
+     "district": "Kathua",
+     "detail": "products: Basmati Rice,Non Basmati Rice,Wheat,Fresh Onions,Other Fresh Fruits,Vegetable seeds,Dried & Preserved Vegetables,Herbal & Medicinal Plants,Alcoholic & Non Alcoholic Beverages,Honey | PIN 184104",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "A TO Z VET PRODUCTS",
+     "district": "Baramulla",
+     "detail": "products: Sheep/ goat meat, Poultry products | PIN 193404",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "ABBAS MOTORS",
+     "district": "Anantnag",
+     "detail": "products: ALL PRODUCTS | PIN 192124",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "ABID BUILDERS AND SUPPLIERS",
+     "district": "Srinagar",
+     "detail": "products: ONIONS AND ALL TYPES OF CEREALS | PIN 190004",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "Agrotech Enterprises",
+     "district": "Jammu",
+     "detail": "products: Floriculture,Herbal &amp; Medicinal ,Dried Nuts (Walnuts),Pickle &amp; Chutney,Natural Honey,Miscellaneous Preparations | PIN 190014",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "AGVENTURE FARMERS PRODUCERS CO- OPERATIVE LTD",
+     "district": "Jammu",
+     "detail": "products: ALL PRODUCTS | PIN 184142",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "AIMA OVERSEAS TRADERS",
+     "district": "",
+     "detail": "products: Cashewnut Shell Liquid | PIN 193224",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "AITMAAD AGRITECH PRIVATE LIMITED",
+     "district": "Jammu",
+     "detail": "products: Fruits and Vegetable Seeds,Herbal &amp; Medicinal ,Fresh Onions,Other Fresh Vegetables,Dried Nuts (Walnuts),Fresh Mangoes,Fresh Grapes,Other Fresh Fruits,Dried &amp; Preserved Vege | PIN 192301",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "AKH ASPHALT & PETROCHEMICALS PRIVATE LIMITED",
+     "district": "Jammu",
+     "detail": "products: Floriculture & Seeds, Fruits & Vegetables, Processed Fruits & Vegetables, Cereals, Cashew | PIN 180011",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "AL MUNAZUM",
+     "district": "Jammu",
+     "detail": "products: ALL PRODUCTS | PIN 192303",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "AL NOOR AGRI FRESH PRIVATE LIMITED",
+     "district": "Pulwama",
+     "detail": "products: Proccesing and storage of Food Products | PIN 192301",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "Alfajer Mart",
+     "district": "Pulwama",
+     "detail": "products: Processed Fruits & Vegetables | PIN 192122",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "ALIF AILAAN COMPANY",
+     "district": "Jammu",
+     "detail": "products: All Products,Herbal &amp; Medicinal ,Dried Nuts (Walnuts),Natural Honey,Cashew Kernels | PIN 191102",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "ALPHA IMPORT & EXPORT CO.",
+     "district": "Jammu",
+     "detail": "products: AGRICULTURAL PRODUCTS | PIN 181102",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "ALREHMAN INTEGRATED COLD CHAIN PRIVATE LIMITED",
+     "district": "Pulwama",
+     "detail": "products: Fruits and Vegetables | PIN 192301",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "AMMEAZ CAFE MEDIC (OPC) PRIVATE LIMITED",
+     "district": "Doda",
+     "detail": "products: Natural Honey | PIN 182222",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "ANMOL SHAKTI FARMER PRODUCER COMPANY LIMITED",
+     "district": "Kathua",
+     "detail": "products: Processed Fruits & Vegetables, Other Processed Fruits & Vegetables | PIN 184101",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "ARAM & CO",
+     "district": "Srinagar",
+     "detail": "products: Floriculture,Fruits and Vegetable Seeds,Herbal &amp; Medicinal ,Dried Nuts (Walnuts),Dried &amp; Preserved Vegetables,Other Processed Fruits Vegetables,Dairy Products,Natural Honey | PIN 190010",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "ARFM FOODS PRIVATE LIMITED",
+     "district": "Kathua",
+     "detail": "products: Other Processed Fruits & Vegetables, Miscellaneous Preparations | PIN 184143",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "ARGENTE LUUXE",
+     "district": "Jammu",
+     "detail": "products: Various food products such as walnuts and cereals | PIN 181121",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "ARIFEEN AGRO GREEN FIELDS PRIVATE LIMITED",
+     "district": "Srinagar",
+     "detail": "products: Fruits and vegetables, Other Processed Foods | PIN 190015",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "Arsh Foods",
+     "district": "Srinagar",
+     "detail": "products: Fruits and vegetables, Processed fruits and vegetables, Other processed food, Cereals, Floriculture and seeds | PIN 190008",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "ASBAAB CREATION PRIVATE LIMITED",
+     "district": "Srinagar",
+     "detail": "products: FOOD PRODUCTS | PIN 190001",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "AXIOM FOODS AND BEVERAGES PRIVATE LIMITED",
+     "district": "Kathua",
+     "detail": "products: Other Processed Fruits Vegetables | PIN 184102",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "AYFIZ ABSOLUTES PRIVATE LIMITED",
+     "district": "Jammu",
+     "detail": "products: Wheat | PIN 180016",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "AZAD AGRO TRADERS",
+     "district": "Srinagar",
+     "detail": "products: Processed Fruits and vegetables, Fruits and vegetables | PIN 190001",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "AZAN INTERNATIONAL",
+     "district": "Bandipora",
+     "detail": "products: Other processed foods, Floriculture and Seeds | PIN 193502",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "BABA AGRO FRESH PRIVATE LIMITED",
+     "district": "Pulwama",
+     "detail": "products: Other Fresh Fruits | PIN 192301",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=B"
+    },
+    {
+     "name": "BARKAH AGRO FARMS",
+     "district": "Pulwama",
+     "detail": "products: Floriculture & Seeds, Other Processed Foods, Processed Fruits & Vegetables, Honey | PIN 192121",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=B"
+    },
+    {
+     "name": "BEING-WELL INDIA PRIVATE LIMITED",
+     "district": "Jammu",
+     "detail": "products: Natural Honey | PIN 190005",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=B"
+    },
+    {
+     "name": "Bharat Overseas International",
+     "district": "Jammu",
+     "detail": "products: Floriculture and Seeds, Fruits and Vegetables, Processed fruits and vegetables, Honey, Other processed foods, Cereals | PIN 180004",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=B"
+    },
+    {
+     "name": "BST ORGANICS",
+     "district": "Srinagar",
+     "detail": "products: RICE SPICES GRAINS HONEY AND AGRICULTURAL COMMODITIES | PIN 190017",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=B"
+    },
+    {
+     "name": "BUZZING BYTES PRIVATE LIMITED",
+     "district": "Samba",
+     "detail": "products: HONEY | PIN 184121",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=B"
+    },
+    {
+     "name": "CASHMIR PURE & SURE FOODS & FARMS PRIVATE LIMITED",
+     "district": "Anantnag",
+     "detail": "products: All Apeda Scheduled Products | PIN 192101",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=C"
+    },
+    {
+     "name": "CHENAAB ORGANIC AGRO PRIVATE LIMITED",
+     "district": "Kishtwar",
+     "detail": "products: ALL PRODUCTS | PIN 182204",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=C"
+    },
+    {
+     "name": "CINGH GLOBAL PRODUCTS PRIVATE LIMITED",
+     "district": "Srinagar",
+     "detail": "products: Floriculture and Seeds, Fruits & Vegetables, Processed Fruits & Vegetables, Dairy Products, Honey, Other Processed Foods, Cereal, Cashew, De-oiled Rice Bran | PIN 191101",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=C"
+    },
+    {
+     "name": "CORPORATE SUPPLIERS",
+     "district": "Jammu",
+     "detail": "products: ALL PRODUCTS | PIN 180006",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=C"
+    },
+    {
+     "name": "Dachkul Enterprises",
+     "district": "Srinagar",
+     "detail": "products: basmati rice saffron honey | PIN 190005",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=D"
+    },
+    {
+     "name": "DEVANS MODERN BREWERIES LIMITED",
+     "district": "Jammu",
+     "detail": "products: Alcoholic &amp; Non Alcoholic Beverages | PIN 180002",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=D"
+    },
+    {
+     "name": "DR ENTERPRISES",
+     "district": "Jammu",
+     "detail": "products: Merchant Export of Rice Turmeric Powder and Agricultural Products | PIN 180006",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=D"
+    },
+    {
+     "name": "EVERGREEN COLD CHAIN PRIVATE LIMITED",
+     "district": "Pulwama",
+     "detail": "products: Other Fresh Vegetables,Other Fresh Fruits,Fresh Mangoes | PIN 192301",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=E"
+    },
+    {
+     "name": "FARM FRESH APPLES",
+     "district": "Srinagar",
+     "detail": "products: Other Processed Fruits Vegetables | PIN 190008",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=F"
+    },
+    {
+     "name": "FETO KASHMIR",
+     "district": "Bandipora",
+     "detail": "products: Cereals, Processed Fruits and Vegetables, Other Processed Foods, Fruits and Vegetables | PIN 193501",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=F"
+    },
+    {
+     "name": "FIELD FRESH AGRO COMMODITIES",
+     "district": "Pulwama",
+     "detail": "products: Other Processed Food | PIN 192122",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=F"
+    },
+    {
+     "name": "FIL INDUSTRIES PRIVATE LIMITED",
+     "district": "Jammu",
+     "detail": "products: Alcoholic & Non Alcoholic Beverages, Other Processed Fruits & Vegetables | PIN 190001",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=F"
+    },
+    {
+     "name": "FIRDOOS COLD STORAGE PRIVATE LIMITED",
+     "district": "Srinagar",
+     "detail": "products: Dried Nuts (Walnuts), Dried & Preserved Vegetables, Mango Pulp, Pickle & Chutney, Other Processed Fruits Vegetables | PIN 190001",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=F"
+    },
+    {
+     "name": "FIRST KASHMIRI APPLE",
+     "district": "Shopian",
+     "detail": "products: Other Fresh Fruits | PIN 192303",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=F"
+    },
+    {
+     "name": "FRUGO COLD CHAIN PRIVATE LIMITED",
+     "district": "Srinagar",
+     "detail": "products: Fruits and Vegetables | PIN 190014",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=F"
+    },
+    {
+     "name": "FRUIT MASTER AGRO FRESH PRIVATE LIMITED",
+     "district": "Srinagar",
+     "detail": "products: Fruits and Vegetables, Processed Fruits and Vegetables | PIN 190001",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=F"
+    },
+    {
+     "name": "GLOBAL COLD STORAGE AND FOOD PROCESSING",
+     "district": "Jammu",
+     "detail": "products: Other Processed Fruits Vegetables | PIN 181133",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=G"
+    },
+    {
+     "name": "GLOBAL EXIM BIZ",
+     "district": "",
+     "detail": "products: Fresh Onions,Fresh Mangoes,Other Fresh Fruits,Other Fresh Vegetables,Fresh Grapes,Basmati Rice,Non Basmati Rice | PIN 181152",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=G"
+    },
+    {
+     "name": "GOLDEN AGROSENSE",
+     "district": "Pulwama",
+     "detail": "products: Fruits & Vegetables, Processed Fruits & Vegetables | PIN 192301",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=G"
+    },
+    {
+     "name": "GOLDEN HARVEST KASHMIR PRIVATE LIMITED",
+     "district": "Pulwama",
+     "detail": "products: Fruits and vegetables | PIN 192301",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=G"
+    },
+    {
+     "name": "GT BROTHERS & CO",
+     "district": "Pulwama",
+     "detail": "products: APEDA Products | PIN 192121",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=G"
+    },
+    {
+     "name": "HABITAT GREEN SCIENCES",
+     "district": "Jammu",
+     "detail": "products: Floriculture,Fruits and Vegetable Seeds,Herbal &amp; Medicinal ,Fresh Onions,Other Fresh Vegetables,Dried Nuts (Walnuts),Fresh Mangoes,Fresh Grapes,Other Fresh Fruits,Dried &amp; P | PIN 190020",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=H"
+    },
+    {
+     "name": "HIMALAYA COLD CHAIN PRIVATE LIMITED",
+     "district": "Pulwama",
+     "detail": "products: Floriculture and seeds, Fruits and vegetables, Processed fruits and vegetables, Other processed products, Dairy products, Honey, Cereals, Cashew | PIN 192301",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=H"
+    },
+    {
+     "name": "HIMALAYAN BIO ORGANIC FOODS LIMITED",
+     "district": "Jammu",
+     "detail": "products: Non Basmati Rice, Basmati Rice | PIN 181132",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=H"
+    },
+    {
+     "name": "HIMALAYAN ORGANIC EXPORTS",
+     "district": "Srinagar",
+     "detail": "products: Other Processed Foods, Miscellaneous Preparations | PIN 190023",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=H"
+    },
+    {
+     "name": "HIMALAYAN PRODUCTS",
+     "district": "Anantnag",
+     "detail": "products: food products | PIN 192126",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=H"
+    },
+    {
+     "name": "HIMALYAN HERBS AND NATURAL PRODUCTS",
+     "district": "Jammu",
+     "detail": "products: ALL PRODUCTS | PIN 192121",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=H"
+    },
+    {
+     "name": "HOTEL MEERZ",
+     "district": "Srinagar",
+     "detail": "products: FOOD PRODUCTS WAZWAN | PIN 190001",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=H"
+    },
+    {
+     "name": "HYACINTH AGRO PRODUCTS PRIVATE LIMITED",
+     "district": "Srinagar",
+     "detail": "products: Other Processed Fruits Vegetables | PIN 190012",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=H"
+    },
+    {
+     "name": "HYACINTH PRODUCT",
+     "district": "Srinagar",
+     "detail": "products: Fruits and Vegetables, Processed fruits and vegetables | PIN 190012",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=H"
+    },
+    {
+     "name": "IKHLAQ IMPORTER EXPORTER",
+     "district": "Jammu",
+     "detail": "products: All Products,Floriculture,Fruits and Vegetable Seeds,Herbal &amp; Medicinal ,Fresh Onions,Other Fresh Vegetables,Dried Nuts (Walnuts),Fresh Mangoes,Fresh Grapes,Other Fresh Fruits, | PIN 185121",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=I"
+    },
+    {
+     "name": "Ishtiaq Ahmed Govt Contractor",
+     "district": "Poonch",
+     "detail": "products: Fresh Mangoes,Walnut,Fresh Onions,Other Fresh Vegetables | PIN 185101",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=I"
+    },
+    {
+     "name": "J&K HORTICULTURAL PRODUCTS MARKETING AND PROCESSING CORP LTD",
+     "district": "Jammu",
+     "detail": "products: ALL PRODUCTS | PIN 190008",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=J"
+    },
+    {
+     "name": "JAN MOHAMMAD SHAH",
+     "district": "Srinagar",
+     "detail": "products: Other Processed Foods, Honey, Floriculture & Seeds | PIN 190002",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=J"
+    },
+    {
+     "name": "JEELAN AGRO INDUSTRIES PRIVATE LIMITED",
+     "district": "Kulgam",
+     "detail": "products: Proccesing and storage of Food Products | PIN 192231",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=J"
+    },
+    {
+     "name": "JP TRADE NETWORK",
+     "district": "Jammu",
+     "detail": "products: Fruits and Vegetable Seeds | PIN 181102",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=J"
+    },
+    {
+     "name": "K. K. EXPORT HOUSE",
+     "district": "Jammu",
+     "detail": "products: Other Fresh Vegetables,Dried Nuts (Walnuts),Dried &amp; Preserved Vegetables,Other Processed Fruits Vegetables | PIN 180002",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=K"
+    },
+    {
+     "name": "KANDI APPLE PRODUCER COMPANY LIMITED",
+     "district": "Baramulla",
+     "detail": "products: ALL PRODUCTS | PIN 193103",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=K"
+    },
+    {
+     "name": "KARAMHANS FOODS PRIVATE LIMITED",
+     "district": "Jammu",
+     "detail": "products: Dried Nuts (Walnuts) | PIN 180004",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=K"
+    },
+    {
+     "name": "KASH MERAAS",
+     "district": "Jammu",
+     "detail": "products: Fresh Onions,Other Fresh Vegetables,Dried Nuts (Walnuts),Fresh Mangoes,Other Fresh Fruits,Dried &amp; Preserved Vegetables,Other Processed Fruits Vegetables,Natural Honey,Non Basma | PIN 190012",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=K"
+    },
+    {
+     "name": "KASHMIR FRUIT PRESERVERS UNIT TWO",
+     "district": "Jammu",
+     "detail": "products: Dried &amp; Preserved Vegetables | PIN 190008",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=K"
+    },
+    {
+     "name": "KASHMIR KESAR MART",
+     "district": "Srinagar",
+     "detail": "products: Processed Fruits and vegetables | PIN 190001",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=K"
+    },
+    {
+     "name": "Kashmir Plus",
+     "district": "Kupwara",
+     "detail": "products: Fruits and vegetables | PIN 193224",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=K"
+    },
+    {
+     "name": "KASHMIR RUGS AND PASHMINA COMPANY",
+     "district": "Srinagar",
+     "detail": "products: Non Basmati Rice,Basmati Rice | PIN 190011",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=K"
+    },
+    {
+     "name": "KASHMIR WALNUTS",
+     "district": "Anantnag",
+     "detail": "products: Dried Nuts (Walnuts),Dried &amp; Preserved Vegetables | PIN 192101",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=K"
+    },
+    {
+     "name": "Kesar Valley Emporium",
+     "district": "Pulwama",
+     "detail": "products: ALL PRODUCTS | PIN 192122",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=K"
+    },
+    {
+     "name": "KESHMARK ORGANICS KASHMIR PRIVATE LIMITED",
+     "district": "Pulwama",
+     "detail": "products: Floriculture,Fruits and Vegetable Seeds,Herbal &amp; Medicinal ,Other Fresh Vegetables,Dried Nuts (Walnuts),Other Fresh Fruits,Dried &amp; Preserved Vegetables,Pickle &amp; Chutney | PIN 192121",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=K"
+    },
+    {
+     "name": "KHAJURIA INDUSTRIES",
+     "district": "Jammu",
+     "detail": "products: Processed Fruits and vegetables | PIN 181133",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=K"
+    },
+    {
+     "name": "KHAN FRESH FOODS",
+     "district": "Srinagar",
+     "detail": "products: BUFFALO MEAT, SHEEP AND GOAT MEAT, OTHER ANIMAL MEAT, PROCESSED MEAT, WALNUT, OTHER FRESH FRUITS | PIN 190014",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=K"
+    },
+    {
+     "name": "KISHTWAR FED KESAR PRODUCER COMPANY LIMITED",
+     "district": "Doda",
+     "detail": "products: Saffron | PIN 182204",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=K"
+    },
+    {
+     "name": "Kishtwari Zafron Farmers Producer Cooperative Limited",
+     "district": "Doda",
+     "detail": "products: Herbal &amp; Medicinal | PIN 182204",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=K"
+    },
+    {
+     "name": "KISSAN SEWA KENDRA",
+     "district": "Jammu",
+     "detail": "products: Fruits and vegetables, Floriculture & Seeds, | PIN 181205",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=K"
+    },
+    {
+     "name": "KOH-E-NOOR COLD CHAIN PRIVATE LIMITED",
+     "district": "Pulwama",
+     "detail": "products: Other Fresh Fruits, Other Fresh Vegetables,Other Processed Fruits & Vegetables | PIN 192301",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=K"
+    },
+    {
+     "name": "KOHIMARAN APPLE FARMS PRIVATE LIMITED",
+     "district": "Srinagar",
+     "detail": "products: FRUITS VEGETABLES AND FRUIT PLANTS LIKE FREST APPLES VEGETABLES AND ROOT STOCK | PIN 190010",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=K"
+    },
+    {
+     "name": "KULVIDYA PRIVATE LIMITED",
+     "district": "Udhampur",
+     "detail": "products: Honey and Pickles | PIN 182121",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=K"
+    },
+    {
+     "name": "KYROS FOOD BIOPRODUCTS PRIVATE LIMITED",
+     "district": "Jammu",
+     "detail": "products: food products | PIN 181145",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=K"
+    },
+    {
+     "name": "letsgrow",
+     "district": "Jammu",
+     "detail": "products: ALL PRODUCTS | PIN 180001",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=L"
+    },
+    {
+     "name": "M V GLOBAL EXPORTERS",
+     "district": "Udhampur",
+     "detail": "products: Other Processed Foods, Cereals, Floriculture & Seeds | PIN 182101",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=M"
+    },
+    {
+     "name": "M.A TEAMWORK ENTERPRISES",
+     "district": "Budgam",
+     "detail": "products: Fruits and vegetables, Other Processed Foods, Cereals, Floriculture and Seeds | PIN 191112",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=M"
+    },
+    {
+     "name": "M/S PURPLE KART",
+     "district": "Srinagar",
+     "detail": "products: Other Processed Foods | PIN 190005",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=M"
+    },
+    {
+     "name": "M/S RIYAZ NURSERY",
+     "district": "Srinagar",
+     "detail": "products: Floriculture, Vegetable seeds,Herbal & Medicinal Plants | PIN 190001",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=M"
+    },
+    {
+     "name": "M/s. Z.F. KASHMIRI DRY FRUITS",
+     "district": "Srinagar",
+     "detail": "products: Fruits Vegetables and their Products Dairy Products Honey Jaggery and Sugar Products Cocoa and its products Cereal and Cereal Products Groundnuts Peanuts and Walnuts Pickles Papads | PIN 190019",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=M"
+    },
+    {
+     "name": "MADAN TRADIND COMPANY",
+     "district": "Baramulla",
+     "detail": "products: Fruits and vegetables, Other Processed Foods, Cereals, Floriculture and Seeds | PIN 185153",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=M"
+    },
+    {
+     "name": "MAHAJANS AND MAHAJANS IMPORT AND EXPORT HOUSE",
+     "district": "Jammu",
+     "detail": "products: Other Fresh Vegetables | PIN 180004",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=M"
+    },
+    {
+     "name": "MAQBOOL HUSSAIN NEKHROO",
+     "district": "Jammu",
+     "detail": "products: ALL PRODUCTS | PIN 190004",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=M"
+    },
+    {
+     "name": "MARHEEN FED FARMERS PRODUCER COMPANY LIMITED",
+     "district": "Kathua",
+     "detail": "products: BASMATI RICE | PIN 184148",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=M"
+    },
+    {
+     "name": "MAYA HEALTHSCIENCES",
+     "district": "Jammu",
+     "detail": "products: Dairy Products,Alcoholic &amp; Non Alcoholic Beverages | PIN 181123",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=M"
+    },
+    {
+     "name": "Medivet Agencies",
+     "district": "Srinagar",
+     "detail": "products: Manufacture of Fruit Juice Squashes Jam Jelly Powder and their Concentrates Other Fresh Vegetables Other Fresh Fruits Cereals Herbal Medicinal Plants and Merchant exporter of All A | PIN 190015",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=M"
+    },
+    {
+     "name": "MERAKSAHIB FED FRUIT PRODUCER COMPANY LIMITED",
+     "district": "Baramulla",
+     "detail": "products: Fruits and Vegetable Seeds,Dried Nuts (Walnuts),Other Fresh Fruits,Dried &amp; Preserved Vegetables,Pickle &amp; Chutney,Other Processed Fruits Vegetables,Natural Honey,Miscellaneo | PIN 193101",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=M"
+    },
+    {
+     "name": "MOHAMMAD YOUSUF LONE AND COMPANY",
+     "district": "Baramulla",
+     "detail": "products: All Apeda Scheduled Products | PIN 193101",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=M"
+    },
+    {
+     "name": "MOHD SUHAIL MIR",
+     "district": "Budgam",
+     "detail": "products: Floriculture,Fruits and Vegetable Seeds,Herbal &amp; Medicinal ,Fresh Onions,Other Fresh Vegetables,Fresh Mangoes,Fresh Grapes,Other Fresh Fruits,Dried &amp; Preserved Vegetables,M | PIN 192121",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=M"
+    },
+    {
+     "name": "MS DM AND SONS ENTERPRISES",
+     "district": "Poonch",
+     "detail": "products: ALL PRODUCTS | PIN 185101",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=M"
+    },
+    {
+     "name": "MS ORGANIC KASHMIR",
+     "district": "Pulwama",
+     "detail": "products: Other Processed Food | PIN 192121",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=M"
+    },
+    {
+     "name": "MS VALORA VALLEY",
+     "district": "Srinagar",
+     "detail": "products: FOOD PRODUCTS | PIN 190003",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=M"
+    },
+    {
+     "name": "NAHAL FOODS",
+     "district": "Srinagar",
+     "detail": "products: Floriculture, Fruits and Vegetable Seeds, Herbal & Medicinal , Fresh Onions, Other Fresh Vegetables, Dried Nuts (Walnuts), Fresh Mangoes, Fresh Grapes, Other Fresh Fruits, Dried &  | PIN 191121",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=N"
+    },
+    {
+     "name": "NAMHYA FOODS PRIVATE LIMITED",
+     "district": "Jammu",
+     "detail": "products: Herbal Tea | PIN 180004",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=N"
+    },
+    {
+     "name": "NEW FRUIT VALLEY AGRO FRESH COLD CHAIN PRIVATE LIMITED",
+     "district": "Pulwama",
+     "detail": "products: Processed Fruits and vegetables | PIN 192301",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=N"
+    },
+    {
+     "name": "ODO MULTI VENTURES INDIA PRIVATE LIMITED",
+     "district": "Srinagar",
+     "detail": "products: Fruits & Vegetables,Fresh Onions,Other Fresh Vegetables, Walnut, Fresh Grapes,Other Fresh Fruits, Fresh Mangoes | PIN 190001",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=O"
+    },
+    {
+     "name": "OORJA ENTERPRISES",
+     "district": "Jammu",
+     "detail": "products: FOOD PRODUCTS | PIN 180001",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=O"
+    },
+    {
+     "name": "ORCHARD FRESH COLD CHAIN PRIVATE LIMITED",
+     "district": "Srinagar",
+     "detail": "products: Dried & Preserved Vegetables, Mango Pulp, Other Processed Fruits Vegetables | PIN 190014",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=O"
+    },
+    {
+     "name": "ORCHARD VALLEY EXPORTS",
+     "district": "Jammu",
+     "detail": "products: Fruits and vegetables | PIN 180011",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=O"
+    },
+    {
+     "name": "P.B.I. (INDIA) PRIVATE LIMITED",
+     "district": "Jammu",
+     "detail": "products: Wheat | PIN 180001",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=P"
+    },
+    {
+     "name": "Pahadi Amrut",
+     "district": "Jammu",
+     "detail": "products: Honey, Cocoa Products, Jaggery & Confectionery | PIN 180011",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=P"
+    },
+    {
+     "name": "PATTAN MILK PRODUCER COMPANY LIMITED",
+     "district": "Baramulla",
+     "detail": "products: All Products,Dairy Products | PIN 193121",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=P"
+    },
+    {
+     "name": "PINE FORAGE PRIVATE LIMITED",
+     "district": "Jammu",
+     "detail": "products: Export of Food Products | PIN 180005",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=P"
+    },
+    {
+     "name": "POUNICHACK FED FARMER PRODUCER COMPANY LIMITED",
+     "district": "",
+     "detail": "products: Basmati Rice | PIN 180002",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=P"
+    },
+    {
+     "name": "PRASHAR INTERNATIONAL",
+     "district": "Jammu",
+     "detail": "products: Fruits vegetables pulses | PIN 181201",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=P"
+    },
+    {
+     "name": "PUVINA FOOD AND SPICES (OPC) PRIVATE LIMITED",
+     "district": "Jammu",
+     "detail": "products: Food Products | PIN 184101",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=P"
+    },
+    {
+     "name": "QAZI ORCHARDS LLP",
+     "district": "Pulwama",
+     "detail": "products: FOOD PRODUCTS | PIN 192301",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=Q"
+    },
+    {
+     "name": "R&M TRADERS",
+     "district": "Jammu",
+     "detail": "products: FOOD PRODUCTS | PIN 180018",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=R"
+    },
+    {
+     "name": "R&R EXPORT IMPORT",
+     "district": "Jammu",
+     "detail": "products: FOOD PRODUCTS | PIN 180004",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=R"
+    },
+    {
+     "name": "RAJA FRUIT TRADERS",
+     "district": "Srinagar",
+     "detail": "products: Floriculture, Fruits and Vegetable Seeds, Herbal & Medicinal , Fresh Onions, Other Fresh Vegetables, Dried Nuts (Walnuts), Fresh Mangoes, Fresh Grapes, Other Fresh Fruits, Dried &  | PIN 190017",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=R"
+    },
+    {
+     "name": "RAJA TRADING COMPANY",
+     "district": "Kulgam",
+     "detail": "products: Other Fresh Fruits | PIN 192232",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=R"
+    },
+    {
+     "name": "RATTAN OIL MILLS",
+     "district": "Jammu",
+     "detail": "products: Other processed foods | PIN 184102",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=R"
+    },
+    {
+     "name": "REEM FARM FRESH LLP",
+     "district": "Srinagar",
+     "detail": "products: Fruits and Vegetables, Processed Fruits and Vegetables | PIN 190001",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=R"
+    },
+    {
+     "name": "REHMAT ROLLER FLOUR MILLS",
+     "district": "Jammu",
+     "detail": "products: Non Basmati Rice,Basmati Rice,Wheat, Other Coarse Grains | PIN 191101",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=R"
+    },
+    {
+     "name": "RKAZE ENTERPRISES",
+     "district": "Jammu",
+     "detail": "products: Fruits and Vegetables, Processed fruits and vegetables, Other processed food | PIN 180001",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=R"
+    },
+    {
+     "name": "ROUF AHMAD BHAT",
+     "district": "Jammu",
+     "detail": "products: Other Fresh Fruits, Dried & Preserved Vegetables,Cashew Kernels,Cashew Kernels | PIN 190006",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=R"
+    },
+    {
+     "name": "SAFFRON HEAVEN PRIVATE LIMITED",
+     "district": "Baramulla",
+     "detail": "products: Fruits & Vegetables, Floriculture & Seeds, Processed Fruits and Vegetables, Dairy Products, Honey, Other Processed Foods, Cashew, Cereals, | PIN 193201",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=S"
+    },
+    {
+     "name": "SAGAM MUSHQBUDJI FARMER PRODUCER COMPANY LIMITED",
+     "district": "Anantnag",
+     "detail": "products: Non Basmati Rice | PIN 192202",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=S"
+    },
+    {
+     "name": "SAI KRIPA ENTERPRISE",
+     "district": "Udhampur",
+     "detail": "products: Fruits and vegetables, Processed Fruits and vegetables, Cereals | PIN 182101",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=S"
+    },
+    {
+     "name": "SAMEER JOINERY",
+     "district": "Baramulla",
+     "detail": "products: ALL PRODUCTS | PIN 193101",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=S"
+    },
+    {
+     "name": "SANGALDAAN TATTA PANI AGRO PRODUCER COMPANY LIMITED",
+     "district": "Jammu",
+     "detail": "products: ALL PRODUCTS | PIN 182144",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=S"
+    },
+    {
+     "name": "SANGLAAB VALLEY FED HONEY PRODUCER COMPANY LIMITED",
+     "district": "Ramban",
+     "detail": "products: Honey | PIN 182146",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=S"
+    },
+    {
+     "name": "SARVESHWAR FOODS LIMITED",
+     "district": "Jammu",
+     "detail": "products: Non Basmati Rice, Basmati Rice | PIN 181132",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=S"
+    },
+    {
+     "name": "SARVESHWAR OVERSEAS LIMITED",
+     "district": "Jammu",
+     "detail": "products: APEDA Products | PIN 180001",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=S"
+    },
+    {
+     "name": "SEED CO",
+     "district": "Jammu",
+     "detail": "products: ALL PRODUCTS | PIN 192121",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=S"
+    },
+    {
+     "name": "SEW Enterprise",
+     "district": "Srinagar",
+     "detail": "products: Honey,Other Coarse Grains, Cereal Preparations | PIN 190001",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=S"
+    },
+    {
+     "name": "SHAANU ENTERPRISES",
+     "district": "Srinagar",
+     "detail": "products: ALL PRODUCTS | PIN 190012",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=S"
+    },
+    {
+     "name": "SHAHEEN AGRO FRESH PRIVATE LIMITED",
+     "district": "Srinagar",
+     "detail": "products: Dried & Preserved Vegetables, Other Processed Fruits Vegetables | PIN 190014",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=S"
+    },
+    {
+     "name": "SHAHEEN EXPO",
+     "district": "Srinagar",
+     "detail": "products: Import and export of Kashmiri spices dry fruits Shilajit honey herbal oils saffron teas handicrafts fruits | PIN 190003",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=S"
+    },
+    {
+     "name": "ShahMir Exports",
+     "district": "Srinagar",
+     "detail": "products: ALL PRODUCTS | PIN 190002",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=S"
+    },
+    {
+     "name": "SHAKIR BASHIR ZARGAR",
+     "district": "Doda",
+     "detail": "products: Processed Fruits and vegetables | PIN 182203",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=S"
+    },
+    {
+     "name": "SHEIKH AGRO",
+     "district": "Kulgam",
+     "detail": "products: food products | PIN 192231",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=S"
+    },
+    {
+     "name": "SHIV SHAKTI TRADERS",
+     "district": "Jammu",
+     "detail": "products: ALL PRODUCTS | PIN 180007",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=S"
+    },
+    {
+     "name": "SHOPIAN APPLE FARMERS COOPERATIVE LIMITED",
+     "district": "Shopian",
+     "detail": "products: ALL PRODUCTS | PIN 192303",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=S"
+    },
+    {
+     "name": "SHRIVEDA GLOBAL LLP",
+     "district": "Jammu",
+     "detail": "products: Export of agricultural and allied products such as Gucchi mushrooms morels Sea Buckthorn berries pulp extracts and other processed food product | PIN 180015",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=S"
+    },
+    {
+     "name": "SPIRE INDUSTRIES",
+     "district": "Jammu",
+     "detail": "products: Fresh Onions,Other Fresh Vegetables,Fresh Mangoes,Fresh Grapes,Other Fresh Fruits,Mango Pulp,Other Processed Fruits Vegetables,Non Basmati Rice,Basmati Rice | PIN 181133",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=S"
+    },
+    {
+     "name": "SS Impex",
+     "district": "Jammu",
+     "detail": "products: Other processed foods | PIN 180013",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=S"
+    },
+    {
+     "name": "SUKHMANI GOVT CONTRACTOR AND SUPPLIERS",
+     "district": "Jammu",
+     "detail": "products: KARANJIL OIL RICE WHEAT | PIN 180004",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=S"
+    },
+    {
+     "name": "SUPREME TRADING CORPORATION",
+     "district": "Pulwama",
+     "detail": "products: Floriculture, Cereals, Other Processed Food, Fruits and Vegetables | PIN 192121",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=S"
+    },
+    {
+     "name": "T.S TRADERS",
+     "district": "Jammu",
+     "detail": "products: Processed fruits and vegetables, Other processed foods | PIN 181101",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=T"
+    },
+    {
+     "name": "TAHURA FOODS & SPICES",
+     "district": "Srinagar",
+     "detail": "products: Floriculture | PIN 190001",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=T"
+    },
+    {
+     "name": "TECHZAZ LLP",
+     "district": "Jammu",
+     "detail": "products: NON BASMATI RICE, WHEAT, OTHER COARSE GRAINS, BASMATI RICE, WALNUT, OTHER FRESH FRUITS, PICKLE & CHUTNEY, FRESH ONIONS, DAIRY PRODUCTS, BASMATI RICE | PIN 181101",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=T"
+    },
+    {
+     "name": "The Jammu and Kashmir State Agro Industries Development Corporation Limited",
+     "district": "Jammu",
+     "detail": "products: Miscellaneous Preparations | PIN 180005",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=T"
+    },
+    {
+     "name": "THE KASHMIR AGRO COLLECTION AND PROCESSING COOP LIMITED",
+     "district": "Pulwama",
+     "detail": "products: Other Processed Foods, Miscellaneous Preparations | PIN 191102",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=T"
+    },
+    {
+     "name": "The Sherpathri Agro Producers Cooperative Ltd",
+     "district": "Ganderbal",
+     "detail": "products: DEALS IN AGRICULTURE AND DRY FRUITS | PIN 191131",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=T"
+    },
+    {
+     "name": "TRADESTONE OVERSEAS PRIVATE LIMITED",
+     "district": "Budgam",
+     "detail": "products: All Products,Floriculture,Fruits and Vegetable Seeds,Herbal &amp; Medicinal ,Fresh Onions,Other Fresh Vegetables,Dried Nuts (Walnuts),Fresh Mangoes,Fresh Grapes,Other Fresh Fruits, | PIN 190005",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=T"
+    },
+    {
+     "name": "Trikuta Pulp and Nectars",
+     "district": "Reasi",
+     "detail": "products: Manufacture of Fruit or Vegetable Juice Squashes Jam Jelly Powder and their Concentrates | PIN 182301",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=T"
+    },
+    {
+     "name": "TUFAAH AGRI FRESH PRIVATE LIMITED",
+     "district": "Pulwama",
+     "detail": "products: Fruits and Vegetables, Processed Fruits and Vegetables | PIN 192301",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=T"
+    },
+    {
+     "name": "U.S SCIENTIFICS",
+     "district": "Srinagar",
+     "detail": "products: MUSHROOM HONEY SAFFRON | PIN 190010",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=U"
+    },
+    {
+     "name": "USMAN INTERNATIONAL TRADING COMPANY",
+     "district": "Kulgam",
+     "detail": "products: ALL PRODUCTS | PIN 192232",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=U"
+    },
+    {
+     "name": "VARMUL VALLEY BEE FED PRODUCER COMPANY LIMITED",
+     "district": "Baramulla",
+     "detail": "products: Honey | PIN 193101",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=V"
+    },
+    {
+     "name": "VIRENSIA ORGANICS LLP",
+     "district": "Jammu",
+     "detail": "products: Fruits and Vegetables, Processed fruits and vegetables, Cereals, Cashew | PIN 180010",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=V"
+    },
+    {
+     "name": "VIVAN TRADERS",
+     "district": "Jammu",
+     "detail": "products: ALL PRODUCTS | PIN 185101",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=V"
+    },
+    {
+     "name": "VKC FOOD INGREDIENTS PRIVATE LIMITED",
+     "district": "Jammu",
+     "detail": "products: Cashew, Fruits and Vegetables, Floriculture and seeds | PIN 180001",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=V"
+    },
+    {
+     "name": "VKC NUTS AND SPICES PRIVATE LIMITED",
+     "district": "Jammu",
+     "detail": "products: Cashew, Floriculture and Seeds | PIN 180001",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=V"
+    },
+    {
+     "name": "VKC NUTS PRIVATE LIMITED",
+     "district": "Jammu",
+     "detail": "products: FRUITS AND VEGETABLES CASHEWS PROCESSED FRUITS AND VEGETABLES NUTS AND SEEDS | PIN 180001",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=V"
+    },
+    {
+     "name": "WILDKASH ORGANICS AND ARTS PRIVATE LIMITED",
+     "district": "Jammu",
+     "detail": "products: ALL PRODUCTS | PIN 190002",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=W"
+    },
+    {
+     "name": "WORLDAGRO COLD CHAIN PRIVATE LIMITED",
+     "district": "Pulwama",
+     "detail": "products: Fruits | PIN 192301",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=W"
+    },
+    {
+     "name": "YAFFA ENTERPRISES",
+     "district": "Doda",
+     "detail": "products: Floriculture & Seeds, Fruits and vegetables, Processed Fruits & Vegetables | PIN 182222",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=Y"
+    },
+    {
+     "name": "Z .M.ENTERPRISES",
+     "district": "Jammu",
+     "detail": "products: Floriculture | PIN 190001",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=Z"
+    },
+    {
+     "name": "ZAHID BASHIR GENERAL TRADING LLC INDIA",
+     "district": "Srinagar",
+     "detail": "products: Cereals,Fruits & Vegetables,Cashew Kernels,Processed Fruits & Vegetables,Honey,Miscellaneous Preparations | PIN 190001",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=Z"
+    },
+    {
+     "name": "ZAHID IMPEX",
+     "district": "",
+     "detail": "products: ALL PRODUCTS | PIN 190015",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=Z"
+    },
+    {
+     "name": "ZAMINDAR KESAR COMPANY",
+     "district": "Pulwama",
+     "detail": "products: Floriculture,Miscellaneous Preparations | PIN 192122",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=Z"
+    },
+    {
+     "name": "ZIRAAT AGRO FARMS PRIVATE LIMITED",
+     "district": "Srinagar",
+     "detail": "products: Agricultural allied products | PIN 190014",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=Z"
+    },
+    {
+     "name": "ZUUAD ENTERPRISES PRIVATE LIMITED",
+     "district": "Jammu",
+     "detail": "products: Fruits nad vegetables, Processed fruits and vegetables, Honey, Cereals, Other processed food | PIN 180011",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=Z"
+    }
+   ],
+   "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR",
+   "confidence": "verified",
+   "note": "THE BIGGEST FIND, AND IT BREAKS THE PATTERN. This is a live, public, national register that names J&K firms with address, product lines and PIN - the opposite of the J&K departmental registers. Caveats: (1) APEDA publishes NO total and no way to filter to a count; the 180 is our own A-Z enumeration and may miss entries filed under punctuation or numerals, so treat it as a floor, not a census. (2) Registration means the firm holds an APEDA RCMC, NOT that it exported anything; several listed firms are plainly not horticultural (an asphalt/petrochemicals company, a motors dealer, a cafe) and some show 'ALL PRODUCTS' boilerplate. (3) Scope is partial by law: saffron and spices fall under the Spices Board, and handicrafts/handloom RCMCs for J&K are issued by the Director of Handicrafts GoJK, so neither appears here. J&K-SPECIFIC EXPORT BODIES: J&K is designated an Agri Export Zone for apples and walnuts; the roadmap names the Jammu Kashmir Trade Promotion Organisation (JKTPO) as an implementing partner alongside APEDA and SFAC, and proposes export facilitation centres (one each in Jammu and Kashmir) that do not yet exist; the Directorate of Horticulture (P&M) publishes 'Guidelines for obtaining Agriculture Export License', a J&K-level licence distinct from the APEDA RCMC. Exports of fresh and dry fruit were Rs 5,683.46 cr in 2024-25, including Rs 602.53 cr of almonds and walnuts (Economic Survey 2025-26)."
+  },
+  {
+   "category": "nursery",
+   "count": null,
+   "count_detail": "UNRESOLVED - two official sources disagree. NITI Aayog roadmap (April 2026, Table 2.17): 316 registered private nurseries (Kashmir 290, Jammu 26), about half of them accredited, plus 138 government nurseries (Kashmir 70, Jammu 68), mostly NHB-accredited. Directorate of Horticulture Kashmir's own 2025-26 registration cycle: 203 private registered nurseries across 1,637.23 kanals in 9 Kashmir districts (Kulgam 124, Pulwama 30, Budgam 15, Baramulla 14, Anantnag 9, Bandipora 5, Srinagar 3, Kupwara 2, Shopian 1), holding 2,585,297 budded/grafted plants above 3 inches, 281,717 below 3 inches and 2,062,890 unbudded plants/seedlings.",
+   "as_of": "roadmap April 2026; Kashmir register cycle 2025-26, list file dated 01-12-2026",
+   "named_entities": [
+    {
+     "name": "Centre of Excellence for Fruits, Kashmir",
+     "district": "Kashmir division",
+     "detail": "One of two CoEs; high-quality fruit plant production, micro-irrigation, hi-tech greenhouse, tissue culture lab, bio-control lab, weather forecasting; demonstration and training centre.",
+     "source": "https://www.niti.gov.in/sites/default/files/2026-04/Roadmap-for-Horticulture-Development-in-the-UT-of-Jammu-and-Kashmir.pdf"
+    },
+    {
+     "name": "Centre of Excellence for Fruits, Udheywala",
+     "district": "Jammu",
+     "detail": "Second CoE, same facility set.",
+     "source": "https://www.niti.gov.in/sites/default/files/2026-04/Roadmap-for-Horticulture-Development-in-the-UT-of-Jammu-and-Kashmir.pdf"
+    },
+    {
+     "name": "Mega Fruit Plant Nursery, Chakrohi",
+     "district": "Jammu",
+     "detail": "40 hectares.",
+     "source": "https://www.niti.gov.in/sites/default/files/2026-04/Roadmap-for-Horticulture-Development-in-the-UT-of-Jammu-and-Kashmir.pdf"
+    },
+    {
+     "name": "Plant Entry Quarantine Facility, Marta",
+     "district": "Udhampur",
+     "detail": "Being set up; to facilitate import of fruit plants and rootstocks.",
+     "source": "https://www.niti.gov.in/sites/default/files/2026-04/Roadmap-for-Horticulture-Development-in-the-UT-of-Jammu-and-Kashmir.pdf"
+    },
+    {
+     "name": "Mega nursery for temperate fruits, Sarthal Bani",
+     "district": "Kathua",
+     "detail": "Under development.",
+     "source": "https://www.niti.gov.in/sites/default/files/2026-04/Roadmap-for-Horticulture-Development-in-the-UT-of-Jammu-and-Kashmir.pdf"
+    }
+   ],
+   "source": "https://hortikashmir.jk.gov.in/NurseryRegistration.html",
+   "confidence": "partial",
+   "note": "CONFLICT NOT RESOLVED - see conflicts. The two figures are not reconcilable from the published material: the roadmap gives no cycle year for its 290 Kashmir figure and the department's page gives no explanation for the drop to 203, so we cannot tell whether 203 is a 2025-26 re-registration subset of a larger standing register, or a genuine fall. BOTH ARE RECORDED, NEITHER IS PICKED. The 5 named entities above are state nursery INSTITUTIONS read in the roadmap, not private registered nurseries. NOT ONE OF THE 203 (OR 316) PRIVATE NURSERIES IS NAMED ANYWHERE WE COULD REACH: the department's page links a master list and 18 per-district PDF/Excel files, and every one of them 404s - re-tested in this pass, see dead_ends. A grower can read that Kulgam has 124 registered nurseries and cannot learn the name of one."
+  },
+  {
+   "category": "fpo",
+   "count": null,
+   "count_detail": "NO SINGLE AUTHORITATIVE COUNT. Figures found: 'FPOs (around 318)' in the NITI roadmap's e-NAM onboarding action point; 'NABARD has promoted around 80 FPOs in J&K, benefiting approximately 10,000 farmers' (roadmap footnote 52, products listed as saffron, walnut, almond, maize, basmati rice, mushroom, organic vegetables, honey); 'the UT's agricultural policy had identified the potential to create 300 FPOs across the region' (roadmap, citing a Raj Bhawan release) - a target, not a stock. e-NAM registrations lump 'growers/traders, commission agents, FPOs' together at over 51,000 and so give no FPO count.",
+   "as_of": "April 2026 roadmap; SFAC list undated",
+   "named_entities": [
+    {
+     "name": "Jammu Oriental Fresh Farmers Producer Co Ltd",
+     "district": "Jammu",
+     "detail": "Producer Company, CIN U01122JK2012PTC003580, registered 6 Jan 2013; 13/7 Pounichak, Trikuta Nagar, Jammu. Crops: radish, turnip, knol khol, cauliflower, cabbage, tomato, pea, beans, cucumber, brinjal, chilli, spinach, garlic, potato. Rented machinery; no warehouse; no credit access.",
+     "source": "https://sfacindia.com/PDFs/List-of-FPO%20identified-by-SFAC/List%20of%20FPOs%20in%20the%20State%20of%20Jammu%20(J&K).pdf"
+    },
+    {
+     "name": "Kashmir Kisaan Producer Company Limited",
+     "district": "Baramulla",
+     "detail": "Producer Company, CIN U01403JK2014PTC004204, registered 7 Jul 2014; 139 Kath Pora Bala Palhalan, PO Pattan, Baramulla. Crops: tomato, brinjal, garlic, cucumber, potato, cabbage, cauliflower, saag, radish, beet, beans, capsicum, wheat, paddy, apple.",
+     "source": "https://sfacindia.com/PDFs/List-of-FPO%20identified-by-SFAC/List%20of%20FPOs%20in%20the%20State%20of%20Jammu%20&%20Kashmir%20(J&K).pdf"
+    },
+    {
+     "name": "Agventure Farmers Producers Co-operative Ltd",
+     "district": "Kathua",
+     "detail": "Holds an APEDA RCMC; Old Fort Quila, Upmanyu Farm, Kathua, PIN 184142; products listed as 'ALL PRODUCTS'. Found in the APEDA register, not in any J&K FPO register.",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    },
+    {
+     "name": "Anmol Shakti Farmer Producer Company Limited",
+     "district": "Kathua",
+     "detail": "Holds an APEDA RCMC; Ward No 15, Patel Nagar, near Microwave Tower, Kathua. Found in the APEDA register, not in any J&K FPO register.",
+     "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR&charVal=A"
+    }
+   ],
+   "source": "https://www.niti.gov.in/sites/default/files/2026-04/Roadmap-for-Horticulture-Development-in-the-UT-of-Jammu-and-Kashmir.pdf",
+   "confidence": "partial",
+   "note": "COUNT UNRESOLVED AND NAMES ALMOST ENTIRELY UNPUBLISHED. The only J&K FPO list we could open - SFAC's - contains just TWO entries, both over a decade old, which cannot be squared with 'around 318' or 'around 80'. The other two named FPOs above were recovered sideways out of the APEDA exporter register, which is not an FPO register at all. On JKCIP specifically: press reporting describes individual JKCIP-registered FPOs (five given certificates at a conclave at SKUAST-K Shalimar in Feb 2026; six at the SKUAST-Jammu Agriculture Summit at Chatha in Feb 2026; Sara FPO Cooperative Ltd of Magam Handwara and Lolab Agro FPO Cooperative Ltd of Chandigam Lolab Kupwara receiving Rs 1 lakh each in Nov 2026; Chenab Forest Herbal FPO Cooperative Ltd Kishtwar and Himalayan Walnut FPO Mughalmaidan described as active). THOSE NAMES ARE DELIBERATELY NOT LISTED AS named_entities: they come from press summaries, we did not open a JKCIP or departmental page carrying them, and JKCIP publishes no FPO register we could find. Anyone wanting them must verify against jkcip.jk.gov.in directly."
+  },
+  {
+   "category": "private-enterprise",
+   "count": 180,
+   "count_detail": "The 180 APEDA-registered J&K firms in the 'exporter' category are the only large set of named private agri-enterprises in J&K we could read off a public page. They are not repeated here. Among them, addresses place a visible cluster at the Industrial Growth Centre Lassipora (Pulwama) and the SIDCO industrial complexes at Kathua and Khunmoh, and several carry cold-chain or agri-processing names.",
+   "as_of": "2026-12-26",
+   "named_entities": [
+    {
+     "name": "FG Agro",
+     "district": "not stated on the pages seen",
+     "detail": "Self-describes as an importer/developer of high-density apple planting material in J&K (Gala Schniga, Gala Mema 16316, Gala Star) and claims recognition by the Department of Horticulture. Claim NOT verified against any departmental register.",
+     "source": "https://fgagro.in/"
+    },
+    {
+     "name": "High Density Apple Research & Trading Company, Sopore",
+     "district": "Baramulla",
+     "detail": "Self-described 'Italian orchard installing unit' supplying imported rootstock and one-year M-9 whip plants. Social-media/company self-description only.",
+     "source": "https://www.facebook.com/HDPNKASHMIR/"
+    },
+    {
+     "name": "Indo Dutch Horticulture Technologies",
+     "district": "supplies into J&K; base not in J&K",
+     "detail": "Supplies ultra-high-density imported quarantine apple plants to Uttarakhand, Himachal Pradesh and J&K. Not a J&K-registered entity on the evidence seen.",
+     "source": "https://indodutch.com/schemes-and-products/uhdp-apple-plants-india/"
+    }
+   ],
+   "source": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters?expState=JAMMU%20AND%20KASHMIR",
+   "confidence": "unverified",
+   "note": "THE THREE ENTITIES LISTED HERE ARE MARKED UNVERIFIED ON PURPOSE. They are high-density apple plantation suppliers surfaced through search; their names and claims come from their own websites and social media, not from any government register, and FG Agro's claim of Department of Horticulture recognition could not be checked against any published empanelment list. Do not promote them to verified without a departmental source. For verified named private agri-enterprises use the 180 APEDA entries instead. Context that IS verified: high- and medium-density plantations cover 20,034.44 ha in J&K since scheme inception to 2025 (1,119.21 ha HDP + 18,915.23 ha MDP, Economic Survey 2025-26), and the roadmap targets 5,500 ha of high-density plantation across 12 fruit crops over five years - so there is a real market here, but J&K publishes no register of the firms serving it. No list of empanelled HADP vendors or agri-input firms was found; dakshkisan.jk.gov.in was not reachable for checking in this pass."
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "Number of CA stores and total CA capacity in J&K",
+   "figures": [
+    {
+     "value": "about 60 CA stores, 2.70 lakh tonnes, all with integrated pack houses and advanced graders",
+     "source": "https://www.niti.gov.in/sites/default/files/2026-04/Roadmap-for-Horticulture-Development-in-the-UT-of-Jammu-and-Kashmir.pdf"
+    },
+    {
+     "value": "68 CA stores, 2.92 lakh MT, established by private entrepreneurs under MIDH/HADP/JKCIP",
+     "source": "https://risingkashmir.com/68-ca-stores-with-combined-capacity-of-2-92-lakh-mt-established-across-jk-govt/ (reporting an Agriculture Production Department written Assembly reply, 5 Feb 2026)"
+    },
+    {
+     "value": "CA Store Capacity 2.92 lakh MT for 2025-26 (series 1.93 / 2.10 / 2.70 / 2.70 / 2.92), rising to 3.07 lakh MT in-year; requirement 6.00 lakh MT. No unit count given.",
+     "source": "https://cms.neva.gov.in/NeVA/JK/FileStructures//Notices/e31e606a-b6e0-4592-8852-14d46f50833f.pdf"
+    },
+    {
+     "value": "61 cold storage units, 270,374 tonnes, of which 59 units and 264,590 t in Kashmir",
+     "source": "statistical inventory 2024-25, encountered only in secondary reporting; primary not located"
+    },
+    {
+     "value": "76 cold storage projects approved under MIDH totalling 352,206 MT (9 NHB + 67 NHM)",
+     "source": "secondary reporting of MIDH approvals; primary not located"
+    },
+    {
+     "value": "Kashmir Division: 44 CA stores, 185,843 MT, plus 12 new CA stores of 59,000 MT inaugurated at Industrial Growth Centre Lassipora, Pulwama (Rs 368.35 cr)",
+     "source": "https://www.crosstownnews.in/post/84689/lt-governor-inaugurates-12-controlled-atmosphere-ca-store-projects-worth-rs-368-35-crore.html (Oct 2023)"
+    }
+   ],
+   "note": "Partly a timeline, partly a definition problem. 2.70 -> 2.92 lakh MT is a genuine year-on-year increase and the roadmap simply predates it. But 60 vs 68 vs 61 units is NOT only a timeline: 'CA store' and 'cold storage unit' are counted differently, approvals are mixed with operational units, and no source defines its terms. The only figure anchored in a primary government document is the CAPACITY (2.92 lakh MT, Economic Survey 2025-26 Table 4.2(ii)); every UNIT count we found is either a press-reported Assembly reply or secondary. Treat the capacity as verified and the unit count as approximate."
+  },
+  {
+   "topic": "Share of J&K's registered food processing units that are horticulture-based",
+   "figures": [
+    {
+     "value": "only 11% of the over-2,000 registered food processing units are engaged in horticultural processing, mainly apples and walnuts",
+     "source": "https://www.niti.gov.in/sites/default/files/2026-04/Roadmap-for-Horticulture-Development-in-the-UT-of-Jammu-and-Kashmir.pdf (p.57, 'Lack of Advanced Machinery in Processing Units')"
+    },
+    {
+     "value": "horticulture-based processing units are 872, i.e. 39% of the 2,247 registered units; non-horticulture 1,375 units, 61%",
+     "source": "https://www.niti.gov.in/sites/default/files/2026-04/Roadmap-for-Horticulture-Development-in-the-UT-of-Jammu-and-Kashmir.pdf (section 2.4.1 and Table 2.16, citing DIC data and the PMFME SLUP report)"
+    }
+   ],
+   "note": "THIS CONFLICT IS INTERNAL TO A SINGLE DOCUMENT. The same NITI Aayog roadmap prints both 11% and 39% for the same quantity, roughly 15 pages apart, and reconciles neither. The 39% figure is the better-supported one: it is tabulated, sourced to DIC and the SLUP report, and broken down by line of activity (edible oil 35.43%, spices 20.87%, fruits and vegetables 20.29% of the horticulture-based group). A plausible but UNCONFIRMED reading is that 11% refers only to fruit-and-vegetable processing (20.29% of 39% is about 8%, the right order of magnitude) while 39% counts all horticulture including edible oil and spices. We have no source that says so. Do not cite 11% without this note."
+  },
+  {
+   "topic": "Number of registered private nurseries in Kashmir / J&K",
+   "figures": [
+    {
+     "value": "316 registered private nurseries in J&K - Kashmir 290, Jammu 26 - about half accredited; plus 138 government nurseries (Kashmir 70, Jammu 68)",
+     "source": "https://www.niti.gov.in/sites/default/files/2026-04/Roadmap-for-Horticulture-Development-in-the-UT-of-Jammu-and-Kashmir.pdf (Table 2.17)"
+    },
+    {
+     "value": "203 registered private nurseries in Kashmir division across 1,637.23 kanals in 9 districts, 2025-26 cycle",
+     "source": "https://hortikashmir.jk.gov.in/NurseryRegistration.html"
+    }
+   ],
+   "note": "UNRESOLVED, AS ANTICIPATED. 290 vs 203 for the same division is a 30% gap. Neither source states its cycle basis: the roadmap gives no year for its 290, and the department's page gives no prior-year comparison or explanation. The gap could be (a) a real fall in registrations, (b) the 203 being only those who completed the 2025-26 re-registration out of a larger standing register, or (c) different district coverage - the department's table covers 9 Kashmir districts and omits Ganderbal and Pulwama-adjacent areas it might be folding elsewhere. The conflict CANNOT be closed from published material because the one document that would settle it, the department's own master list of registered nurseries, 404s. Record both."
+  },
+  {
+   "topic": "Number of wholesale mandis in J&K",
+   "figures": [
+    {
+     "value": "24 functional mandis: 19 terminal/satellite plus 5 Apni Mandis, with 13 more (6 satellite, 7 Apni) under development",
+     "source": "https://www.niti.gov.in/sites/default/files/2026-04/Roadmap-for-Horticulture-Development-in-the-UT-of-Jammu-and-Kashmir.pdf (Table 2.17)"
+    },
+    {
+     "value": "5 terminal plus 14 satellite functional, 5 Apni Mandis functional, 6 satellite and 7 Apni Mandis under development",
+     "source": "https://www.niti.gov.in/sites/default/files/2026-04/Roadmap-for-Horticulture-Development-in-the-UT-of-Jammu-and-Kashmir.pdf (section 2.2.2 and Table 2.10)"
+    },
+    {
+     "value": "5 terminal markets and 20 satellite markets scheduled by land availability; 12 Apni Mandis / Farmer Markets scheduled",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/03/283202614581433.pdf"
+    },
+    {
+     "value": "'Of 19 wholesale mandis, 17 now connect to e-NAM'; Mandis connected with e-NAM = 17 for 2023-24, 2024-25 and 2025-26",
+     "source": "https://cms.neva.gov.in/NeVA/JK/FileStructures//Notices/e31e606a-b6e0-4592-8852-14d46f50833f.pdf"
+    },
+    {
+     "value": "2024-25 status inventory lists 5 terminal and 19 satellite markets with per-market status, omitting Bandipora which appears in the land schedule",
+     "source": "https://dhpm.jk.gov.in/adminpanel/files/2026/07/147202671161536.pdf"
+    }
+   ],
+   "note": "Four different totals for the same thing. The discrepancies are mostly about what counts: scheduled versus functional, whether Apni Mandis are mandis, and whether Bandipora exists as a satellite market (it is in the land schedule, absent from the status inventory). The Economic Survey's '19 wholesale mandis' matches terminal plus satellite minus the non-functional ones only approximately. We hold the NAMES as verified and the TOTAL as soft - the named list of 37 scheduled markets with per-market status is more useful and more defensible than any single headline count."
+  },
+  {
+   "topic": "Number of food processing units in J&K",
+   "figures": [
+    {
+     "value": "2,247 registered units (plus about 28,089 unregistered, total 30,336)",
+     "source": "https://www.niti.gov.in/sites/default/files/2026-04/Roadmap-for-Horticulture-Development-in-the-UT-of-Jammu-and-Kashmir.pdf (section 2.4)"
+    },
+    {
+     "value": "Food processing units established/upgraded, cumulative: 63 / 124 / 329 / 425 / 710 for 2021-22 to 2025-26",
+     "source": "https://cms.neva.gov.in/NeVA/JK/FileStructures//Notices/e31e606a-b6e0-4592-8852-14d46f50833f.pdf (Table 4.2(ii) row 9)"
+    },
+    {
+     "value": "Food processing units established/upgraded milestone series 8 / 63 / 124 / 197",
+     "source": "https://www.niti.gov.in/sites/default/files/2026-04/Roadmap-for-Horticulture-Development-in-the-UT-of-Jammu-and-Kashmir.pdf (performance indicator table)"
+    },
+    {
+     "value": "MoFPI target of 1,537 units under ODOP over five years for J&K; 680 micro food units approved in 2024-25; 143 micro enterprises financed in the two aspirational districts (Kupwara 53, Baramulla 90)",
+     "source": "MoFPI/PMFME reporting via press; primary PMFME dashboard not opened"
+    }
+   ],
+   "note": "These measure different things and should not be added or compared. 2,247 is a STOCK of DIC-registered units. The 63/124/329/425/710 series is a cumulative count of units 'established or upgraded' under schemes, i.e. a FLOW of subsidised interventions, and it diverges sharply from the roadmap's own 8/63/124/197 milestone series for what looks like the same indicator. We could not determine which, if either, feeds the other. Use 2,247 for 'how many units exist' and treat the scheme counters as scheme output only."
+  },
+  {
+   "topic": "Number of FPOs in J&K",
+   "figures": [
+    {
+     "value": "FPOs 'around 318'",
+     "source": "https://www.niti.gov.in/sites/default/files/2026-04/Roadmap-for-Horticulture-Development-in-the-UT-of-Jammu-and-Kashmir.pdf (e-NAM onboarding action point)"
+    },
+    {
+     "value": "NABARD has promoted around 80 FPOs in J&K, benefiting approximately 10,000 farmers",
+     "source": "https://www.niti.gov.in/sites/default/files/2026-04/Roadmap-for-Horticulture-Development-in-the-UT-of-Jammu-and-Kashmir.pdf (footnote 52)"
+    },
+    {
+     "value": "the UT's agricultural policy identified the potential to create 300 FPOs",
+     "source": "https://www.niti.gov.in/sites/default/files/2026-04/Roadmap-for-Horticulture-Development-in-the-UT-of-Jammu-and-Kashmir.pdf (citing a Raj Bhawan release) - a target, not a stock"
+    },
+    {
+     "value": "2 FPOs listed for J&K",
+     "source": "https://sfacindia.com/PDFs/List-of-FPO%20identified-by-SFAC/List%20of%20FPOs%20in%20the%20State%20of%20Jammu%20&%20Kashmir%20(J&K).pdf"
+    }
+   ],
+   "note": "Spread of 2 to 318 for the same category. The 80 and 318 figures can coexist if NABARD is one promoter among several (SFAC, NCDC, JKCIP, state schemes each promote their own), but no source consolidates them and no J&K register of FPOs exists. The SFAC list of 2 is clearly stale rather than wrong. Unresolved."
+  }
+ ],
+ "dead_ends": [
+  {
+   "url": "https://hortikashmir.jk.gov.in/Data/NRO/NROFinal%2001-12-2026.pdf",
+   "status": "HTTP 404",
+   "note": "The master list of registered nurseries, linked from the Directorate of Horticulture Kashmir's own nursery registration page as 'click to view list of Registered Nurseries' and dated 01-12-2026 in its filename. Re-tested in this pass; still 404. This is the single document that would name the 203 nurseries and close the 203-vs-290 conflict."
+  },
+  {
+   "url": "https://hortikashmir.jk.gov.in/downloads/anantnag_nursery_list.pdf and .xlsx; /Kulgam_nursery_list.pdf and .xlsx; /Pulwama_nursery_list.pdf; /Baramulla_nursery_list.pdf; /downloads/Kulgam_nursery_list.pdf",
+   "status": "HTTP 404 (all 8 variants tested, every one 404, response body 103 bytes)",
+   "note": "The 18 per-district nursery PDF/Excel links on the registration page. We tested 8 across both path conventions the page uses (some under /downloads/, most at site root) - all 404. Also 404: downloads/Nursery_Registration_Guidelines.pdf. The ONLY nursery file on that site that resolves is the blank registration form, Data/NRO/NROKashmirForm.pdf (HTTP 200, 5.08 MB). The register publishes a form to join it and nothing about who is in it."
+  },
+  {
+   "url": "https://nnp.nhb.gov.in/",
+   "status": "HTTP 404 (whole subdomain), per prior check in this project's source register",
+   "note": "National Nursery Portal - the national searchable nursery directory with registration IDs. Gone at / and at /Directory/NurseryDirectory. Not re-tested this pass; carried forward from graph/sources.md."
+  },
+  {
+   "url": "https://www.mofpi.gov.in/sites/default/files/cefppc-_food_processing_units_-_490_as_on_06.02.2023.pdf",
+   "status": "HTTP 404 (6,993-byte error page)",
+   "note": "MoFPI's CEFPPC list of 490 approved food processing units, which named individual J&K units at Lassipora, Khunmoh, Rangreth and Shopian. This was the one register likely to NAME J&K processing units. It is indexed by search engines but no longer served. An earlier attempt also failed on TLS (curl exit 60). No replacement list located."
+  },
+  {
+   "url": "https://dhpm.jk.gov.in/markets.aspx?type=Market_Details",
+   "status": "HTTP 200, page renders with an empty content area",
+   "note": "The 'Market Details' page of the Directorate of Horticulture (Planning & Marketing) - the natural home for per-market detail. Header and breadcrumb render; there is no content and no attachment. Live but empty."
+  },
+  {
+   "url": "https://dhpm.jk.gov.in/markets.aspx?type=Terminal_Market and ?type=Satellite_Market",
+   "status": "HTTP 200 but silently serves the homepage",
+   "note": "The singular-noun forms of the market URLs, which is how they are cited in some search results, return the department homepage rather than a 404. The working URLs use the plural: Terminal_Markets, Satellite_Markets. A caller trusting the singular form would conclude the pages hold no market data."
+  },
+  {
+   "url": "https://dhpm.jk.gov.in/adminpanel/files/2025/03/18320250964167.pdf (Sopore); /183202520845165.pdf; /1832025496911539.pdf (Parimpora, Narwal)",
+   "status": "HTTP 200, PDF served, but 1 page each with 1 extractable character - scanned images, no text layer",
+   "note": "The individual terminal-market detail PDFs for Sopore, Parimpora and Narwal. They exist and download (88 KB - 154 KB) but carry no machine-readable text. Would need OCR. Same for https://dhpm.jk.gov.in/pdf/apmc1.pdf - 60 pages, 4.0 MB, 60 extractable characters, presumably the APMC Act as a scan."
+  },
+  {
+   "url": "https://agriexchange.apeda.gov.in/AgriDirectory/Exporter/Exporters",
+   "status": "HTTP 200, works, but publishes no total and no count",
+   "note": "NOT a dead end - this register works and is the best source in this whole file. Recorded here only because of its one real limitation: there is no way to ask it how many J&K exporters there are. The state filter silently defaults to charVal=A, so a naive state query returns 27 rows and looks complete. The 180 figure required enumerating A-Z and de-duplicating. Anyone re-running this must do the same or they will undercount by 85%."
+  },
+  {
+   "url": "CA store unit-by-unit register, J&K",
+   "status": "does not exist",
+   "note": "No public list of CA stores by name, operator, location or capacity was found on any jk.gov.in domain, NHB, MIDH or MoFPI source. Aggregates only. Individual stores surface solely in press releases and tender notices. Carried forward and re-confirmed."
+  },
+  {
+   "url": "https://dakshkisan.jk.gov.in - HADP empanelled vendor list",
+   "status": "not reached in this pass",
+   "note": "Listed in this project's source register as unchecked; still unchecked. Would be the place to find named agri-input and service firms if a subsidy requires an empanelled vendor. Flagged as the highest-value remaining target for named private enterprises."
+  },
+  {
+   "url": "https://jkcip.jk.gov.in - FPO register",
+   "status": "no FPO list located",
+   "note": "JKCIP registers FPOs and press reports name individual ones, but no roster was found on the project's own domain. Not exhaustively crawled; treat as 'not found' rather than confirmed absent."
+  }
+ ]
+}

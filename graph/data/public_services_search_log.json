@@ -1,0 +1,309 @@
+{
+  "sweep": "public_services_resumption",
+  "checked_on": "2026-12-26",
+  "media_scoping_rule": "Formal farmer/public education, agricultural extension broadcasts, MoUs, advisory series, or joint programmes with SKUAST-K only; zero routine news coverage, general event reporting, or unrelated interviews.",
+  "targets": [
+    {
+      "target": "All India Radio",
+      "aliases_checked": [
+        "AIR",
+        "Akashvani",
+        "AIR Srinagar",
+        "Akashvani Srinagar",
+        "Radio Kashmir",
+        "Kisan Vani"
+      ],
+      "outcome": "verified_records",
+      "queries_checked": [
+        {
+          "query": "\"SKUAST-Kashmir\" OR \"SKUAST-K\" (\"All India Radio\" OR \"Akashvani\" OR \"Kisan Vani\" OR \"AIR Srinagar\")",
+          "source_checked": "https://www.youtube.com/watch?v=igQQxYFLj5E",
+          "result_summary": "Verified: Official Akashvani Srinagar (CBS Srinagar) broadcast '#FARM2CITY || A Production of CBS Srinagar || 09 December 2026', sponsored by Ministry of Agriculture & Farmers Welfare, GoI, featuring Prof. Ashfaq Abidi (Head, Dept. of Vegetable Sciences, SKUAST-Kashmir) on urban agriculture, hydroponics, aeroponics, aquaponics, and agri-startups."
+        },
+        {
+          "query": "(\"All India Radio\" OR \"Akashvani\") (\"SKUAST-K\" OR \"SKUAST-Kashmir\") (\"Kisan Vani\" OR \"broadcast\")",
+          "source_checked": "https://www.youtube.com/watch?v=BpRsI9TYYRs and https://www.youtube.com/watch?v=eBMyH4DF8KI",
+          "result_summary": "Excluded: Kisan Vani broadcasts (01.06.2020 and 13.06.2020) featured SKUAST-Jammu experts (Dr. Upma Dutta and Dr. Veena Sharma), not SKUAST-Kashmir."
+        },
+        {
+          "query": "\"All India Radio\" \"SKUAST-K\" seminar / news",
+          "source_checked": "https://thekashmirhorizon.com/2023/12/01/skuast-k-holds-seminar-on-student-teacher-relationship/ and newsonair.gov.in",
+          "result_summary": "Excluded under media scoping rule: AIR Srinagar Programme Executive Dr. Satish Vimal appeared as motivational speaker on moral/ethical values (not an extension broadcast), and newsonair.gov.in RNU reports cover routine university news/convocations."
+        },
+        {
+          "query": "site:kvksrinagar.in OR site:kvkbudgam.in \"Radio\" \"TV Talk\"",
+          "source_checked": "https://kvkbudgam.in/files/APR%202025-206KVK%20BUDGAM.pdf#page=57 and https://skuastkashmir.ac.in/frmPDF.aspx?FN=Office%20Memorandum%20181120261127.pdf",
+          "result_summary": "Corroborating institutional context: KVK Budgam APR 2025-26 logs 24 combined Radio/TV talks without naming broadcaster on p.57, and Directorate of Extension Memo Au/DEx/2026/3463-3513 (2026-11-18) mandates prior approval for faculty participation in radio/TV agricultural extension programmes."
+        }
+      ],
+      "records_added": 1,
+      "staged_file": "graph/data/affiliations/public_services.json",
+      "notes": "Added 1 verified Documented agricultural extension broadcast record for All India Radio (Akashvani Srinagar / CBS Srinagar). Excluded SKUAST-Jammu Kisan Vani clips, routine RNU news, and non-extension guest talks."
+    },
+    {
+      "target": "Doordarshan",
+      "aliases_checked": [
+        "DD Kashir",
+        "DD Kashmir",
+        "DD Kisan",
+        "Krishi Darshan",
+        "Doordarshan Kendra Srinagar",
+        "Doordarshan Srinagar"
+      ],
+      "outcome": "verified_records",
+      "queries_checked": [
+        {
+          "query": "site:skuastkashmir.ac.in \"SABZAR\" OR \"Editorial-cum-Censor\" OR \"Doordarshan\"",
+          "source_checked": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=Constitution%20of%20Editorial-cum-Censor%20Board%20for%20Editing%20%20Authorization%20of%20Digital%20Media%20Content.pdf",
+          "result_summary": "Verified: University Order No. 583 (Est.) of 2025 (2025-11-17) constitutes an Editorial-cum-Censor Board to edit, censor, and authorize SKUAST-K Video Magazine and technology documentaries for telecast through Doordarshan."
+        },
+        {
+          "query": "site:skuastkashmir.ac.in \"SABZAR\" Doordarshan",
+          "source_checked": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=MEMO%2030012026.pdf and https://www.youtube.com/watch?v=JFW-rU6PjYk",
+          "result_summary": "Verified: Memo Au/Adm/PS-02/26/19134-150 (2026-01-30) officially brand-names SKUAST-K's weekly Sunday Doordarshan television magazine as 'SABZAR - SKUAST-K Weekly Magazine', corroborated by Soun Ziraat SKUAST-K upload of SABZAR telecast on DD Kashmir (2026-11-16)."
+        },
+        {
+          "query": "\"SKUAST-Kashmir\" \"Krishi Darshan\" Doordarshan",
+          "source_checked": "https://www.youtube.com/watch?v=oZ8aDZJhVYs",
+          "result_summary": "Verified: Krishi Darshan (2019-07-18) thematic agricultural extension programme on 'Insect Pest Management in Orchards' featuring Dr. Sajad Mohi-ud-din Mir (Asstt. Prof., Division of Entomology, SKUAST-Kashmir)."
+        },
+        {
+          "query": "site:kvkbudgam.in OR site:kvksrinagar.in \"Doordarshan\" OR \"TV talks\"",
+          "source_checked": "https://kvkbudgam.in/files/APR%202025-206KVK%20BUDGAM.pdf#page=117 and https://kvksrinagar.in/data/uploads/APR/annual-progress-report-2025-2026.pdf#page=61",
+          "result_summary": "Verified: KVK Budgam APR 2025-26 p.116 (PDF p.117) documents Doordarshan team visit for interaction with scientists broadcast on Doordarshan Srinagar; KVK Srinagar APR 2025-26 p.61 logs 35 TV talks (41 in 2024-25)."
+        },
+        {
+          "query": "site:greaterkashmir.com OR site:risingkashmir.com \"SKUAST-K\" \"Doordarshan\"",
+          "source_checked": "https://www.greaterkashmir.com/kashmir/skuast-k-witnesses-live-telecast-of-24th-pm-kisan-instalment-release-12770046 and https://risingkashmir.com/parshottam-rupala-inaugurates-skuast-k-technology-exhibition/",
+          "result_summary": "Excluded under media scoping rule: routine news coverage of ministerial/PM-KISAN national event telecasts rather than formal SKUAST-K/Doordarshan extension programming."
+        }
+      ],
+      "records_added": 4,
+      "staged_file": "graph/data/affiliations/public_services.json",
+      "notes": "Added 4 verified Documented records covering SKUAST-K Editorial-cum-Censor Board for Doordarshan telecasts, weekly Sunday TV magazine SABZAR on DD Kashmir, Krishi Darshan orchard IPM broadcast, and KVK Budgam Doordarshan Srinagar broadcast."
+    },
+    {
+      "target": "Prasar Bharati",
+      "aliases_checked": [
+        "Prasar Bharati",
+        "PB-SHABD"
+      ],
+      "outcome": "zero_findings",
+      "queries_checked": [
+        {
+          "query": "site:prasarbharati.gov.in (\"SKUAST\" OR \"SABZAR\" OR \"Krishi Darshan\" OR \"Kisan Vani\")",
+          "source_checked": "https://prasarbharati.gov.in/en/dd-kashir/",
+          "result_summary": "Zero SKUAST or SABZAR mentions found on prasarbharati.gov.in; prasarbharati.gov.in documents Krishi Darshan and Kisan Vani at national level and DD Kashir channel profile."
+        },
+        {
+          "query": "\"Prasar Bharati\" (\"SKUAST-Kashmir\" OR \"SKUAST-K\" OR \"Sher-e-Kashmir\")",
+          "source_checked": "https://krishivistar.gov.in/MassMediaSupport-AgriculturalExtension.aspx and azeemhind.in",
+          "result_summary": "No direct SKUAST-Kashmir MoU, programme agreement, or joint project naming Prasar Bharati directly was found. Prasar Bharati is the statutory parent of Doordarshan and All India Radio (which have separate verified records), while PB-SHABD news syndication and 'Sadhi Dharti Sadhe Lok' (DD Jammu / SKUAST-Jammu) were excluded as routine news or SKUAST-Jammu."
+        }
+      ],
+      "records_added": 0,
+      "staged_file": "graph/data/affiliations/public_services.json",
+      "notes": "Zero direct standalone SKUAST-Kashmir records naming Prasar Bharati; direct extension broadcasts are attributed specifically to Doordarshan and All India Radio (Akashvani Srinagar) per primary documents."
+    },
+    {
+      "target": "Thomson Reuters",
+      "aliases_checked": [
+        "Thomson Reuters",
+        "Clarivate",
+        "Web of Science",
+        "InCites",
+        "EndNote",
+        "Thomson Reuters Foundation"
+      ],
+      "outcome": "zero_findings",
+      "queries_checked": [
+        {
+          "query": "site:skuastkashmir.ac.in (\"Thomson Reuters\" OR \"Clarivate\" OR \"Web of Science\")",
+          "source_checked": "https://skuastkashmir.ac.in/frmPDF.aspx?FN=New%20Doc%2004-13-2026%2018.00.pdf and https://skuastkashmir.ac.in/frmPDF.aspx?FN=11052026%20advertisement%20and%20application%20form.pdf",
+          "result_summary": "Found only passive bibliometric criterion references ('having IF as per Thomson Reuters/Clarivate' in Directorate of Research Circular AU/DR/2026-7/346-96 dated 2026-04-13 and 'having IF as per Thomson Reuters' in FST notice AU/FST/DST/26/54 dated 2026-04-24), not a vendor contract, subscription, or MoU."
+        },
+        {
+          "query": "site:skuastkashmir.ac.in/library/ and onos.gov.in/publishers Clarivate / Web of Science / EndNote",
+          "source_checked": "https://skuastkashmir.ac.in/library/pages/services-teaching.html and https://www.onos.gov.in/publishers",
+          "result_summary": "No institutional subscription or service agreement with Thomson Reuters or Clarivate found on SKUAST-K library pages or ONOS publisher list; EndNote is mentioned only in PGS-501 postgraduate syllabus alongside Zotero and Mendeley."
+        },
+        {
+          "query": "\"Thomson Reuters Foundation\" \"SKUAST-Kashmir\" OR \"SKUAST-K\"",
+          "source_checked": "context.news (HTTP 403 on fetch)",
+          "result_summary": "Excluded under media scoping rule: news/climate journalism quotes of SKUAST scientists rather than formal education/extension/MoU ties."
+        }
+      ],
+      "records_added": 0,
+      "staged_file": "graph/data/affiliations/public_services.json",
+      "notes": "No direct library subscription, training workshop, or institutional agreement with Thomson Reuters or Clarivate verified; recruitment circulars only cite Journal Impact Factor as a scoring metric."
+    },
+    {
+      "target": "Elsevier",
+      "aliases_checked": [
+        "Elsevier",
+        "Elsevier B.V.",
+        "ScienceDirect",
+        "Scopus"
+      ],
+      "outcome": "verified_records",
+      "queries_checked": [
+        {
+          "query": "site:skuastkashmir.ac.in (\"Elsevier\" OR \"ScienceDirect\" OR \"Scopus\")",
+          "source_checked": "https://skuastkashmir.ac.in/library/pages/collection-e-resources.html and https://skuastkashmir.ac.in/library/pages/collection-e-journals.html",
+          "result_summary": "Verified: Sheikh ul Aalam Library System provides online access via ScienceDirect to 1,174 Elsevier e-books and 17 e-book series in collaboration with CeRA (ICAR-DKMA), plus print/electronic Elsevier journal holdings (e.g. Scientia Horticulturae, Forest Ecology and Management, Aquaculture)."
+        },
+        {
+          "query": "site:skuastkashmir.ac.in/library/ ONOS ScienceDirect",
+          "source_checked": "https://skuastkashmir.ac.in/library/pages/collection-e-repository.html and https://www.onos.gov.in/publishers",
+          "result_summary": "Verified: From January 2025, ONOS provides SKUAST-K researchers access to 2,389 Elsevier ScienceDirect journals."
+        },
+        {
+          "query": "site:greaterkashmir.com OR site:risingkashmir.com \"SKUAST-K\" \"Elsevier\"",
+          "source_checked": "greaterkashmir.com / risingkashmir.com (Stanford/Elsevier Top 2% Scientists coverage)",
+          "result_summary": "Excluded as standalone claim: Stanford/Elsevier citation ranking mentions are bibliometric recognitions rather than library/institutional agreements."
+        }
+      ],
+      "records_added": 2,
+      "staged_file": "graph/data/affiliations/public_services.json",
+      "notes": "Added 2 verified Documented library-access records for Elsevier (ScienceDirect 1,174 e-books / 17 series via CeRA; 2,389 ScienceDirect journals via ONOS from Jan 2025)."
+    },
+    {
+      "target": "British Council",
+      "aliases_checked": [
+        "British Council",
+        "British Council India",
+        "UKIERI",
+        "Newton-Bhabha"
+      ],
+      "outcome": "zero_findings",
+      "queries_checked": [
+        {
+          "query": "\"British Council\" \"SKUAST-Kashmir\" OR \"British Council\" \"SKUAST-K\" OR \"British Council\" \"Sher-e-Kashmir\"",
+          "source_checked": "https://aitaquaculture.org/pdf/internship280421.pdf and https://usief.org.in/india-fellows-years/2025-2026/",
+          "result_summary": "Zero institutional ties found: aitaquaculture.org PDF only mentions British Council in an individual guest speaker's prior biography; usief.org.in lists a different fellow's British Council ARMS mentorship on the same directory page as SKUAST-K VC Prof. Nazir Ahmad Ganai."
+        },
+        {
+          "query": "site:skuastkashmir.ac.in \"British Council\"",
+          "source_checked": "https://skuastkashmir.ac.in/ (site search)",
+          "result_summary": "Zero indexed results for British Council on skuastkashmir.ac.in; britishcouncil.in direct redirect attempts timed out."
+        }
+      ],
+      "records_added": 0,
+      "staged_file": "graph/data/affiliations/public_services.json",
+      "notes": "Zero verified institutional, training, fellowship, or MoU records linking British Council with SKUAST-Kashmir."
+    },
+    {
+      "target": "UNDP",
+      "aliases_checked": [
+        "UNDP",
+        "United Nations Development Programme",
+        "UNDP/UNV",
+        "UNV"
+      ],
+      "outcome": "verified_records",
+      "queries_checked": [
+        {
+          "query": "site:skuastkashmir.ac.in \"UNDP\"",
+          "source_checked": "https://skuastkashmir.ac.in/frmDownloadPdf.aspx?FN=standee%20innovator%20for%20web_07.pdf",
+          "result_summary": "Verified: Official SKUAST-K innovator standee records student startup BB&GG (Be Blessed & Go Green, founder Ahmer Bashir, mentored by Prof. Imtiyaz Murtaza) as winner of SOLVED Challenge 2021 organized by UNDP/UNV (UNO) with Union Ministry of Sports and Youth Welfare, GoI."
+        },
+        {
+          "query": "(\"SKUAST-Kashmir\" OR \"SKUAST-K\") \"UNDP\"",
+          "source_checked": "https://www.greaterkashmir.com/education/skuast-k-holds-industry-exposure-visit-for-bvsc-students/ and https://www.greaterkashmir.com/kashmir/skuast-k-holds-programme-on-achieving-zero-hunger-by-2030/",
+          "result_summary": "Found 1 Lead and 1 excluded hit: Greater Kashmir (2023-10-10) reports SKUAST-K BVSc student exposure visit to 'UNDP Nowshara, Srinagar' wool/Pashmina unit alongside M/s Royal Kashmir (staged as Lead pending confirmation of direct UNDP operation vs. J&K Handloom Dept management); Greater Kashmir (2020-08-29) 'Achieving Zero Hunger by 2030' training only references UNDP SDGs conceptually, not UNDP participation."
+        },
+        {
+          "query": "site:undp.org (\"SKUAST\" OR \"Sher-e-Kashmir University\")",
+          "source_checked": "https://www.undp.org/ (site search)",
+          "result_summary": "Zero indexed hits on undp.org."
+        }
+      ],
+      "records_added": 2,
+      "staged_file": "graph/data/affiliations/public_services.json",
+      "notes": "Added 1 Documented record (UNDP/UNV SOLVED Challenge 2021 award on skuastkashmir.ac.in) and 1 Lead record (BVSc exposure visit to UNDP Nowshara, Srinagar)."
+    },
+    {
+      "target": "FAO",
+      "aliases_checked": [
+        "FAO",
+        "Food and Agriculture Organization",
+        "Food and Agriculture Organization of the United Nations",
+        "Global Soil Partnership",
+        "WIEWS",
+        "AGRIS"
+      ],
+      "outcome": "verified_records",
+      "queries_checked": [
+        {
+          "query": "site:fao.org/global-soil-partnership \"SKUAST\" OR \"Sher-e-Kashmir\" and site:greaterkashmir.com \"FAO\" \"SKUAST-K\"",
+          "source_checked": "https://www.greaterkashmir.com/uncategorized/skuast-k-signs-up-for-global-partnership-in-sustainable-soil-management/",
+          "result_summary": "Verified: SKUAST-K became an official partner of FAO's Global Soil Partnership (GSP), application moved by Dr. Shabir Ahmad Bangroo (Division of Soil Science, FoH) and approved by the GSP Secretariat (published 2022-06-18)."
+        },
+        {
+          "query": "site:fao.org (\"SKUAST-Kashmir\" OR \"SKUAST-K\" OR \"Sher-e-Kashmir University of Agricultural Sciences and Technology\")",
+          "source_checked": "https://openknowledge.fao.org/server/api/core/bitstreams/ae3373a5-e2b7-4b99-8822-5ea8848b2880/content#page=9",
+          "result_summary": "Verified: FAO Technical Cooperation Programme terminal report TCP/IRA/3902 (Sept 2026, p. 9) documents a 21–25 December 2025 saffron authenticity/traceability study tour and training programme in J&K coordinated by ICRISAT and implemented with SKUAST-Kashmir."
+        },
+        {
+          "query": "site:greaterkashmir.com \"World Soil Day\" \"FAO\" \"SKUAST-K\"",
+          "source_checked": "https://www.greaterkashmir.com/business/world-soil-day-skuast-k-holds-awareness-on-conservation-sustainable-use-of-soil-water-resources/",
+          "result_summary": "Verified: SKUAST-K Directorate of Extension & KVKs hosted FAO-designated World Soil Day on 2023-12-05, pinned on FAO's World Soil Day interactive map with reading of FAO DG Dr. QU Dongyu's message."
+        },
+        {
+          "query": "FAO WIEWS IND287 / FAO Events SKUAST-Jammu",
+          "source_checked": "https://www.fao.org/wiews/data/organizations/en/?no_cache=1&instcode=IND287 and https://www.fao.org/rangelands-pastoralists-2026/events/detail/special-technical-session-on-forage-crops-and-grasslands-held-at-skuast-jammuffb9a2ef-9992-4ab5-97fe-60d2746a16c2/en",
+          "result_summary": "Excluded: FAO rangelands event was held at SKUAST-Jammu, and WIEWS IND287 backend endpoint returned HTTP 404 so IND287 identity could not be verified."
+        }
+      ],
+      "records_added": 3,
+      "staged_file": "graph/data/affiliations/public_services.json",
+      "notes": "Added 3 verified Documented records for Food and Agriculture Organization of the United Nations (FAO): GSP official partnership, TCP/IRA/3902 saffron technical training/study tour implementation, and World Soil Day 2023 interactive map event."
+    },
+    {
+      "target": "UNICEF",
+      "aliases_checked": [
+        "UNICEF",
+        "United Nations Children's Fund"
+      ],
+      "outcome": "zero_findings",
+      "queries_checked": [
+        {
+          "query": "site:unicef.org (\"SKUAST\" OR \"Sher-e-Kashmir University\")",
+          "source_checked": "https://www.unicef.org/ (site search)",
+          "result_summary": "Zero indexed pages on unicef.org mentioning SKUAST or Sher-e-Kashmir University."
+        },
+        {
+          "query": "\"UNICEF\" \"SKUAST-Kashmir\" OR \"UNICEF\" \"SKUAST-K\" OR \"UNICEF\" \"Sher-e-Kashmir\"",
+          "source_checked": "https://skuastkashmir.ac.in/ and web search across news/academic archives",
+          "result_summary": "Zero direct institutional collaborations, MoUs, or joint programmes found between UNICEF and SKUAST-Kashmir; co-occurrences are limited to bibliographic citations of joint UN/UNICEF nutrition reports in papers or separate J&K Skill Development YuWaah initiatives."
+        }
+      ],
+      "records_added": 0,
+      "staged_file": "graph/data/affiliations/public_services.json",
+      "notes": "Zero verified SKUAST-Kashmir institutional or programme records with UNICEF."
+    },
+    {
+      "target": "UNESCO",
+      "aliases_checked": [
+        "UNESCO",
+        "United Nations Educational, Scientific and Cultural Organization"
+      ],
+      "outcome": "zero_findings",
+      "queries_checked": [
+        {
+          "query": "site:unesco.org (\"SKUAST\" OR \"Sher-e-Kashmir University\")",
+          "source_checked": "https://www.unesco.org/ (site search)",
+          "result_summary": "Zero indexed pages on unesco.org mentioning SKUAST or Sher-e-Kashmir University."
+        },
+        {
+          "query": "\"UNESCO\" \"SKUAST-Kashmir\" OR \"UNESCO\" \"SKUAST-K\" OR \"UNESCO\" \"Sher-e-Kashmir\"",
+          "source_checked": "https://kashmirreader.com/2026/02/02/tarang-health-alliance-skuast-k-innovation-centre-join-hands-to-strengthen-human-development/ and https://www.greaterkashmir.com/business/skuast-k-incubation-centre-ceo-selected-mentor-by-iit-bombay/",
+          "result_summary": "Zero direct institutional UNESCO partnerships found: Kashmir Reader (2026-02-02) covers a Tarang Health Alliance–SKIIE Centre partnership whose speaker Dr. Rahul Mehra happens to represent the UNESCO Chair on Global Health & Education; Greater Kashmir (2023-11-01) mentions SKIIE CEO mentoring with IIT Bombay E-Cell, described as backed by UNESCO; other hits refer to Srinagar's UNESCO Creative City status or Sher-e-Kashmir International Convention Centre (SKICC)."
+        }
+      ],
+      "records_added": 0,
+      "staged_file": "graph/data/affiliations/public_services.json",
+      "notes": "Zero direct institutional, MoU, or programme records linking UNESCO with SKUAST-Kashmir; avoided overclaiming indirect individual titles or third-party IIT Bombay backing."
+    }
+  ]
+}
